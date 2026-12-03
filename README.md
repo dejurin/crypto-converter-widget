@@ -80,7 +80,7 @@ The **[Crypto Converter Widget](https://co-w.io)** converts cryptocurrencies, fi
 >
 <script
   async
-  src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.3.5/dist/3.3.5.min.js"
+  src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js"
 ></script>
 <!-- /Crypto Converter ⚡ Widget -->
 ```
@@ -93,11 +93,9 @@ You can find many uses for this widget, not just on the website. See how I did a
 
 ### jsDelivr CDN
 
-##### Latest
+The recommended embed uses `@latest/dist/latest.min.js`. It follows new tagged releases as CDN and browser caches refresh. A page using a pinned script stays on that release until its embed URL changes.
 
-```html
-https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js
-```
+[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.3.5 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.3.5/dist/3.3.5.min.js)
 
 ---
 
