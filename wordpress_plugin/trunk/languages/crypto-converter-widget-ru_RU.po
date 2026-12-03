@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Crypto Converter ⚡ Widget\n"
-"POT-Creation-Date: 2024-03-16 13:17+0200\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.3.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
+"POT-Creation-Date: 2026-12-03T22:13:22+00:00\n"
 "PO-Revision-Date: 2024-03-16 13:17+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -9,223 +10,206 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 "X-Generator: Poedit 3.4.2\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
 "X-Poedit-WPHeader: widget_init.php\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: includes/ccw-admin-settings.php:15 widget_init.php:111
-msgid "Settings"
-msgstr "Настройки"
-
-#: includes/ccw-admin-settings.php:21 widget_init.php:199
-msgid "Crypto"
-msgstr "Крипто"
-
-#: includes/ccw-admin-settings.php:21
-msgid "Crypto ID list"
-msgstr "Список криптовалют"
-
-#: includes/ccw-admin-settings.php:30
-msgid "Fiat"
-msgstr "Деньги"
-
-#: includes/ccw-admin-settings.php:38 widget_init.php:179
-msgid "Amount"
-msgstr "Количество"
-
-#: includes/ccw-admin-settings.php:46
-msgid "Decimal places"
-msgstr "Десятичные знаки"
-
-#: includes/ccw-admin-settings.php:54
-msgid "Font"
-msgstr "Шрифт"
-
-#: includes/ccw-admin-settings.php:69 widget_init.php:186
-msgid "Color"
-msgstr "Цвет"
-
-#: includes/ccw-admin-settings.php:73
-msgid "Random color"
-msgstr "Произвольный цвет"
-
-#: includes/ccw-admin-settings.php:78
-msgid "Border radius"
-msgstr "Радиус границы"
-
-#: includes/ccw-admin-settings.php:89 widget_init.php:188
-msgid "Options"
-msgstr "Опции"
-
-#: includes/ccw-admin-settings.php:92 widget_init.php:183
-msgid "Shadow"
-msgstr "Тень"
-
-#: includes/ccw-admin-settings.php:93 widget_init.php:191
-msgid "Fiat symbol"
-msgstr "Символы (деньги)"
-
-#: includes/ccw-admin-settings.php:94 widget_init.php:200
-msgid "Live"
-msgstr "Прямой эфир"
-
-#: includes/ccw-admin-settings.php:94
-msgid "price updates in real-time"
-msgstr "обновление цен в режиме реального времени"
-
-#: includes/ccw-admin-settings.php:95
-msgid "Signature"
-msgstr "Подпись"
-
-#: includes/ccw-admin-settings.php:103
-msgid "Preview"
-msgstr "Предпросмотр"
-
-#: includes/ccw-admin-settings.php:112
-msgid "Shortcode"
-msgstr "Шорткод"
-
-#: includes/ccw-admin-settings.php:127
-msgid "Help"
-msgstr "Помощь"
-
-#: includes/ccw-admin-settings.php:129
-msgid "Official website"
-msgstr "Официальный сайт"
-
-#: includes/ccw-admin-settings.php:130
-msgid "Feel free, write if you will have any questions"
-msgstr "Не стесняйтесь, пишите, если у вас возникнут вопросы"
-
-#: includes/ccw-admin-settings.php:130
-msgid "Online support"
-msgstr "Поддержка онлайн"
-
-#: includes/ccw-admin-settings.php:131
-msgid "Your might like it"
-msgstr "Тебе может понравиться"
-
-#: includes/ccw-admin-settings.php:132
-msgid "Supported by"
-msgstr "Поддерживается"
-
-#: includes/ccw-admin-settings.php:133 widget_init.php:190
-msgid "Fiat money"
-msgstr "Деньги"
-
-#: widget_init.php:33
-msgid "Rate"
-msgstr "Оценка"
-
-#: widget_init.php:79
-msgid "Source:"
-msgstr "Источник:"
-
-#. Plugin Name of the plugin/theme
-#: widget_init.php:180
+#. Plugin Name of the plugin
 msgid "Crypto Converter ⚡ Widget"
 msgstr "Конвертер криптовалюты ⚡ Виджет"
 
-#: widget_init.php:181
-msgid "A simple block for displaying Crypto Converter ⚡ Widget."
-msgstr "Простой блок для отображения виджета Crypto Converter ⚡ Widget."
-
-#: widget_init.php:182
-msgid "Container"
-msgstr "Контейнер"
-
-#: widget_init.php:184
-msgid "Decimal Places"
-msgstr "Десятичные знаки"
-
-#: widget_init.php:185
-msgid "Background Color"
-msgstr "Фон"
-
-#: widget_init.php:187
-msgid "Border Radius"
-msgstr "Закругление"
-
-#: widget_init.php:189
-msgid "Display"
-msgstr "Отображение"
-
-#: widget_init.php:192
-msgid "Font Family"
-msgstr "Гарнитура шрифта"
-
-#: widget_init.php:193
-msgid "About"
-msgstr "О виджете"
-
-#: widget_init.php:194
-msgid "❤️ Rate plugin ★★★★★"
-msgstr "❤️ Оценить плагин ★★★★★"
-
-#: widget_init.php:195
-msgid "Widget"
-msgstr "Виджет"
-
-#: widget_init.php:196
-msgid "DEMO 👀"
-msgstr "ДЕМО 👀"
-
-#: widget_init.php:197
-msgid "None"
-msgstr "Ничего"
-
-#: widget_init.php:198
-msgid "Converter"
-msgstr "Конвертер"
-
-#: widget_init.php:201
-msgid "Clear Colors"
-msgstr "Очистить цвет(а)"
-
-#. Plugin URI of the plugin/theme
+#. Plugin URI of the plugin
 msgid "https://co-w.io/"
 msgstr "https://co-w.io/"
 
-#. Description of the plugin/theme
-msgid ""
-"The Crypto Converter Widget is a magical and easy-to-use web tool with a "
-"beautiful UI, providing real-time cryptocurrency conversion for any website, "
-"and it's free with Gutenberg block support. Users can choose from "
-"approximately ≈170 fiat currencies and around ≈2,200 cryptocurrencies."
-msgstr ""
-"Конвертер криптовалюты ⚡ Виджет - мощный и простой в использовании веб-"
-"инструмент для конвертации криптовалюты в реальном времени для ЛЮБОГО ВЕБ-"
-"САЙТА. Пользователи могут выбирать из доступных ≈170 фиатных и ≈2200 "
-"криптовалют."
+#. Description of the plugin
+msgid "Convert live cryptocurrency, fiat and precious-metal prices with a Gutenberg block, shortcode or widget-area embed. Standard usage needs no API key."
+msgstr "Пересчитывайте криптовалюты, обычные валюты и драгоценные металлы по текущим курсам в блоке Gutenberg, через шорткод или в области виджетов. Для обычного использования ключ API не нужен."
 
-#. Author of the plugin/theme
+#. Author of the plugin
 msgid "CurrencyRate.today"
 msgstr "CurrencyRate.today"
 
-#. Author URI of the plugin/theme
+#. Author URI of the plugin
 msgid "https://currencyrate.today/"
 msgstr "https://currencyrate.today/"
 
-#~ msgid "Please rate our free"
-#~ msgstr "Пожалуйста, оцените наш бесплатный"
+msgid "Please rate our free"
+msgstr "Пожалуйста, оцените наш бесплатный"
 
-#~ msgid "Your valuable feedback will help us improve."
-#~ msgstr "Ваши ценные отзывы помогут нам совершенствоваться."
+msgid "Your valuable feedback will help us improve."
+msgstr "Ваши ценные отзывы помогут нам совершенствоваться."
 
-#~ msgid "It will only take a few minutes"
-#~ msgstr "Это займет всего несколько минут"
+msgid "It will only take a few minutes"
+msgstr "Это займет всего несколько минут"
 
-#~ msgid "Rate it now"
-#~ msgstr "Оцените сейчас"
+msgid "Rate it now"
+msgstr "Оцените сейчас"
 
-#~ msgid "Rating"
-#~ msgstr "Рейтинг"
+msgid "Rating"
+msgstr "Рейтинг"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Base"
+msgstr ""
+
+msgid "Crypto ID list"
+msgstr "Список криптовалют"
+
+msgid "Quote"
+msgstr ""
+
+msgid "Amount"
+msgstr "Количество"
+
+msgid "Tax/Fee"
+msgstr ""
+
+msgid "Decimal places"
+msgstr "Десятичные знаки"
+
+msgid "Locale"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Gradient"
+msgstr ""
+
+msgid "Random gradient"
+msgstr ""
+
+msgid "Degrees"
+msgstr ""
+
+msgid "Color"
+msgstr "Цвет"
+
+msgid "Random color"
+msgstr "Произвольный цвет"
+
+msgid "Options"
+msgstr "Опции"
+
+msgid "Rounded"
+msgstr ""
+
+msgid "Shadow"
+msgstr "Тень"
+
+msgid "Symbol"
+msgstr ""
+
+msgid "Stats"
+msgstr ""
+
+msgid "Border"
+msgstr ""
+
+msgid "Preview"
+msgstr "Предпросмотр"
+
+msgid "Source:"
+msgstr "Источник:"
+
+msgid "Shortcode"
+msgstr "Шорткод"
+
+msgid "HTML code"
+msgstr ""
+
+msgid "Help"
+msgstr "Помощь"
+
+msgid "Official website"
+msgstr "Официальный сайт"
+
+msgid "Feel free, write if you will have any questions"
+msgstr "Не стесняйтесь, пишите, если у вас возникнут вопросы"
+
+msgid "Online support"
+msgstr "Поддержка онлайн"
+
+msgid "Your might like it"
+msgstr "Тебе может понравиться"
+
+msgid "Supported by"
+msgstr "Поддерживается"
+
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "Простой блок для отображения виджета Crypto Converter ⚡ Widget."
+
+msgid "Container"
+msgstr "Контейнер"
+
+msgid "Decimal Places"
+msgstr "Десятичные знаки"
+
+msgid "Background Color"
+msgstr "Фон"
+
+msgid "Style"
+msgstr ""
+
+msgid "Display"
+msgstr "Отображение"
+
+msgid "Fiat money"
+msgstr "Деньги"
+
+msgid "Fiat symbol"
+msgstr "Символы (деньги)"
+
+msgid "Font Family"
+msgstr "Гарнитура шрифта"
+
+msgid "About"
+msgstr "О виджете"
+
+msgid "❤️ Rate plugin ★★★★★"
+msgstr "❤️ Оценить плагин ★★★★★"
+
+msgid "Widget"
+msgstr "Виджет"
+
+msgid "DEMO 👀"
+msgstr "ДЕМО 👀"
+
+msgid "None"
+msgstr "Ничего"
+
+msgid "Converter"
+msgstr "Конвертер"
+
+msgid "Crypto"
+msgstr "Крипто"
+
+msgid "Live"
+msgstr "Прямой эфир"
+
+msgid "Clear Colors"
+msgstr "Очистить цвет(а)"
+
+msgid "Rate"
+msgstr "Оценка"
+
+msgid "Crypto Converter Settings"
+msgstr ""

@@ -3,10 +3,10 @@
  *
  */
 /**
- * @version 3.1.1
+ * @version 3.3.5
  */
 jQuery(document).ready(function () {
-  var { gradients, assets, allowed_attr } = ccwData;
+  var { gradients, assetsUrl, allowed_attr } = ccwData;
 
   var $form = jQuery("form#widget-settings");
   var $widget = jQuery("crypto-converter-widget");
@@ -16,10 +16,10 @@ jQuery(document).ready(function () {
   var $deg = jQuery('input[name="deg"]');
   var $background = jQuery('input[name="background"]');
 
-  var initialOptions = assets.map((asset) => ({
-    id: asset.SYMBOL,
-    text: asset.SYMBOL,
-  }));
+  var initialOptions = [
+    { id: "BTC", text: "BTC" },
+    { id: "USD", text: "USD" },
+  ];
 
   var initialGradientOptions = gradients.map((asset) => {
     var hexValue = asset.hex;
@@ -61,6 +61,68 @@ jQuery(document).ready(function () {
 
     return brightness < 128;
   }
+  function normalizeAssetOptions(manifest) {
+    if (!Array.isArray(manifest)) return [];
+    return manifest.map(({ SYMBOL, NAME, ICON }) => ({
+      id: SYMBOL,
+      text: NAME ? SYMBOL + " · " + NAME : SYMBOL,
+      icon: ICON,
+    }));
+
+  }
+  function loadAssetOptions() {
+    var fallback = initialOptions.slice();
+    if (!assetsUrl) {
+      return jQuery.Deferred().resolve(fallback).promise();
+    }
+
+    return jQuery.getJSON(assetsUrl).then(
+      function (manifest) {
+        return CCWMarketCatalog.loadCatalog(manifest).catch(() => manifest).then(rows => {
+          var options = normalizeAssetOptions(rows);
+          return options.length ? options : fallback;
+        });
+      },
+      function () {
+        return fallback;
+      }
+    );
+  }
+  function initAssetSelects(options) {
+    initialOptions = options;
+    $base.empty().prop("disabled", false);
+    $quote.empty().prop("disabled", false);
+
+    $base
+      .select2({
+        data: initialOptions,
+        placeholder: "BTC",
+        width: "100%",
+        matcher: matcherSelect2,
+        templateResult: renderOption,
+        templateSelection: renderOption,
+        escapeMarkup: (m) => m,
+      })
+      .on("change", () => {
+        ws();
+      });
+    $quote
+      .select2({
+        data: initialOptions,
+        placeholder: "USD",
+        width: "100%",
+        matcher: matcherSelect2,
+        templateResult: renderOption,
+        templateSelection: renderOption,
+        escapeMarkup: (m) => m,
+      })
+      .on("change", () => {
+        ws();
+      });
+
+    $base.val("BTC").trigger("change");
+    $quote.val("USD").trigger("change");
+  }
   function ws() {
     var data = $form.serializeArray();
 
@@ -75,6 +137,7 @@ jQuery(document).ready(function () {
     $widget.removeAttributes();
 
     var shortCode = "crypto-converter-widget ";
+    var htmlAttributes = [];
 
     data.forEach(({ name, value }) => {
       if (!allowed_attr.includes(name)) return;
@@ -89,6 +152,8 @@ jQuery(document).ready(function () {
 
       $widget.attr(name, value);
 
+      var htmlValue = String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      htmlAttributes.push(`${name}="${htmlValue}"`);
       shortCode += `${name}="${value}" `;
     });
 
@@ -98,9 +163,9 @@ jQuery(document).ready(function () {
     jQuery("#widget-shortcode").val("[" + shortCode + "]");
 
     var htmlCode =
-      `&lt;${shortCode}&gt;&lt;/crypto-converter-widget&gt;\n` +
-      `&lt;script async src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js"&gt;&lt;/script&gt;`;
-    jQuery("#widget-htmlcode").html(htmlCode);
+      `<crypto-converter-widget ${htmlAttributes.join(" ")}></crypto-converter-widget>\n` +
+      `<script async src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js"></script>`;
+    jQuery("#widget-htmlcode").text(htmlCode);
   }
 
   jQuery.fn.removeAttributes = function () {
@@ -291,32 +356,6 @@ jQuery(document).ready(function () {
     },
     selectOnClose: true,
   });
-  $base
-    .select2({
-      data: initialOptions,
-      placeholder: "BTC",
-      width: "100%",
-      matcher: matcherSelect2,
-      templateResult: renderOption,
-      templateSelection: renderOption,
-      escapeMarkup: (m) => m,
-    })
-    .on("change", () => {
-      ws();
-    });
-  $quote
-    .select2({
-      data: initialOptions,
-      placeholder: "USD",
-      width: "100%",
-      matcher: matcherSelect2,
-      templateResult: renderOption,
-      templateSelection: renderOption,
-      escapeMarkup: (m) => m,
-    })
-    .on("change", () => {
-      ws();
-    });
   function matcherSelect2(params, data) {
     if (!params.term || !data.text) return data;
     return data.text.toLowerCase().includes(params.term.toLowerCase())
@@ -324,22 +363,21 @@ jQuery(document).ready(function () {
       : null;
   }
   function renderOption(option) {
-    if (!option.id) return option.text;
-    return `
-      <span style="display: flex; align-items: center;">
-        <img src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@master/assets/${option.id}.png"
-             style="width:24px; height:24px; margin-right:6px;"
-             onerror="this.style.display='none'" loading="lazy" />
-        ${option.text}
-      </span>
-    `;
+    const label = jQuery("<span>").text(option.text || "");
+    if (option.icon) {
+      const image = jQuery("<img>").attr({width:24, height:24, alt:"", loading:"lazy",
+        src:"https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/assets/" + encodeURIComponent(option.icon) + ".png"});
+      image.on("error", () => image.remove());
+      label.prepend(image.css("margin-right","6px"));
+    }
+    return label;
+
   }
 
   $gradient.val("Amin");
-  $base.val("BTC");
-  $quote.val("USD");
+  $base.prop("disabled", true);
+  $quote.prop("disabled", true);
   $gradient.trigger("change");
-  $base.trigger("change");
-  $quote.trigger("change");
+  loadAssetOptions().then(initAssetSelects);
   ws();
 });

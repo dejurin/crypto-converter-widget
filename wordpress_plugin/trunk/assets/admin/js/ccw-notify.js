@@ -3,7 +3,7 @@
  *
  */
 /**
- * @version 3.1.1
+ * @version 3.3.5
  */
 
 (function ($) {
@@ -20,12 +20,8 @@
             action: "CCW_admin_hide_notice",
             security: cryptoConverterWidgetAjax.nonce,
           },
-          success: function (response) {
-            console.log(response);
-          },
-          error: function (response) {
-            console.log(response);
-          },
+          success: function () {},
+          error: function () {},
         });
       }
     );

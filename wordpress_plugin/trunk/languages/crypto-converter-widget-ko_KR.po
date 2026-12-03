@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Crypto Converter ⚡ Widget\n"
-"POT-Creation-Date: 2024-03-16 13:20+0200\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.3.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
+"POT-Creation-Date: 2026-12-03T22:13:22+00:00\n"
 "PO-Revision-Date: 2024-03-16 13:21+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -15,215 +16,200 @@ msgstr ""
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
 "X-Poedit-WPHeader: widget_init.php\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: includes/ccw-admin-settings.php:15 widget_init.php:111
-msgid "Settings"
-msgstr "설정"
-
-#: includes/ccw-admin-settings.php:21 widget_init.php:199
-msgid "Crypto"
-msgstr "암호화"
-
-#: includes/ccw-admin-settings.php:21
-msgid "Crypto ID list"
-msgstr "암호 화폐 ID 목록"
-
-#: includes/ccw-admin-settings.php:30
-msgid "Fiat"
-msgstr "피아트(Fiat)"
-
-#: includes/ccw-admin-settings.php:38 widget_init.php:179
-msgid "Amount"
-msgstr "금액"
-
-#: includes/ccw-admin-settings.php:46
-msgid "Decimal places"
-msgstr "소수점 이하 자릿수"
-
-#: includes/ccw-admin-settings.php:54
-msgid "Font"
-msgstr "폰트"
-
-#: includes/ccw-admin-settings.php:69 widget_init.php:186
-msgid "Color"
-msgstr "색상"
-
-#: includes/ccw-admin-settings.php:73
-msgid "Random color"
-msgstr "랜덤 색"
-
-#: includes/ccw-admin-settings.php:78
-msgid "Border radius"
-msgstr "둥근모서리"
-
-#: includes/ccw-admin-settings.php:89 widget_init.php:188
-msgid "Options"
-msgstr "옵션"
-
-#: includes/ccw-admin-settings.php:92 widget_init.php:183
-msgid "Shadow"
-msgstr "그림자"
-
-#: includes/ccw-admin-settings.php:93 widget_init.php:191
-msgid "Fiat symbol"
-msgstr "피아트 기호"
-
-#: includes/ccw-admin-settings.php:94 widget_init.php:200
-msgid "Live"
-msgstr "라이브"
-
-#: includes/ccw-admin-settings.php:94
-msgid "price updates in real-time"
-msgstr "실시간 가격 업데이트"
-
-#: includes/ccw-admin-settings.php:95
-msgid "Signature"
-msgstr "서명"
-
-#: includes/ccw-admin-settings.php:103
-msgid "Preview"
-msgstr "미리보기"
-
-#: includes/ccw-admin-settings.php:112
-msgid "Shortcode"
-msgstr "숏코드"
-
-#: includes/ccw-admin-settings.php:127
-msgid "Help"
-msgstr "도움말"
-
-#: includes/ccw-admin-settings.php:129
-msgid "Official website"
-msgstr "공식 웹 사이트"
-
-#: includes/ccw-admin-settings.php:130
-msgid "Feel free, write if you will have any questions"
-msgstr "질문이 있으시면 적어주세요"
-
-#: includes/ccw-admin-settings.php:130
-msgid "Online support"
-msgstr "온라인 지원"
-
-#: includes/ccw-admin-settings.php:131
-msgid "Your might like it"
-msgstr "당신은 그것을 좋아할지도 모릅니다"
-
-#: includes/ccw-admin-settings.php:132
-msgid "Supported by"
-msgstr "지원"
-
-#: includes/ccw-admin-settings.php:133 widget_init.php:190
-msgid "Fiat money"
-msgstr "피아트 기호"
-
-#: widget_init.php:33
-msgid "Rate"
-msgstr "평점"
-
-#: widget_init.php:79
-msgid "Source:"
-msgstr "소스:"
-
-#. Plugin Name of the plugin/theme
-#: widget_init.php:180
+#. Plugin Name of the plugin
 msgid "Crypto Converter ⚡ Widget"
 msgstr "암호화 변환기 ⚡ 위젯"
 
-#: widget_init.php:181
-msgid "A simple block for displaying Crypto Converter ⚡ Widget."
-msgstr "간단한 암호화폐 변환기 ⚡ 위젯을 표시하는 블록입니다."
-
-#: widget_init.php:182
-msgid "Container"
-msgstr "컨테이너"
-
-#: widget_init.php:184
-msgid "Decimal Places"
-msgstr "소수점 이하 자릿수"
-
-#: widget_init.php:185
-msgid "Background Color"
-msgstr "배경 색상"
-
-#: widget_init.php:187
-msgid "Border Radius"
-msgstr "둥근모서리"
-
-#: widget_init.php:189
-msgid "Display"
-msgstr "디스플레이"
-
-#: widget_init.php:192
-msgid "Font Family"
-msgstr "폰트 패밀리"
-
-#: widget_init.php:193
-msgid "About"
-msgstr "정보"
-
-#: widget_init.php:194
-msgid "❤️ Rate plugin ★★★★★"
-msgstr "❤️ 플러그인 평가하기 ★★★★★"
-
-#: widget_init.php:195
-msgid "Widget"
-msgstr "위젯"
-
-#: widget_init.php:196
-msgid "DEMO 👀"
-msgstr "데모 👀"
-
-#: widget_init.php:197
-msgid "None"
-msgstr "없음"
-
-#: widget_init.php:198
-msgid "Converter"
-msgstr "변환기"
-
-#: widget_init.php:201
-msgid "Clear Colors"
-msgstr "색상 지우기"
-
-#. Plugin URI of the plugin/theme
+#. Plugin URI of the plugin
 msgid "https://co-w.io/"
 msgstr "https://co-w.io/"
 
-#. Description of the plugin/theme
-msgid ""
-"The Crypto Converter Widget is a magical and easy-to-use web tool with a "
-"beautiful UI, providing real-time cryptocurrency conversion for any website, "
-"and it's free with Gutenberg block support. Users can choose from "
-"approximately ≈170 fiat currencies and around ≈2,200 cryptocurrencies."
-msgstr ""
-"Crypto Converter Widget — 모든 웹사이트에서 무료로 암호화폐를 변환할 수 있는 "
-"아름다운 UI 실시간 웹 도구와 함께 마술적이고 사용하기 쉽습니다. 사용자는 ≈170"
-"개의 법정 화폐와 ≈2,200개의 암호화폐 중에서 선택할 수 있습니다."
+#. Description of the plugin
+msgid "Convert live cryptocurrency, fiat and precious-metal prices with a Gutenberg block, shortcode or widget-area embed. Standard usage needs no API key."
+msgstr "구텐베르크 블록, 쇼트코드 또는 위젯 영역에서 암호화폐, 법정화폐, 귀금속을 현재 시세로 환산하세요. 일반적인 사용에는 API 키가 필요하지 않습니다."
 
-#. Author of the plugin/theme
+#. Author of the plugin
 msgid "CurrencyRate.today"
 msgstr "CurrencyRate.today"
 
-#. Author URI of the plugin/theme
+#. Author URI of the plugin
 msgid "https://currencyrate.today/"
 msgstr "https://currencyrate.today/"
 
-#~ msgid "Please rate our free"
-#~ msgstr "무료로 평가 해주세요"
+msgid "Please rate our free"
+msgstr "무료로 평가 해주세요"
 
-#~ msgid "Your valuable feedback will help us improve."
-#~ msgstr "귀하의 소중한 의견은 개선하는 데 도움이됩니다."
+msgid "Your valuable feedback will help us improve."
+msgstr "귀하의 소중한 의견은 개선하는 데 도움이됩니다."
 
-#~ msgid "It will only take a few minutes"
-#~ msgstr "몇 분 밖에 걸리지 않습니다."
+msgid "It will only take a few minutes"
+msgstr "몇 분 밖에 걸리지 않습니다."
 
-#~ msgid "Rate it now"
-#~ msgstr "지금 평가"
+msgid "Rate it now"
+msgstr "지금 평가"
 
-#~ msgid "Rating"
-#~ msgstr "평가"
+msgid "Rating"
+msgstr "평가"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Base"
+msgstr ""
+
+msgid "Crypto ID list"
+msgstr "암호 화폐 ID 목록"
+
+msgid "Quote"
+msgstr ""
+
+msgid "Amount"
+msgstr "금액"
+
+msgid "Tax/Fee"
+msgstr ""
+
+msgid "Decimal places"
+msgstr "소수점 이하 자릿수"
+
+msgid "Locale"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Gradient"
+msgstr ""
+
+msgid "Random gradient"
+msgstr ""
+
+msgid "Degrees"
+msgstr ""
+
+msgid "Color"
+msgstr "색상"
+
+msgid "Random color"
+msgstr "랜덤 색"
+
+msgid "Options"
+msgstr "옵션"
+
+msgid "Rounded"
+msgstr ""
+
+msgid "Shadow"
+msgstr "그림자"
+
+msgid "Symbol"
+msgstr ""
+
+msgid "Stats"
+msgstr ""
+
+msgid "Border"
+msgstr ""
+
+msgid "Preview"
+msgstr "미리보기"
+
+msgid "Source:"
+msgstr "소스:"
+
+msgid "Shortcode"
+msgstr "숏코드"
+
+msgid "HTML code"
+msgstr ""
+
+msgid "Help"
+msgstr "도움말"
+
+msgid "Official website"
+msgstr "공식 웹 사이트"
+
+msgid "Feel free, write if you will have any questions"
+msgstr "질문이 있으시면 적어주세요"
+
+msgid "Online support"
+msgstr "온라인 지원"
+
+msgid "Your might like it"
+msgstr "당신은 그것을 좋아할지도 모릅니다"
+
+msgid "Supported by"
+msgstr "지원"
+
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "간단한 암호화폐 변환기 ⚡ 위젯을 표시하는 블록입니다."
+
+msgid "Container"
+msgstr "컨테이너"
+
+msgid "Decimal Places"
+msgstr "소수점 이하 자릿수"
+
+msgid "Background Color"
+msgstr "배경 색상"
+
+msgid "Style"
+msgstr ""
+
+msgid "Display"
+msgstr "디스플레이"
+
+msgid "Fiat money"
+msgstr "피아트 기호"
+
+msgid "Fiat symbol"
+msgstr "피아트 기호"
+
+msgid "Font Family"
+msgstr "폰트 패밀리"
+
+msgid "About"
+msgstr "정보"
+
+msgid "❤️ Rate plugin ★★★★★"
+msgstr "❤️ 플러그인 평가하기 ★★★★★"
+
+msgid "Widget"
+msgstr "위젯"
+
+msgid "DEMO 👀"
+msgstr "데모 👀"
+
+msgid "None"
+msgstr "없음"
+
+msgid "Converter"
+msgstr "변환기"
+
+msgid "Crypto"
+msgstr "암호화"
+
+msgid "Live"
+msgstr "라이브"
+
+msgid "Clear Colors"
+msgstr "색상 지우기"
+
+msgid "Rate"
+msgstr "평점"
+
+msgid "Crypto Converter Settings"
+msgstr ""

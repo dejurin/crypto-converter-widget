@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @version 3.1.1
+ * @version 3.3.5
  */
 
 // Exit if accessed directly.

@@ -1,7 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Crypto Converter ⚡ Widget\n"
-"POT-Creation-Date: 2024-03-16 13:24+0200\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.3.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
+"POT-Creation-Date: 2026-12-03T22:13:22+00:00\n"
 "PO-Revision-Date: 2024-03-16 13:24+0200\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -9,223 +10,206 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
-"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
 "X-Generator: Poedit 3.4.2\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
 "X-Poedit-WPHeader: widget_init.php\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
-"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
-#: includes/ccw-admin-settings.php:15 widget_init.php:111
-msgid "Settings"
-msgstr "الإعدادات"
-
-#: includes/ccw-admin-settings.php:21 widget_init.php:199
-msgid "Crypto"
-msgstr "التشفير"
-
-#: includes/ccw-admin-settings.php:21
-msgid "Crypto ID list"
-msgstr "قائمة معرف العملة المشفرة"
-
-#: includes/ccw-admin-settings.php:30
-msgid "Fiat"
-msgstr "فيات"
-
-#: includes/ccw-admin-settings.php:38 widget_init.php:179
-msgid "Amount"
-msgstr "الكمية"
-
-#: includes/ccw-admin-settings.php:46
-msgid "Decimal places"
-msgstr "منازل عشرية"
-
-#: includes/ccw-admin-settings.php:54
-msgid "Font"
-msgstr "الخط"
-
-#: includes/ccw-admin-settings.php:69 widget_init.php:186
-msgid "Color"
-msgstr "اللون"
-
-#: includes/ccw-admin-settings.php:73
-msgid "Random color"
-msgstr "لون عشوائي"
-
-#: includes/ccw-admin-settings.php:78
-msgid "Border radius"
-msgstr "تدوير حواف الحدود"
-
-#: includes/ccw-admin-settings.php:89 widget_init.php:188
-msgid "Options"
-msgstr "خيارات"
-
-#: includes/ccw-admin-settings.php:92 widget_init.php:183
-msgid "Shadow"
-msgstr "ظل"
-
-#: includes/ccw-admin-settings.php:93 widget_init.php:191
-msgid "Fiat symbol"
-msgstr "رمز فيات"
-
-#: includes/ccw-admin-settings.php:94 widget_init.php:200
-msgid "Live"
-msgstr "مباشر"
-
-#: includes/ccw-admin-settings.php:94
-msgid "price updates in real-time"
-msgstr "تحديثات الأسعار في الوقت الفعلي"
-
-#: includes/ccw-admin-settings.php:95
-msgid "Signature"
-msgstr "التوقيع"
-
-#: includes/ccw-admin-settings.php:103
-msgid "Preview"
-msgstr "معاينة"
-
-#: includes/ccw-admin-settings.php:112
-msgid "Shortcode"
-msgstr "اختصار"
-
-#: includes/ccw-admin-settings.php:127
-msgid "Help"
-msgstr "مساعدة"
-
-#: includes/ccw-admin-settings.php:129
-msgid "Official website"
-msgstr "الموقع الرسمي"
-
-#: includes/ccw-admin-settings.php:130
-msgid "Feel free, write if you will have any questions"
-msgstr "لا تتردد في الكتابة إذا كان لديك أي أسئلة"
-
-#: includes/ccw-admin-settings.php:130
-msgid "Online support"
-msgstr "دعم أون لاين"
-
-#: includes/ccw-admin-settings.php:131
-msgid "Your might like it"
-msgstr "قد يعجبك"
-
-#: includes/ccw-admin-settings.php:132
-msgid "Supported by"
-msgstr "مدعوم من"
-
-#: includes/ccw-admin-settings.php:133 widget_init.php:190
-msgid "Fiat money"
-msgstr "رمز فيات"
-
-#: widget_init.php:33
-msgid "Rate"
-msgstr "المعدل"
-
-#: widget_init.php:79
-msgid "Source:"
-msgstr "المصدر:"
-
-#. Plugin Name of the plugin/theme
-#: widget_init.php:180
+#. Plugin Name of the plugin
 msgid "Crypto Converter ⚡ Widget"
 msgstr "محول التشفير ⚡ القطعة"
 
-#: widget_init.php:181
-msgid "A simple block for displaying Crypto Converter ⚡ Widget."
-msgstr "كتلة بسيطة لعرض ويدجت محول العملات الرقمية ⚡."
-
-#: widget_init.php:182
-msgid "Container"
-msgstr "حاوية"
-
-#: widget_init.php:184
-msgid "Decimal Places"
-msgstr "منازل عشرية"
-
-#: widget_init.php:185
-msgid "Background Color"
-msgstr "لون الخلفية"
-
-#: widget_init.php:187
-msgid "Border Radius"
-msgstr "تدوير حواف الحدود"
-
-#: widget_init.php:189
-msgid "Display"
-msgstr "عرض"
-
-#: widget_init.php:192
-msgid "Font Family"
-msgstr "عائلة الخط"
-
-#: widget_init.php:193
-msgid "About"
-msgstr "حول"
-
-#: widget_init.php:194
-msgid "❤️ Rate plugin ★★★★★"
-msgstr "❤️ قيم الإضافة ★★★★★"
-
-#: widget_init.php:195
-msgid "Widget"
-msgstr "ويدجات"
-
-#: widget_init.php:196
-msgid "DEMO 👀"
-msgstr "ديمو 👀"
-
-#: widget_init.php:197
-msgid "None"
-msgstr "لا شيء"
-
-#: widget_init.php:198
-msgid "Converter"
-msgstr "المحول"
-
-#: widget_init.php:201
-msgid "Clear Colors"
-msgstr "ألوان واضحة"
-
-#. Plugin URI of the plugin/theme
+#. Plugin URI of the plugin
 msgid "https://co-w.io/"
 msgstr "‫https://co-w.io"
 
-#. Description of the plugin/theme
-msgid ""
-"The Crypto Converter Widget is a magical and easy-to-use web tool with a "
-"beautiful UI, providing real-time cryptocurrency conversion for any website, "
-"and it's free with Gutenberg block support. Users can choose from "
-"approximately ≈170 fiat currencies and around ≈2,200 cryptocurrencies."
-msgstr ""
-"أداة تحويل العملات المشفرة - هي أداة سحرية وسهلة الاستخدام مع أداة ويب في "
-"الوقت الحقيقي لواجهة مستخدم جميلة لتحويل العملات المشفرة لأي مواقع ويب "
-"مجانية. يمكن للمستخدمين الاختيار من بين العملات الورقية المتاحة بـ170 و 2200 "
-"من العملات المشفرة."
+#. Description of the plugin
+msgid "Convert live cryptocurrency, fiat and precious-metal prices with a Gutenberg block, shortcode or widget-area embed. Standard usage needs no API key."
+msgstr "حوّل بين العملات المشفرة والعملات التقليدية والمعادن الثمينة بالأسعار الحالية باستخدام مكوّن Gutenberg أو رمز قصير أو منطقة ودجات. لا يتطلب الاستخدام العادي مفتاح API."
 
-#. Author of the plugin/theme
+#. Author of the plugin
 msgid "CurrencyRate.today"
 msgstr "CurrencyRate.today"
 
-#. Author URI of the plugin/theme
+#. Author URI of the plugin
 msgid "https://currencyrate.today/"
 msgstr "‫https://currencyrate.today"
 
-#~ msgid "Please rate our free"
-#~ msgstr "يرجى تقييم لدينا مجانا"
+msgid "Please rate our free"
+msgstr "يرجى تقييم لدينا مجانا"
 
-#~ msgid "Your valuable feedback will help us improve."
-#~ msgstr "ستساعدنا ملاحظاتك القيمة على التحسين."
+msgid "Your valuable feedback will help us improve."
+msgstr "ستساعدنا ملاحظاتك القيمة على التحسين."
 
-#~ msgid "It will only take a few minutes"
-#~ msgstr "وسوف يستغرق سوى بضع دقائق"
+msgid "It will only take a few minutes"
+msgstr "وسوف يستغرق سوى بضع دقائق"
 
-#~ msgid "Rate it now"
-#~ msgstr "معدل الآن"
+msgid "Rate it now"
+msgstr "معدل الآن"
 
-#~ msgid "Rating"
-#~ msgstr "تقييم"
+msgid "Rating"
+msgstr "تقييم"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Base"
+msgstr ""
+
+msgid "Crypto ID list"
+msgstr "قائمة معرف العملة المشفرة"
+
+msgid "Quote"
+msgstr ""
+
+msgid "Amount"
+msgstr "الكمية"
+
+msgid "Tax/Fee"
+msgstr ""
+
+msgid "Decimal places"
+msgstr "منازل عشرية"
+
+msgid "Locale"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Gradient"
+msgstr ""
+
+msgid "Random gradient"
+msgstr ""
+
+msgid "Degrees"
+msgstr ""
+
+msgid "Color"
+msgstr "اللون"
+
+msgid "Random color"
+msgstr "لون عشوائي"
+
+msgid "Options"
+msgstr "خيارات"
+
+msgid "Rounded"
+msgstr ""
+
+msgid "Shadow"
+msgstr "ظل"
+
+msgid "Symbol"
+msgstr ""
+
+msgid "Stats"
+msgstr ""
+
+msgid "Border"
+msgstr ""
+
+msgid "Preview"
+msgstr "معاينة"
+
+msgid "Source:"
+msgstr "المصدر:"
+
+msgid "Shortcode"
+msgstr "اختصار"
+
+msgid "HTML code"
+msgstr ""
+
+msgid "Help"
+msgstr "مساعدة"
+
+msgid "Official website"
+msgstr "الموقع الرسمي"
+
+msgid "Feel free, write if you will have any questions"
+msgstr "لا تتردد في الكتابة إذا كان لديك أي أسئلة"
+
+msgid "Online support"
+msgstr "دعم أون لاين"
+
+msgid "Your might like it"
+msgstr "قد يعجبك"
+
+msgid "Supported by"
+msgstr "مدعوم من"
+
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "كتلة بسيطة لعرض ويدجت محول العملات الرقمية ⚡."
+
+msgid "Container"
+msgstr "حاوية"
+
+msgid "Decimal Places"
+msgstr "منازل عشرية"
+
+msgid "Background Color"
+msgstr "لون الخلفية"
+
+msgid "Style"
+msgstr ""
+
+msgid "Display"
+msgstr "عرض"
+
+msgid "Fiat money"
+msgstr "رمز فيات"
+
+msgid "Fiat symbol"
+msgstr "رمز فيات"
+
+msgid "Font Family"
+msgstr "عائلة الخط"
+
+msgid "About"
+msgstr "حول"
+
+msgid "❤️ Rate plugin ★★★★★"
+msgstr "❤️ قيم الإضافة ★★★★★"
+
+msgid "Widget"
+msgstr "ويدجات"
+
+msgid "DEMO 👀"
+msgstr "ديمو 👀"
+
+msgid "None"
+msgstr "لا شيء"
+
+msgid "Converter"
+msgstr "المحول"
+
+msgid "Crypto"
+msgstr "التشفير"
+
+msgid "Live"
+msgstr "مباشر"
+
+msgid "Clear Colors"
+msgstr "ألوان واضحة"
+
+msgid "Rate"
+msgstr "المعدل"
+
+msgid "Crypto Converter Settings"
+msgstr ""
