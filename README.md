@@ -1,7 +1,7 @@
 <h1 align="center">Crypto Converter ⚡ Widget 📟</h1>
 
 [![License](https://img.shields.io/github/license/dejurin/crypto-converter-widget?label=License)](./LICENSE)
-[![Bundle size (gzip)](https://img.shields.io/badge/gzip%20bundle-70.57%20kB-0A66C2)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
+[![Bundle size (gzip)](https://img.shields.io/badge/gzip%20bundle-70.98%20kB-0A66C2)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
 [![JS CDN](https://img.shields.io/badge/jsDelivr%20CDN-up-brightgreen?logo=jsdelivr&logoColor=white)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
 [![Assets](https://img.shields.io/badge/dynamic/json?label=assets%20total&query=%24.total&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdejurin%2Fcrypto-converter-widget%2Fmaster%2Fpublic%2Fassets-stats.json)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets-stats.json)
 [![Fiat](https://img.shields.io/badge/dynamic/json?label=fiat%20assets&query=%24.fiat&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdejurin%2Fcrypto-converter-widget%2Fmaster%2Fpublic%2Fassets-stats.json)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets-stats.json)
@@ -9,7 +9,7 @@
 [![WordPress Plugin Version](https://img.shields.io/wordpress/plugin/v/crypto-converter-widget?label=WordPress&logo=wordpress)](https://wordpress.org/plugins/crypto-converter-widget/)
 [![WordPress Installs](https://img.shields.io/wordpress/plugin/installs/crypto-converter-widget?label=Installs&logo=wordpress&color=blue)](https://wordpress.org/plugins/crypto-converter-widget/)
 
-The **[Crypto Converter Widget](https://co-w.io)** is a lightweight JavaScript Web Component for adding crypto, fiat and commodity conversion to any website through a single CDN script. It works with symbol-based settings such as `BTC`, `ETH`, `USD` and `EUR`, requires no API key for normal usage, and uses a resilient provider pipeline built around CoinLore, MoneyConvert, Coinbase and OKX. The widget includes local caching, reactive HTML attributes, theme controls and a public asset manifest with ≈14k crypto symbols plus fiat and commodity entries.
+The **[Crypto Converter Widget](https://co-w.io)** converts cryptocurrencies, fiat currencies and precious metals in the browser. Set the base and quote by symbol and load one script. Standard usage requires no API key.
 
 ---
 
@@ -22,9 +22,9 @@ The **[Crypto Converter Widget](https://co-w.io)** is a lightweight JavaScript W
 - [Example](#example-html-code-)
 - [For Developers](#for-developers-)
 - [WordPress Plugin](#wordpress-plugin)
-- [Layers](#layers)
+- [Market data and attribution](#market-data-and-attribution)
 - [Changelog](#changelog-%EF%B8%8F)
-- [Cryptocurrencies id list](https://github.com/dejurin/crypto-converter-widget/blob/master/list.md)
+- [Supported symbols](https://github.com/dejurin/crypto-converter-widget/blob/master/list.md)
 
 ## DEMO 👀 **[Example 1](https://bitcoin-pulse.pages.dev/)** | **[Example 2](https://co-w.io/)**
 
@@ -34,15 +34,15 @@ The **[Crypto Converter Widget](https://co-w.io)** is a lightweight JavaScript W
 
 - [x] 🔑 No API key required for standard crypto, fiat and commodity conversion;
 - [x] 🧩 Drop-in Web Component: install with one CDN script and HTML attributes;
-- [x] ⚡ Reliable pricing pipeline with CoinLore + MoneyConvert as the primary source;
-- [x] 🛡️ Automatic fallback to Coinbase and OKX when the primary route is unavailable;
+- [x] Crypto prices from CoinSpectrum and fiat or metal rates from MoneyConvert.
+- [x] Visible error and retry when a fresh rate is unavailable.
 - [x] ₿ Symbol-based configuration for `BTC`, `ETH`, `USD`, `EUR` and thousands of other assets;
 - [x] 💵 Supports crypto assets, fiat currencies, tokens, blockchains and commodities;
-- [x] 📚 CDN asset manifest with CoinLore IDs for crypto plus legacy fiat and commodity entries;
+- [x] A searchable catalog with named markets and project-owned PNG icons.
 - [x] 🎛️ Reactive settings for amount, base, quote, locale, tax, decimals, theme and display options;
 - [x] 🌈 Custom colors, CSS backgrounds and gradients for brand-friendly embeds;
 - [x] 🌗 Light, dark and auto themes;
-- [x] 🧠 Local asset metadata cache with live crypto polling and short-lived fiat rate cache;
+- [x] Shared market requests across widgets on a page.
 - [x] 💱 Works as a compact exchange-rate widget or an interactive currency converter;
 - [x] ☁️ Hosted on jsDelivr over HTTPS, with versioned and `latest` bundle paths;
 - [x] 🧾 SEO-friendly custom-element markup with no required build step;
@@ -52,7 +52,7 @@ The **[Crypto Converter Widget](https://co-w.io)** is a lightweight JavaScript W
 
 ### Install 🖥️
 
-0. Copy [example](#example-) below and set your attributes customize.
+0. Copy [example](#example-html-code-) below and set your attributes customize.
 1. Enjoy.
 
 ---
@@ -80,7 +80,7 @@ The **[Crypto Converter Widget](https://co-w.io)** is a lightweight JavaScript W
 >
 <script
   async
-  src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js"
+  src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.3.5/dist/3.3.5.min.js"
 ></script>
 <!-- /Crypto Converter ⚡ Widget -->
 ```
@@ -159,108 +159,24 @@ asset ids.
 
 ---
 
-### Layers
+### Market data and attribution
 
-The widget keeps the public API symbol-based: webmasters configure `BTC`,
-`ETH`, `USD`, `EUR`, `XAU` and similar symbols. Provider-specific metadata is
-resolved internally from the CDN asset manifest.
+Crypto market data by [CoinSpectrum](https://coin-spectrum.com/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We normalize asset identities, match local artwork and calculate cross rates. [API documentation](https://coin-spectrum.com/api/).
 
-#### Asset manifest
+The widget fetches one live USD snapshot per active page per minute. A market can have one exchange. The converter rejects expired snapshots (five minutes), missing markets and invalid prices. For projects sharing a ticker, it verifies the reference price against the named asset. [MoneyConvert](https://moneyconvert.net/) supplies fiat and metal rates. Amounts stay in the browser.
 
-The v3 widget uses a two-stage manifest flow:
+The release catalog is in [dist/assets-3.3.5.json](dist/assets-3.3.5.json). Pick an asset by its public code. For example, MNT is the Mongolian tögrög and CRYPTO-MNT is Mantle. Newly observed markets are available with a CRYPTO- prefix and a neutral initial until their identity and artwork have been reviewed. The full picker updates from the market snapshot. Icons are served from this repository’s `@latest/assets/` directory on jsDelivr.
 
-```plaintext
-https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets_runtime_V3.json?v=YYYY-MM-DD
-https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets_catalog_V3.json?v=YYYY-MM-DD
-```
+The script loads the catalog from its own directory and caches it locally for 24 hours. Self-hosted installs should place the JS and JSON together.
 
-Runtime does not call CoinLore `/api/assets/`. The runtime manifest (`*_runtime_V3`)
-drives the picker list and fast startup path, while the catalog manifest (`*_catalog_V3`)
-keeps the full dataset for local fallback resolution. The legacy
-`public/assets.json` remains available for older builds, the website and WordPress
-integrations.
-
-Asset cache:
-
-- keys: `co-w.io_ccw_assets_runtime_V3`, `co-w.io_ccw_assets_catalog_V3`
-- schemaVersion: `3`
-- validity: `24h`
-
-#### Pricing
-
-- 🟠 Crypto assets use CoinLore ticker: `https://api.coinlore.net/api/ticker/?id=...`
-- ⏱️ Crypto prices are polled every `5s` and are not cached between polling ticks.
-- 🟢 Fiat and commodity rates use MoneyConvert: `https://cdn.moneyconvert.net/api/latest.json`
-- 🧠 MoneyConvert rates are cached for `60s`; `USD` is treated as `1`.
-- 🧮 Pair conversion is calculated as `base USD value / quote USD value`.
-
-#### Fallback order
-
-1. CoinLore + MoneyConvert primary path.
-2. Coinbase fallback.
-3. OKX fallback.
-4. CoinDesk fallback only when an API key is provided.
-5. CryptoCompare fallback only when an API key is provided.
-
-CoinDesk and CryptoCompare are not part of the no-key hot path. The widget also
-ignores stale in-flight responses, so an older provider response cannot overwrite
-a newer selected pair.
-
-The UI displays only data that the active provider actually supplies. For
-example, 24h change can be shown when available, but high, low and open values
-are not fabricated when a provider does not return them.
-
-#### Runtime flow
-
-```plaintext
-┌──────────────────────────────────────────┐
-│ <crypto-converter-widget> is mounted     │
-└──────────────────────────────────────────┘
-                    ↓
-┌──────────────────────────────────────────┐
-│ Normalize attributes and saved settings  │
-│ - base / quote remain symbols            │
-│ - decimal-places maps to decimal         │
-│ - background-color maps to CSS styling   │
-└──────────────────────────────────────────┘
-                    ↓
-┌──────────────────────────────────────────┐
-│ Resolve asset metadata                   │
-│ 1. Use localStorage cache if schema = 3  │
-│ 2. Fetch public/assets_runtime_V3.json │
-│    and public/assets_catalog_V3.json       │
-│ 3. Store runtime/catalog manifest cache for 24h │
-│ 4. Keep public API symbol-based          │
-└──────────────────────────────────────────┘
-                    ↓
-┌──────────────────────────────────────────┐
-│ Price pipeline                           │
-│ 1. CoinLore + MoneyConvert composite     │
-│    - crypto ticker by CoinLore ID        │
-│    - fiat/commodity rates from USD table │
-│    - pair = base USD / quote USD         │
-│ 2. Coinbase fallback                     │
-│ 3. OKX fallback                          │
-│ 4. Legacy API-key fallback, if provided  │
-└──────────────────────────────────────────┘
-                    ↓
-┌──────────────────────────────────────────┐
-│ Render result                            │
-│ - converted amount                       │
-│ - optional localized symbol              │
-│ - supported 24h movement data            │
-│ - no fabricated unsupported stats        │
-└──────────────────────────────────────────┘
-                    ↓
-┌──────────────────────────────────────────┐
-│ If no provider can price the pair,       │
-│ show a controlled error state            │
-└──────────────────────────────────────────┘
-```
-
----
+With `stat="true"`, crypto and USD pairs load the shared 24-hour minute history in the background. Available exchange counts, trading volume and open interest appear with the current quote. The standard converter loads prices without requesting the history file.
 
 ### Changelog ✳️
+
+#### [3.3.5] - 2026-12-04
+
+- Switched the standalone widget to CoinSpectrum, added quote expiry checks, and moved the searchable catalog into a separately cached JSON file.
+
 
 #### [3.3.4] - 2026-08-19
 

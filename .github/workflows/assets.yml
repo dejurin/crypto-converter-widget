@@ -1,68 +1,13 @@
-name: Assets
-
-on:
-  push:
-    branches:
-    - master
-  schedule:
-    - cron: "0 3 * * *" # Run every day at 03:00
-  workflow_dispatch: # Run manually
-
+name: Release asset checks
+on: [push, pull_request, workflow_dispatch]
 permissions:
-  contents: write
-
+  contents: read
 jobs:
-  parse:
+  validate:
     runs-on: ubuntu-latest
-
     steps:
       - uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-
-      - name: Generate public asset manifests
-        run: |
-          set -euo pipefail
-          python3 scripts/assets_stats.py
-          node scripts/generate-assets-manifests.mjs --coinlore public/assets_v3.json --legacy public/assets.json --out public
-          python3 - <<'PY'
-          import json
-
-          with open("public/assets_runtime_V3.json", "r", encoding="utf-8") as file:
-            runtime = json.load(file)
-          with open("public/assets_catalog_V3.json", "r", encoding="utf-8") as file:
-            catalog = json.load(file)
-
-          required = ["BTC", "ETH"]
-          for symbol in required:
-            if not any(item[0] == symbol for item in runtime["crypto"]):
-              raise SystemExit(f"Missing required crypto in runtime manifest: {symbol}")
-            if not any(item[0] == symbol for item in catalog["crypto"]):
-              raise SystemExit(f"Missing required crypto in catalog manifest: {symbol}")
-
-          for symbol in ["USD", "EUR", "UAH", "XAU", "XAG", "XPD", "XPT"]:
-            if not any(item[0] == symbol for item in runtime["money"]):
-              raise SystemExit(f"Missing required money in runtime manifest: {symbol}")
-            if not any(item[0] == symbol for item in catalog["money"]):
-              raise SystemExit(f"Missing required money in catalog manifest: {symbol}")
-          PY
-
-      - name: Commit and push updated asset manifests
-        run: |
-          git config --global user.email "dejurin@users.noreply.github.com"
-          git config --global user.name "dejurin"
-          git add public/assets-stats.json public/assets_runtime_V3.json public/assets_catalog_V3.json
-          if git diff --cached --quiet; then
-            echo "public asset manifests are already up to date"
-            exit 0
-          fi
-          git commit -m "Update asset manifests"
-          git push
+      - run: python3 scripts/check-release.py
