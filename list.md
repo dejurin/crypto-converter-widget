@@ -1,6 +1,6 @@
 # Supported cryptocurrency markets
 
-The converter refreshes available markets from CoinSpectrum. The following codes and local artwork belong to the 3.3.5 release catalog.
+The converter refreshes available markets from CoinSpectrum. The following codes and local artwork belong to the 3.3.6 release catalog.
 
 | Embed code | Project | Local icon |
 | --- | --- | --- |

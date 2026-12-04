@@ -1,7 +1,7 @@
 <h1 align="center">Crypto Converter ⚡ Widget 📟</h1>
 
 [![License](https://img.shields.io/github/license/dejurin/crypto-converter-widget?label=License)](./LICENSE)
-[![Bundle size (gzip)](https://img.shields.io/badge/gzip%20bundle-70.98%20kB-0A66C2)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
+[![Bundle size (gzip)](https://img.shields.io/badge/gzip%20bundle-75.47%20kB-0A66C2)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
 [![JS CDN](https://img.shields.io/badge/jsDelivr%20CDN-up-brightgreen?logo=jsdelivr&logoColor=white)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
 [![Assets](https://img.shields.io/badge/dynamic/json?label=assets%20total&query=%24.total&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdejurin%2Fcrypto-converter-widget%2Fmaster%2Fpublic%2Fassets-stats.json)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets-stats.json)
 [![Fiat](https://img.shields.io/badge/dynamic/json?label=fiat%20assets&query=%24.fiat&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdejurin%2Fcrypto-converter-widget%2Fmaster%2Fpublic%2Fassets-stats.json)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets-stats.json)
@@ -34,8 +34,8 @@ The **[Crypto Converter Widget](https://co-w.io)** converts cryptocurrencies, fi
 
 - [x] 🔑 No API key required for standard crypto, fiat and commodity conversion;
 - [x] 🧩 Drop-in Web Component: install with one CDN script and HTML attributes;
-- [x] Crypto prices from CoinSpectrum and fiat or metal rates from MoneyConvert.
-- [x] Visible error and retry when a fresh rate is unavailable.
+- [x] Live Kraken spot quotes for supported crypto markets, CoinSpectrum snapshots and MoneyConvert fiat or metal rates.
+- [x] Two automatic retries after a transient failure, with an inline refresh control when needed.
 - [x] ₿ Symbol-based configuration for `BTC`, `ETH`, `USD`, `EUR` and thousands of other assets;
 - [x] 💵 Supports crypto assets, fiat currencies, tokens, blockchains and commodities;
 - [x] A searchable catalog with named markets and project-owned PNG icons.
@@ -95,7 +95,7 @@ You can find many uses for this widget, not just on the website. See how I did a
 
 The recommended embed uses `@latest/dist/latest.min.js`. It follows new tagged releases as CDN and browser caches refresh. A page using a pinned script stays on that release until its embed URL changes.
 
-[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.3.5 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.3.5/dist/3.3.5.min.js)
+[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.3.6 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.3.6/dist/3.3.6.min.js)
 
 ---
 
@@ -144,6 +144,7 @@ asset ids.
 | background-color | CSS color                  | -       | ☑️       | Sets a custom background color. Examples: `#8E2DE2`, `rgb(20 20 20)`.                              |
 | background       | CSS background value       | -       | ☑️       | Sets a full CSS background, including gradients. Overrides simple color styling when provided.     |
 | name             | string                     | -       | ☑️       | Optional display/integration label for site builders and generated embed flows.                    |
+| streaming        | boolean                    | true    | ☑️       | Enables Kraken streaming for supported markets. Set to false to use HTTP pricing only.             |
 | api-key          | string                     | -       | ☑️       | Optional key for legacy provider fallback paths. Standard v3 usage does not require it.            |
 | apiKey           | JavaScript property string | -       | ☑️       | Property-based compatibility alias for integrations that set values from JavaScript.               |
 
@@ -161,15 +162,22 @@ asset ids.
 
 Crypto market data by [CoinSpectrum](https://coin-spectrum.com/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We normalize asset identities, match local artwork and calculate cross rates. [API documentation](https://coin-spectrum.com/api/).
 
-The widget fetches one live USD snapshot per active page per minute. A market can have one exchange. The converter rejects expired snapshots (five minutes), missing markets and invalid prices. For projects sharing a ticker, it verifies the reference price against the named asset. [MoneyConvert](https://moneyconvert.net/) supplies fiat and metal rates. Amounts stay in the browser.
+For 14 supported USD instruments, the widget opens a shared public Kraken spot WebSocket while requesting HTTP prices. Allow `wss://ws.kraken.com` in `connect-src` if your embed has a Content Security Policy. Kraken ticks are eligible for 120 seconds.
 
-The release catalog is in [dist/assets-3.3.5.json](dist/assets-3.3.5.json). Pick an asset by its public code. For example, MNT is the Mongolian tögrög and CRYPTO-MNT is Mantle. Newly observed markets are available with a CRYPTO- prefix and a neutral initial until their identity and artwork have been reviewed. The full picker updates from the market snapshot. Icons are served from this repository’s `@latest/assets/` directory on jsDelivr.
+The widget shares the CoinSpectrum USD snapshot across the page. A market can have one exchange. The converter rejects expired snapshots (five minutes), missing markets and invalid prices. For projects sharing a ticker, it verifies the reference price against the named asset. [MoneyConvert](https://moneyconvert.net/) supplies fiat and metal rates. Amounts stay in the browser.
+
+The release catalog is in [dist/assets-3.3.6.json](dist/assets-3.3.6.json). Pick an asset by its public code. For example, MNT is the Mongolian tögrög and CRYPTO-MNT is Mantle. Newly observed markets are available with a CRYPTO- prefix and a neutral initial until their identity and artwork have been reviewed. The full picker updates from the market snapshot. Icons are served from this repository’s `@latest/assets/` directory on jsDelivr.
 
 The script loads the catalog from its own directory and caches it locally for 24 hours. Self-hosted installs should place the JS and JSON together.
 
 With `stat="true"`, crypto and USD pairs load the shared 24-hour minute history in the background. Available exchange counts, trading volume and open interest appear with the current quote. The standard converter loads prices without requesting the history file.
 
 ### Changelog ✳️
+
+#### [3.3.6] - 2026-12-04
+
+- Added shared Kraken spot streaming for supported markets and automatic recovery after transient failures. A valid quote stays visible during reconnects.
+- Moved manual refresh into the amount field to keep the widget height stable. The displayed amount retains its last movement color, and the bolt pulses on a new price movement.
 
 #### [3.3.5] - 2026-12-04
 
