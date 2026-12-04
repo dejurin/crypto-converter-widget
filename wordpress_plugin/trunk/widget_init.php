@@ -7,7 +7,7 @@
 /*
 Plugin Name: Crypto Converter ⚡ Widget
 Plugin URI: https://co-w.io/
-Description: Convert live cryptocurrency, fiat and precious-metal prices with a Gutenberg block, shortcode or widget-area embed. Standard usage needs no API key.
+Description: The Crypto Converter Widget for WordPress is a secure, fast, and intuitive plugin that instantly turns your website into a real-time cryptocurrency and fiat currency converter. Offering seamless integration without API keys or complicated setup, this powerful tool supports ≈2k crypto symbols plus fiat and commodity entries—all with elegant styling, dark-theme compatibility, and built-in caching to keep your site lightning-fast.
 Version: 3.3.5
 Author: CurrencyRate.today
 Author URI: https://currencyrate.today/

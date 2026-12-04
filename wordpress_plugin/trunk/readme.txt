@@ -9,14 +9,14 @@ Stable tag: 3.3.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Cryptocurrency, currency and precious-metal converter with a Gutenberg block and shortcode. No API key required.
+Live converter for ≈2k crypto, fiat and commodity symbols: Gutenberg block, shortcode, themes and no API key.
 
 == 📌 Description ==
 Crypto Converter Widget adds a lightweight, customizable converter to WordPress. Use it as a Gutenberg block, shortcode, or widget-area embed to show live crypto, fiat, token, blockchain, and commodity conversion on posts, pages, and sidebars.
 
 The plugin is built around a browser-native Web Component, so the public markup stays simple and the interface remains easy to customize from WordPress. Standard usage does not require API keys or server-side setup.
 
-It supports CoinSpectrum crypto markets, fiat currencies and precious metals. You can configure base and quote assets, amount, decimal precision, locale, tax/fee adjustment, fiat symbols, light/dark/auto themes, rounded corners, borders, shadows, custom colors, and gradients.
+It supports ≈2k crypto symbols plus fiat and commodity entries. You can configure base and quote assets, amount, decimal precision, locale, tax/fee adjustment, fiat symbols, light/dark/auto themes, rounded corners, borders, shadows, custom colors, and gradients.
 
 [DEMO](https://co-w.io/) 👀 
 [DEMO](https://bitcoin-pulse.pages.dev/) 👀 
@@ -29,7 +29,7 @@ Learn more on the official website: [CO-W.io](https://co-w.io/) | [GitHub](https
 * 🔑 No API key required for standard usage;
 * 📟 Gutenberg block, shortcode, and widget-area support;
 * 💵 Crypto, fiat, token, blockchain, and commodity conversion;
-* ₿ CoinSpectrum crypto markets, fiat currencies and precious metals;
+* ₿ ≈2k crypto symbols plus fiat and commodity entries;
 * 💱 Works as an exchange-rate widget or interactive currency converter;
 * ⚙️ Settings for amount, base, quote, locale, decimals, tax/fee, and symbol display;
 * 🌗 Light, dark, and auto themes;
@@ -79,7 +79,7 @@ Use the "Crypto Converter ⚡ Widget" Gutenberg block, or paste the shortcode in
 Yes. The shortcode works in posts, pages, classic editor content, widget areas, and site-editor template parts that support shortcodes.
 
 = Which assets can I use? =
-Use symbol-based values such as `BTC`, `ETH`, `USD`, `EUR`, or `XAU`. The widget supports CoinSpectrum crypto markets, fiat currencies and precious metals.
+Use symbol-based values such as `BTC`, `ETH`, `USD`, `EUR`, or `XAU`. The widget supports ≈2k crypto symbols plus fiat and commodity entries.
 
 = Can I customize the design? =
 Yes. You can use light, dark, or auto theme mode, rounded corners, border, shadow, custom background color, and CSS gradients.
@@ -134,7 +134,7 @@ Updated widget assets, Gutenberg block compatibility, attribution styling, metad
 == Changelog ==
 
 = 3.3.5 =
-* Use CoinSpectrum live prices and a shared asset catalog for the block, settings and front end.
+* Use live prices and a shared asset catalog for the block, settings and front end.
 * Load the bundled asset catalog separately and reuse it across selectors.
 * Preserve currency codes and distinguish same-symbol crypto projects.
 * Reject expired quotes and use initials for unverified logos.

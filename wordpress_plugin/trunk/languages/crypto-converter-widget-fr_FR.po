@@ -29,8 +29,8 @@ msgid "https://co-w.io/"
 msgstr "https://co-w.io/"
 
 #. Description of the plugin
-msgid "Convert live cryptocurrency, fiat and precious-metal prices with a Gutenberg block, shortcode or widget-area embed. Standard usage needs no API key."
-msgstr "Convertissez cryptomonnaies, devises et métaux précieux aux cours actuels avec un bloc Gutenberg, un code court ou une zone de widgets. Aucun accès par clé API n’est requis pour l’utilisation standard."
+msgid "The Crypto Converter Widget for WordPress is a secure, fast, and intuitive plugin that instantly turns your website into a real-time cryptocurrency and fiat currency converter. Offering seamless integration without API keys or complicated setup, this powerful tool supports ≈2k crypto symbols plus fiat and commodity entries—all with elegant styling, dark-theme compatibility, and built-in caching to keep your site lightning-fast."
+msgstr "Crypto Converter Widget pour WordPress est une extension sûre, rapide et intuitive qui transforme votre site en convertisseur de cryptomonnaies et de devises en temps réel. Sans clé API ni configuration complexe, elle prend en charge environ 2 000 symboles de cryptomonnaies, ainsi que des devises et des matières premières. Son interface soignée s’adapte aux thèmes sombres et son cache intégré préserve la rapidité du site."
 
 #. Author of the plugin
 msgid "CurrencyRate.today"
