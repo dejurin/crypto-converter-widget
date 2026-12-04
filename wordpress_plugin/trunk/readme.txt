@@ -5,7 +5,7 @@ Donate link: https://currencyrate.today/
 Tested up to: 7.2
 Requires at least: 3.1
 Requires PHP: 5.4
-Stable tag: 3.3.5
+Stable tag: 3.3.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -100,6 +100,8 @@ Tested locally with WordPress 7.1.5 and WordPress 7.2 Release Candidate 4.
 
 == External services ==
 
+For supported crypto assets, the visitor's browser connects to Kraken's public spot WebSocket at `wss://ws.kraken.com/v2` to display price updates. Kraken receives the visitor's IP address and the subscribed market symbols. The amount stays in the browser. Use `[crypto-converter-widget streaming="false"]` to use HTTP pricing only. [Kraken terms](https://www.kraken.com/legal) and [privacy notice](https://www.kraken.com/legal/privacy).
+
 The converter downloads a shared USD market snapshot from [CoinSpectrum](https://coin-spectrum.com/api/). When multiple projects share a ticker it also requests the relevant public asset slug. When statistics are enabled, the widget also loads available 24-hour history in the background. CoinSpectrum market data is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This plugin matches symbols and computes cross rates from that data.
 
 Fiat and metal rates come from [MoneyConvert](https://moneyconvert.net/). Icons are requested by filename from the project's @latest/assets/ directory on [jsDelivr](https://www.jsdelivr.com/terms/privacy-policy). These services receive the visitor's network address. The widget calculates the entered amount in the browser.
@@ -115,6 +117,9 @@ Fiat and metal rates come from [MoneyConvert](https://moneyconvert.net/). Icons 
 8. screenshot-8.jpg - Example website integration.
 
 == Upgrade Notice ==
+
+= 3.3.6 =
+Adds live Kraken prices and automatic retries. Existing shortcodes and blocks continue to work.
 
 = 3.3.5 =
 Refreshes the crypto catalog and changes the price provider. Check saved custom symbols in the asset picker after upgrading.
@@ -132,6 +137,11 @@ Updated widget assets, Gutenberg block compatibility, attribution styling, metad
 🚀 Please update the widget as soon as possible to make it work properly;
 
 == Changelog ==
+
+= 3.3.6 =
+* Update the bundled widget to 3.3.6 with shared Kraken live prices for supported markets.
+* Retry temporary failures in the background and show a refresh control inside the amount field when needed.
+* Keep the last price movement visible in green or red and pulse the activity indicator when the displayed price changes.
 
 = 3.3.5 =
 * Use live prices and a shared asset catalog for the block, settings and front end.

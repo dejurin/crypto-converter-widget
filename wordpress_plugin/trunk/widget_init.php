@@ -1,14 +1,14 @@
 <?php
 
 /**
- * @version 3.3.5
+ * @version 3.3.6
  */
 
 /*
 Plugin Name: Crypto Converter ⚡ Widget
 Plugin URI: https://co-w.io/
 Description: The Crypto Converter Widget for WordPress is a secure, fast, and intuitive plugin that instantly turns your website into a real-time cryptocurrency and fiat currency converter. Offering seamless integration without API keys or complicated setup, this powerful tool supports ≈2k crypto symbols plus fiat and commodity entries—all with elegant styling, dark-theme compatibility, and built-in caching to keep your site lightning-fast.
-Version: 3.3.5
+Version: 3.3.6
 Author: CurrencyRate.today
 Author URI: https://currencyrate.today/
 License: GPLv2 or later
@@ -22,7 +22,7 @@ if (!defined('ABSPATH')) {
 } // Exit if accessed directly
 
 define('CCW_NAME', 'Crypto Converter ⚡ Widget');
-define('CCW_VERSION', '3.3.5');
+define('CCW_VERSION', '3.3.6');
 define('CCW_PLUGIN_SLUG', 'crypto-converter-widget');
 
 class CCW_Crypto_Converter_Widget
@@ -35,7 +35,7 @@ class CCW_Crypto_Converter_Widget
     protected $allowed_attr = [
         'base', 'quote', 'amount', 'decimal', 'theme',
         'locale', 'tax', 'background', 'background-color',
-        'rounded', 'shadow', 'symbol', 'stat', 'border'
+        'rounded', 'shadow', 'symbol', 'stat', 'border', 'streaming'
     ];
 
     public static function get_instance()

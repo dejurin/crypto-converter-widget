@@ -1,5 +1,5 @@
 /**
- * @version 3.3.5
+ * @version 3.3.6
  * @since 2.0.0
  */
 (function (blocks, editor, element, components) {

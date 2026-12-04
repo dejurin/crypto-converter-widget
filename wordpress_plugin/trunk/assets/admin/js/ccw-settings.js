@@ -3,7 +3,7 @@
  *
  */
 /**
- * @version 3.3.5
+ * @version 3.3.6
  */
 jQuery(document).ready(function () {
   var { gradients, assetsUrl, allowed_attr } = ccwData;
