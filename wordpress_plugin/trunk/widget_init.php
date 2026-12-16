@@ -7,7 +7,7 @@
 /*
 Plugin Name: Crypto Converter ⚡ Widget
 Plugin URI: https://co-w.io/
-Description: Add a cryptocurrency, fiat currency and precious metals converter with a block or shortcode. Search over 14,000 assets locally. No API key required.
+Description: Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required.
 Version: 3.4.0
 Author: CurrencyRate.today
 Author URI: https://currencyrate.today/

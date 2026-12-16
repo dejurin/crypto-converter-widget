@@ -9,22 +9,30 @@ Stable tag: 3.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Add a cryptocurrency, fiat currency and precious metals converter with a block or shortcode. Search over 14,000 assets locally. No API key required.
+Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required.
 
 == Description ==
 
-Crypto Converter Widget lets visitors convert between cryptocurrencies, fiat currencies and precious metals. Add the block to a post or page, or paste a shortcode into a sidebar or template that supports shortcodes.
+Crypto Converter Widget is a free, lightweight WordPress plugin that lets visitors convert between cryptocurrencies, fiat currencies and precious metals without leaving your site.
 
-Base cryptocurrency prices are aggregated from multiple exchanges, taking trading volume, liquidity and price consistency into account. Supported markets also receive live updates. CurrencyRate.Today supplies fiat and precious metal rates.
-
-The local catalog in version 3.4.0 includes 14,814 cryptocurrencies, 162 fiat currencies and 4 precious metals. Search by symbol, name or ID. The plugin includes the widget script, catalog and available icons. Only market data comes from external services during normal use.
+Add a Gutenberg block to a post or page, or paste a shortcode into a sidebar or template that supports shortcodes. Choose a pair like BTC/USD and customize the design to match your site. No coding or API key required.
 
 = Features =
 
-* Choose a pair, starting amount, fee or tax, number format and up to eight decimal places.
-* Select a light, dark or automatic theme, a solid color or a gradient. Adjust the border, shadow and rounded corners.
-* Show the 24-hour price change and trading volume when available. Stats are off by default.
-* Let visitors type without interrupting their input. The displayed rate and statistics catch up when they leave the field.
+* ⚡ **Live rates.** Visitors can follow price changes on supported markets without refreshing the page.
+* 🔎 **Local search.** Find assets by name, symbol or ID. The built-in catalog includes 14,814 cryptocurrencies, 162 fiat currencies and 4 precious metals.
+* 🎨 **Custom design.** Choose a light, dark or automatic theme. Set a background color or gradient and adjust the border, shadow and rounded corners.
+* 🧮 **Flexible calculations.** Set a starting amount, include a fee or tax, and choose a number format with up to eight decimal places.
+* 📊 **Optional statistics.** Show the 24-hour price change and trading volume when available. Stats are off by default.
+* ⌨️ **Uninterrupted typing.** The displayed rate and statistics pause while a visitor edits an amount and refresh when they leave the field.
+
+= Where do the rates come from? =
+
+Base crypto prices reflect recent trades on multiple cryptocurrency exchanges. Prices are converted to US dollars for comparison. The calculation takes into account trading volume, liquidity and how closely prices agree across exchanges. Unusual prices and markets with very little trading may be excluded. [Read the pricing methodology](https://www.coinlore.com/methodology).
+
+On supported markets, fresh prices from live trades take priority. If updates stop, the widget switches back to the most recent base price, provided it is still current.
+
+CurrencyRate.Today supplies exchange rates for fiat currencies and precious metals.
 
 [Try the converter](https://co-w.io/) | [Example site](https://bitcoin-pulse.pages.dev/) | [Project on GitHub](https://github.com/dejurin/crypto-converter-widget)
 
@@ -64,7 +72,7 @@ No. The catalog lists assets you can select. A current quote depends on recent m
 
 = Does every page load the full catalog? =
 
-Common pairs such as BTC/USD can start without it. Opening a picker loads the local catalog on demand. Some older codes without an ID may also need a local lookup.
+The plugin includes the widget script, catalog and available icons. Common pairs such as BTC/USD can start without loading the full catalog. Opening an asset picker loads it on demand. Some older codes without an ID may also need a local lookup.
 
 = Can I disable streaming? =
 
@@ -74,17 +82,17 @@ Turn off live updates or use `[crypto-converter-widget base="BTC" quote="USD" st
 
 Choose a maximum from 0 to 8. The result does not add trailing zeros. The widget preserves what visitors type while they edit the amount.
 
+= What data does the widget send? =
+
+When you view the converter on a page or preview it in the editor or settings, your browser requests market data. The services receive your IP address and standard connection details. Requests for crypto prices include asset IDs or trading symbols. Asset searches and conversions run locally. The widget does not send your search terms, amounts, fees or post content to these services.
+
+* Crypto prices and statistics — [Terms](https://www.coinlore.com/terms-of-use) · [Privacy](https://www.coinlore.com/privacy-policy)
+* Live market updates — [Terms](https://www.kraken.com/legal) · [Privacy](https://www.kraken.com/legal/privacy)
+* Fiat and precious metal rates — [Terms](https://moneyconvert.net/company/terms/) · [Privacy](https://moneyconvert.net/company/privacy-policy/)
+
 = Where can I get support? =
 
 Visit the [WordPress support forum](https://wordpress.org/support/plugin/crypto-converter-widget/).
-
-== External services ==
-
-When you add a converter, the browser requests the market data needed to display rates. This also applies to live previews in the settings page and block editor. Providers receive the browser's IP address and normal connection metadata. The widget calculates conversions in the browser. It does not send entered amounts, fees, search terms or post content to these providers.
-
-* [CoinLore](https://www.coinlore.com/cryptocurrency-data-api) provides base cryptocurrency prices and available statistics. The browser sends numeric asset IDs to `https://api.coinlore.net/api/v2/ticker/` when it needs a quote and during refreshes. [Pricing methodology](https://www.coinlore.com/methodology) · [Terms](https://www.coinlore.com/terms-of-use) · [Privacy](https://www.coinlore.com/privacy-policy)
-* [Kraken](https://www.kraken.com/) provides live spot prices for supported markets. With streaming enabled, the browser subscribes to the selected market symbols at `wss://ws.kraken.com/v2`. If live data becomes stale, the widget uses current base prices when available. To disable streaming for a widget, set `streaming="false"`. [Terms](https://www.kraken.com/legal) · [Privacy](https://www.kraken.com/legal/privacy)
-* [MoneyConvert](https://moneyconvert.net/api/) delivers the fiat and precious metal rates. When the pair requires these rates, the browser requests a shared USD rate table from `https://cdn.moneyconvert.net/api/latest.json`. This request contains no selected currency codes. [Terms](https://moneyconvert.net/company/terms/) · [Privacy](https://moneyconvert.net/company/privacy-policy/)
 
 == Screenshots ==
 1. screenshot-1.gif - Animated converter preview in a compact layout.

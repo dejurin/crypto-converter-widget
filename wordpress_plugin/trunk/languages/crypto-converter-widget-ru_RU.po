@@ -7,8 +7,8 @@ msgstr ""
 "Language-Team: ru_RU\n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-16 22:21+0000\n"
-"POT-Creation-Date: 2026-12-16T22:21:07+00:00\n"
+"PO-Revision-Date: 2026-12-16 23:16+0000\n"
+"POT-Creation-Date: 2026-12-16T23:16:04+00:00\n"
 "Project-Id-Version: Crypto Converter ⚡ Widget 3.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
 "X-Domain: crypto-converter-widget\n"
@@ -29,8 +29,8 @@ msgstr "https://co-w.io/"
 
 #. Description of the plugin
 #: widget_init.php:10
-msgid "Add a cryptocurrency, fiat currency and precious metals converter with a block or shortcode. Search over 14,000 assets locally. No API key required."
-msgstr "Добавьте конвертер криптовалют, национальных валют и драгоценных металлов с помощью блока или шорткода. В локальном каталоге более 14 000 активов. Ключ API не нужен."
+msgid "Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required."
+msgstr "Криптоконвертер с курсами в реальном времени. 14 000+ активов. Блок Gutenberg или шорткод. Без API-ключа."
 
 #. Author of the plugin
 #: widget_init.php:12
