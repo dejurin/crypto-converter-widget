@@ -53,8 +53,25 @@ class CCW_Crypto_Converter_Widget
 
     private function __construct()
     {
-        $this->gradients = $this->CCW_load_json_file(plugin_dir_path(__FILE__).'assets/public/gradient.json');
+        add_action('plugins_loaded', [$this, 'CCW_load_textdomain'], 5);
+        add_action('init', [$this, 'CCW_register_public_script'], 5);
+        add_action('init', [$this, 'CCW_register_block'], 10);
+        add_shortcode(CCW_PLUGIN_SLUG, [$this, 'CCW_shortcode']);
 
+        if (!is_admin()) {
+            return;
+        }
+        add_action('admin_init', [$this, 'CCW_admin_notice_show'], 5);
+        add_action('admin_menu', [$this, 'CCW_add_plugin_page']);
+        add_action('admin_enqueue_scripts', [$this, 'CCW_enqueue_admin_assets']);
+        add_action('enqueue_block_editor_assets', [$this, 'CCW_block_editor_data']);
+        add_filter('plugin_action_links_' . plugin_basename(__FILE__), [$this, 'CCW_plugin_action_links'], 10, 1);
+        add_filter('plugin_row_meta', [$this, 'CCW_plugin_row_meta'], 10, 2);
+    }
+
+    private function CCW_prepare_editor_options()
+    {
+        $this->gradients = $this->CCW_load_json_file(__DIR__ . '/assets/public/gradient.json');
         $this->locales = [
             'en-US' => 'English (US)',
             'en-GB' => 'English (UK)',
@@ -87,26 +104,6 @@ class CCW_Crypto_Converter_Widget
             'tr-TR' => 'Türkçe (Türkiye)',
             'es-MX' => 'Español (México)',
         ];
-
-        // Common
-        add_action('plugins_loaded', [$this, 'CCW_load_textdomain'], 5);
-        add_action('init', [$this, 'CCW_register_public_script'], 5);
-        add_action('init', [$this, 'CCW_register_block'], 10);
-        add_action('enqueue_block_editor_assets', [$this, 'CCW_block_editor_data']);
-        add_action('wp_enqueue_scripts', [$this, 'CCW_enqueue_frontend_style']);
-
-        // Shortcode
-        add_shortcode(CCW_PLUGIN_SLUG, [$this, 'CCW_shortcode']);
-
-        // Admin
-        add_action('admin_init', [$this, 'CCW_admin_notice_show'], 5);
-        add_action('admin_menu', [$this, 'CCW_add_plugin_page']);
-        add_action('admin_enqueue_scripts', [$this, 'CCW_admin_notify_scripts']);
-        add_action('admin_enqueue_scripts', [$this, 'CCW_enqueue_admin_assets']);
-        add_action('admin_enqueue_scripts', [$this, 'CCW_enqueue_admin_public_script']);
-
-        add_filter('plugin_action_links_' . plugin_basename(__FILE__), [$this, 'CCW_plugin_action_links'], 10, 1);
-        add_filter('plugin_row_meta', [$this, 'CCW_plugin_row_meta'], 10, 2);
     }
 
     /**
@@ -124,13 +121,12 @@ class CCW_Crypto_Converter_Widget
     }
 
     /**
-     * Registers the public JavaScript file for the plugin.
+     * Registration alone does not add files to the page.
      *
      * @return void
      */
     public function CCW_register_public_script()
     {
-        // Register the script for later enqueue
         wp_register_script(
             $this->handler,
             plugins_url(
@@ -156,6 +152,12 @@ class CCW_Crypto_Converter_Widget
         );
     }
 
+    private function CCW_enqueue_widget_assets()
+    {
+        wp_enqueue_script($this->handler);
+        wp_enqueue_style($this->handler . '-frontend');
+    }
+
     /**
      * Registers the block type for the plugin.
      *
@@ -163,6 +165,16 @@ class CCW_Crypto_Converter_Widget
      */
     public function CCW_register_block()
     {
+        if (function_exists('register_block_type')) {
+            register_block_type(__DIR__ . '/block.json', [
+                'render_callback' => [$this, 'CCW_render_block'],
+            ]);
+        }
+
+        if (!is_admin()) {
+            return;
+        }
+
         // Search is shared with the settings page and runs entirely in the browser.
         wp_register_script(
             $this->handler . '-catalog',
@@ -182,16 +194,11 @@ class CCW_Crypto_Converter_Widget
             CCW_VERSION,
             true
         );
-
-        if (function_exists('register_block_type')) {
-            register_block_type(__DIR__ . '/block.json', [
-                'render_callback' => [$this, 'CCW_render_block'],
-            ]);
-        }
     }
 
     public function CCW_block_editor_data()
     {
+        $this->CCW_prepare_editor_options();
         wp_localize_script($this->handler . '-block-editor', 'blockData', [
             'locale' => get_locale(),
             'handler' => $this->handler,
@@ -343,39 +350,7 @@ class CCW_Crypto_Converter_Widget
     }
 
     /**
-     * Enqueue the small front-end attribution stylesheet.
-     *
-     * @return void
-     */
-    public function CCW_enqueue_frontend_style()
-    {
-        wp_enqueue_style($this->handler . '-frontend');
-    }
-
-    /**
-     * Enqueue public script on admin pages.
-     *
-     * @param string $hook_suffix The current admin page.
-     */
-    public function CCW_enqueue_admin_public_script($hook_suffix)
-    {
-        if (! current_user_can('manage_options')) {
-            return;
-        }
-
-        $allowed = [
-            'settings_page_' . CCW_PLUGIN_SLUG,
-            'widgets.php',
-        ];
-
-        if (in_array($hook_suffix, $allowed, true)) {
-            wp_enqueue_script($this->handler);
-            wp_enqueue_style($this->handler . '-frontend');
-        }
-    }
-
-    /**
-     * Enqueue public script on admin pages.
+     * Load the generator and its live preview on the settings screen only.
      *
      * @param string $hook_suffix The current admin page.
      */
@@ -385,6 +360,7 @@ class CCW_Crypto_Converter_Widget
             return;
         }
 
+        $this->CCW_enqueue_widget_assets();
         wp_register_style($this->handler.'-settings', plugins_url('assets/admin/css/style.css', __FILE__), null, CCW_VERSION . '-resources-2', 'all');
         wp_register_style($this->handler.'-select2', plugins_url('assets/select2/css/select2.min.css', __FILE__), null, '4.0.13', 'all');
         wp_register_script($this->handler.'-select2', plugins_url('assets/select2/js/select2.min.js', __FILE__), ['jquery'], '4.0.13', true);
@@ -463,6 +439,7 @@ class CCW_Crypto_Converter_Widget
         }
 
         if (file_exists(plugin_dir_path(__FILE__).'includes/ccw-admin-settings.php')) {
+            $this->CCW_prepare_editor_options();
             require_once plugin_dir_path(__FILE__).'includes/ccw-admin-settings.php';
         }
     }
@@ -488,9 +465,8 @@ class CCW_Crypto_Converter_Widget
             }
         }
 
-        // Do not modify or it will not work correctly.
-        wp_enqueue_script($this->handler);
-        wp_enqueue_style($this->handler . '-frontend');
+        // Both the dynamic block and shortcodes reach this point only after validation.
+        $this->CCW_enqueue_widget_assets();
 
         $output = '<!-- Crypto Converter ⚡ Widget -->';
         $output .= '<crypto-converter-widget ';

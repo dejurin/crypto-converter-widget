@@ -16,6 +16,8 @@ window.CCWEditorCatalog = (function () {
   async function read() {
     let timer;
     try {
+      // The inspector may be outside the preview iframe or editing an invalid block.
+      window.CCWLoadWidget(document);
       await Promise.race([
         customElements.whenDefined(tagName),
         new Promise((_, reject) => {

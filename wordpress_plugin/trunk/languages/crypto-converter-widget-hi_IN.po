@@ -18,7 +18,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: widget_init.php:8
-#: widget_init.php:205
+#: widget_init.php:212
 msgid "Crypto Converter ⚡ Widget"
 msgstr "क्रिप्टो कन्वर्टर ⚡ विजेट"
 
@@ -42,38 +42,38 @@ msgstr "CurrencyRate.today"
 msgid "https://currencyrate.today/"
 msgstr "https://currencyrate.today/"
 
-#: includes/ccw-admin-notices.php:98
+#: includes/ccw-admin-notices.php:99
 msgid "Please rate our free"
 msgstr "हमारे मुफ़्त प्लगइन को रेटिंग दें"
 
-#: includes/ccw-admin-notices.php:100
+#: includes/ccw-admin-notices.php:101
 msgid "Your valuable feedback will help us improve."
 msgstr "आपके सुझावों से हमें प्लगइन बेहतर बनाने में मदद मिलती है।"
 
-#: includes/ccw-admin-notices.php:100
+#: includes/ccw-admin-notices.php:101
 msgid "It will only take a few minutes"
 msgstr "इसमें बस कुछ मिनट लगेंगे"
 
-#: includes/ccw-admin-notices.php:100
+#: includes/ccw-admin-notices.php:101
 msgid "Rate it now"
 msgstr "अभी रेटिंग दें"
 
-#: includes/ccw-admin-notices.php:104
+#: includes/ccw-admin-notices.php:105
 msgid "Rating"
 msgstr "रेटिंग"
 
 #: includes/ccw-admin-settings.php:13
-#: widget_init.php:230
+#: widget_init.php:237
 msgid "Rounded"
 msgstr "गोल कोने"
 
 #: includes/ccw-admin-settings.php:14
-#: widget_init.php:208
+#: widget_init.php:215
 msgid "Shadow"
 msgstr "छाया"
 
 #: includes/ccw-admin-settings.php:15
-#: widget_init.php:213
+#: widget_init.php:220
 msgid "Border"
 msgstr "बॉर्डर"
 
@@ -82,7 +82,7 @@ msgid "Symbol"
 msgstr "प्रतीक"
 
 #: includes/ccw-admin-settings.php:17
-#: widget_init.php:231
+#: widget_init.php:238
 msgid "Stats"
 msgstr "आँकड़े"
 
@@ -91,12 +91,12 @@ msgid "Live updates"
 msgstr "लाइव अपडेट"
 
 #: includes/ccw-admin-settings.php:28
-#: widget_init.php:555
+#: widget_init.php:531
 msgid "Settings"
 msgstr "सेटिंग्स"
 
 #: includes/ccw-admin-settings.php:31
-#: widget_init.php:232
+#: widget_init.php:239
 msgid "Base"
 msgstr "आधार मुद्रा"
 
@@ -105,7 +105,7 @@ msgid "Swap base and quote"
 msgstr "मुद्राओं की अदला-बदली करें"
 
 #: includes/ccw-admin-settings.php:38
-#: widget_init.php:233
+#: widget_init.php:240
 msgid "Quote"
 msgstr "कोट मुद्रा"
 
@@ -114,7 +114,7 @@ msgid "Search by symbol, name or ID. The shortcode includes an ID only when need
 msgstr "प्रतीक, नाम या ID से खोजें। शॉर्टकोड में ID सिर्फ़ ज़रूरत पड़ने पर जुड़ती है।"
 
 #: includes/ccw-admin-settings.php:45
-#: widget_init.php:204
+#: widget_init.php:211
 msgid "Amount"
 msgstr "राशि"
 
@@ -123,7 +123,7 @@ msgid "Enter a valid amount."
 msgstr "मान्य राशि दर्ज करें।"
 
 #: includes/ccw-admin-settings.php:50
-#: widget_init.php:239
+#: widget_init.php:246
 msgid "Tax/Fee"
 msgstr "कर/शुल्क"
 
@@ -136,13 +136,13 @@ msgid "Decimal places"
 msgstr "दशमलव स्थान"
 
 #: includes/ccw-admin-settings.php:59
-#: widget_init.php:229
+#: widget_init.php:236
 msgid "Locale"
 msgstr "संख्या का प्रारूप"
 
 #: includes/ccw-admin-settings.php:61
 #: includes/ccw-admin-settings.php:75
-#: widget_init.php:241
+#: widget_init.php:248
 msgid "Auto"
 msgstr "स्वचालित"
 
@@ -151,32 +151,32 @@ msgid "Appearance"
 msgstr "दिखावट"
 
 #: includes/ccw-admin-settings.php:73
-#: widget_init.php:240
+#: widget_init.php:247
 msgid "Theme"
 msgstr "थीम"
 
 #: includes/ccw-admin-settings.php:76
-#: widget_init.php:242
+#: widget_init.php:249
 msgid "Light"
 msgstr "हल्की"
 
 #: includes/ccw-admin-settings.php:77
-#: widget_init.php:243
+#: widget_init.php:250
 msgid "Dark"
 msgstr "गहरी"
 
 #: includes/ccw-admin-settings.php:81
-#: widget_init.php:244
+#: widget_init.php:251
 msgid "Gradient"
 msgstr "ग्रेडिएंट"
 
 #: includes/ccw-admin-settings.php:83
-#: widget_init.php:224
+#: widget_init.php:231
 msgid "None"
 msgstr "कोई नहीं"
 
 #: includes/ccw-admin-settings.php:90
-#: widget_init.php:212
+#: widget_init.php:219
 msgid "Color"
 msgstr "रंग"
 
@@ -193,7 +193,7 @@ msgid "Use a hex color such as #2271b1."
 msgstr "#2271b1 जैसा हेक्स रंग कोड इस्तेमाल करें।"
 
 #: includes/ccw-admin-settings.php:99
-#: widget_init.php:245
+#: widget_init.php:252
 msgid "Degrees"
 msgstr "डिग्री"
 
@@ -206,7 +206,7 @@ msgid "Random gradient"
 msgstr "यादृच्छिक ग्रेडिएंट"
 
 #: includes/ccw-admin-settings.php:109
-#: widget_init.php:214
+#: widget_init.php:221
 msgid "Options"
 msgstr "विकल्प"
 
@@ -223,13 +223,13 @@ msgid "Preview"
 msgstr "पूर्वावलोकन"
 
 #: includes/ccw-admin-settings.php:130
-#: widget_init.php:246
-#: widget_init.php:538
+#: widget_init.php:253
+#: widget_init.php:514
 msgid "Source:"
 msgstr "स्रोत:"
 
 #: includes/ccw-admin-settings.php:136
-#: widget_init.php:220
+#: widget_init.php:227
 msgid "Shortcode"
 msgstr "शॉर्टकोड"
 
@@ -282,149 +282,149 @@ msgid "Your feedback helps us improve the plugin, build new features and keep it
 msgstr "आपकी राय से हमें प्लगइन को बेहतर बनाने, नई सुविधाएँ जोड़ने और इसे सभी के लिए मुफ़्त रखने में मदद मिलती है।"
 
 #: includes/ccw-admin-settings.php:219
-#: widget_init.php:581
+#: widget_init.php:557
 msgid "Leave a review"
 msgstr "समीक्षा लिखें"
 
-#: widget_init.php:175
+#: widget_init.php:187
 msgid "Asset list unavailable. Reopen the selector to retry."
 msgstr "परिसंपत्तियों की सूची उपलब्ध नहीं है। फिर से कोशिश करने के लिए सूची दोबारा खोलें।"
 
-#: widget_init.php:176
+#: widget_init.php:188
 msgid "An older widget is already loaded. Save your work and reload the page."
 msgstr "विजेट का पुराना संस्करण पहले से लोड है। अपने बदलाव सहेजें और पेज दोबारा लोड करें।"
 
-#: widget_init.php:206
+#: widget_init.php:213
 msgid "A simple block for displaying Crypto Converter ⚡ Widget."
 msgstr "क्रिप्टो कन्वर्टर ⚡ विजेट दिखाने के लिए एक ब्लॉक।"
 
-#: widget_init.php:207
+#: widget_init.php:214
 msgid "Container"
 msgstr "कंटेनर"
 
-#: widget_init.php:209
+#: widget_init.php:216
 msgid "Decimal Places"
 msgstr "दशमलव स्थान"
 
-#: widget_init.php:210
+#: widget_init.php:217
 msgid "Background Color"
 msgstr "पृष्ठभूमि का रंग"
 
-#: widget_init.php:211
+#: widget_init.php:218
 msgid "Style"
 msgstr "शैली"
 
-#: widget_init.php:215
+#: widget_init.php:222
 msgid "Display"
 msgstr "प्रदर्शन"
 
-#: widget_init.php:216
+#: widget_init.php:223
 msgid "Fiat money"
 msgstr "फ़िएट मुद्रा"
 
-#: widget_init.php:217
+#: widget_init.php:224
 msgid "Fiat symbol"
 msgstr "मुद्रा प्रतीक"
 
-#: widget_init.php:218
+#: widget_init.php:225
 msgid "Font Family"
 msgstr "फ़ॉन्ट परिवार"
 
-#: widget_init.php:219
+#: widget_init.php:226
 msgid "About"
 msgstr "विजेट के बारे में"
 
-#: widget_init.php:221
+#: widget_init.php:228
 msgid "❤️ Rate plugin ★★★★★"
 msgstr "❤️ प्लगइन को रेटिंग दें ★★★★★"
 
-#: widget_init.php:222
+#: widget_init.php:229
 msgid "Widget"
 msgstr "विजेट"
 
-#: widget_init.php:223
+#: widget_init.php:230
 msgid "DEMO 👀"
 msgstr "डेमो 👀"
 
-#: widget_init.php:225
+#: widget_init.php:232
 msgid "Converter"
 msgstr "कन्वर्टर"
 
-#: widget_init.php:226
+#: widget_init.php:233
 msgid "Crypto"
 msgstr "क्रिप्टो"
 
-#: widget_init.php:227
+#: widget_init.php:234
 msgid "Live"
 msgstr "लाइव"
 
-#: widget_init.php:228
+#: widget_init.php:235
 msgid "Clear Colors"
 msgstr "रंग रीसेट करें"
 
-#: widget_init.php:234
+#: widget_init.php:241
 msgid "From"
 msgstr "किससे"
 
-#: widget_init.php:235
+#: widget_init.php:242
 msgid "To"
 msgstr "किसमें"
 
-#: widget_init.php:236
+#: widget_init.php:243
 msgid "Live price updates"
 msgstr "भाव के लाइव अपडेट"
 
-#: widget_init.php:237
-#: widget_init.php:299
+#: widget_init.php:244
+#: widget_init.php:306
 msgid "This saved asset could not be identified. Select a replacement."
 msgstr "सहेजी गई परिसंपत्ति की पहचान नहीं हो सकी। उसकी जगह कोई दूसरी परिसंपत्ति चुनें।"
 
-#: widget_init.php:238
-#: widget_init.php:317
+#: widget_init.php:245
+#: widget_init.php:324
 msgid "Check the amount, fee and appearance settings."
 msgstr "राशि, शुल्क और दिखावट की सेटिंग्स जाँचें।"
 
-#: widget_init.php:409
+#: widget_init.php:385
 msgid "Search by symbol, name or ID"
 msgstr "प्रतीक, नाम या ID से खोजें"
 
-#: widget_init.php:410
+#: widget_init.php:386
 msgid "Searching…"
 msgstr "खोज जारी है…"
 
-#: widget_init.php:411
+#: widget_init.php:387
 msgid "Loading more results…"
 msgstr "और नतीजे लोड हो रहे हैं…"
 
-#: widget_init.php:412
+#: widget_init.php:388
 msgid "No matching assets."
 msgstr "कोई मिलती-जुलती परिसंपत्ति नहीं मिली।"
 
-#: widget_init.php:413
+#: widget_init.php:389
 msgid "Correct the highlighted fields to generate a shortcode."
 msgstr "शॉर्टकोड बनाने के लिए चिह्नित फ़ील्ड ठीक करें।"
 
-#: widget_init.php:414
+#: widget_init.php:390
 msgid "Shortcode copied."
 msgstr "शॉर्टकोड कॉपी हो गया।"
 
-#: widget_init.php:415
+#: widget_init.php:391
 msgid "The shortcode is selected. Copy it manually."
 msgstr "शॉर्टकोड चुना गया है। इसे मैन्युअल रूप से कॉपी करें।"
 
-#: widget_init.php:433
+#: widget_init.php:409
 msgid "Rate"
 msgstr "रेटिंग दें"
 
-#: widget_init.php:486
+#: widget_init.php:463
 msgid "Invalid asset identifier."
 msgstr "परिसंपत्ति की ID अमान्य है।"
 
-#: widget_init.php:578
+#: widget_init.php:554
 msgid "Need help? (We reply quickly)"
 msgstr "मदद चाहिए? (हम जल्द जवाब देते हैं)"
 
-#: widget_init.php:594
+#: widget_init.php:570
 msgid "Crypto Converter Settings"
 msgstr "क्रिप्टो कन्वर्टर की सेटिंग्स"
 

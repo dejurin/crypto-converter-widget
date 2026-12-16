@@ -89,6 +89,7 @@ if (!class_exists('CCW_Admin_Notices')) {
                 return;
             }
 
+            CCW_Crypto_Converter_Widget::get_instance()->CCW_admin_notify_scripts();
             echo '<div class="notice notice-info is-dismissible" id="crypto-converter-widget-notice">
                 <div style="display:flex;padding:10px 0;">
                     <div style="margin-right:15px;">

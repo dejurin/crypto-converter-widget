@@ -8,6 +8,9 @@
   const { i18n, gradients, locales, cold, iconUrl } = blockData;
   const tag = "crypto-converter-widget";
   const blockName = "crypto-converter-widget/widget-block";
+  function mountPreview(node) {
+    if (node) window.CCWLoadWidget(node.ownerDocument);
+  }
   const legacyKey = side => side === "base" ? "legacyBase" : "legacyQuote";
   const known = new Set(cold.codes.split(" "));
   const noIcon = new Set(cold.missing.split(" "));
@@ -445,7 +448,7 @@
             toggle("mode", "HTML"))),
         el("div", wrapper, attrs ?
           el("div", { style: { pointerEvents: "none" } },
-            el(tag, attrs), renderAttribution("ccw-attribution--editor"))
+            el(tag, { ...attrs, ref: mountPreview }), renderAttribution("ccw-attribution--editor"))
           : el("p", { role: "status" }, warning)));
     },
     save: () => null,

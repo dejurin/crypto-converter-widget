@@ -18,7 +18,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: widget_init.php:8
-#: widget_init.php:205
+#: widget_init.php:212
 msgid "Crypto Converter ⚡ Widget"
 msgstr "วิดเจ็ตแปลงสกุลเงินดิจิทัล ⚡"
 
@@ -42,38 +42,38 @@ msgstr "CurrencyRate.today"
 msgid "https://currencyrate.today/"
 msgstr "https://currencyrate.today/"
 
-#: includes/ccw-admin-notices.php:98
+#: includes/ccw-admin-notices.php:99
 msgid "Please rate our free"
 msgstr "โปรดให้คะแนนปลั๊กอินฟรีของเรา"
 
-#: includes/ccw-admin-notices.php:100
+#: includes/ccw-admin-notices.php:101
 msgid "Your valuable feedback will help us improve."
 msgstr "ความคิดเห็นของคุณช่วยให้เราปรับปรุงปลั๊กอินได้"
 
-#: includes/ccw-admin-notices.php:100
+#: includes/ccw-admin-notices.php:101
 msgid "It will only take a few minutes"
 msgstr "ใช้เวลาเพียงไม่กี่นาที"
 
-#: includes/ccw-admin-notices.php:100
+#: includes/ccw-admin-notices.php:101
 msgid "Rate it now"
 msgstr "ให้คะแนนตอนนี้"
 
-#: includes/ccw-admin-notices.php:104
+#: includes/ccw-admin-notices.php:105
 msgid "Rating"
 msgstr "คะแนน"
 
 #: includes/ccw-admin-settings.php:13
-#: widget_init.php:230
+#: widget_init.php:237
 msgid "Rounded"
 msgstr "มุมโค้งมน"
 
 #: includes/ccw-admin-settings.php:14
-#: widget_init.php:208
+#: widget_init.php:215
 msgid "Shadow"
 msgstr "เงา"
 
 #: includes/ccw-admin-settings.php:15
-#: widget_init.php:213
+#: widget_init.php:220
 msgid "Border"
 msgstr "เส้นขอบ"
 
@@ -82,7 +82,7 @@ msgid "Symbol"
 msgstr "สัญลักษณ์"
 
 #: includes/ccw-admin-settings.php:17
-#: widget_init.php:231
+#: widget_init.php:238
 msgid "Stats"
 msgstr "สถิติ"
 
@@ -91,12 +91,12 @@ msgid "Live updates"
 msgstr "อัปเดตแบบเรียลไทม์"
 
 #: includes/ccw-admin-settings.php:28
-#: widget_init.php:555
+#: widget_init.php:531
 msgid "Settings"
 msgstr "การตั้งค่า"
 
 #: includes/ccw-admin-settings.php:31
-#: widget_init.php:232
+#: widget_init.php:239
 msgid "Base"
 msgstr "สกุลเงินหลัก"
 
@@ -105,7 +105,7 @@ msgid "Swap base and quote"
 msgstr "สลับสกุลเงิน"
 
 #: includes/ccw-admin-settings.php:38
-#: widget_init.php:233
+#: widget_init.php:240
 msgid "Quote"
 msgstr "สกุลเงินอ้างอิง"
 
@@ -114,7 +114,7 @@ msgid "Search by symbol, name or ID. The shortcode includes an ID only when need
 msgstr "ค้นหาด้วยสัญลักษณ์ ชื่อ หรือ ID ระบบจะเพิ่ม ID ในชอร์ตโค้ดเมื่อจำเป็นเท่านั้น"
 
 #: includes/ccw-admin-settings.php:45
-#: widget_init.php:204
+#: widget_init.php:211
 msgid "Amount"
 msgstr "จำนวนเงิน"
 
@@ -123,7 +123,7 @@ msgid "Enter a valid amount."
 msgstr "กรอกจำนวนเงินที่ถูกต้อง"
 
 #: includes/ccw-admin-settings.php:50
-#: widget_init.php:239
+#: widget_init.php:246
 msgid "Tax/Fee"
 msgstr "ภาษี/ค่าธรรมเนียม"
 
@@ -136,13 +136,13 @@ msgid "Decimal places"
 msgstr "ตำแหน่งทศนิยม"
 
 #: includes/ccw-admin-settings.php:59
-#: widget_init.php:229
+#: widget_init.php:236
 msgid "Locale"
 msgstr "รูปแบบตัวเลข"
 
 #: includes/ccw-admin-settings.php:61
 #: includes/ccw-admin-settings.php:75
-#: widget_init.php:241
+#: widget_init.php:248
 msgid "Auto"
 msgstr "อัตโนมัติ"
 
@@ -151,32 +151,32 @@ msgid "Appearance"
 msgstr "รูปลักษณ์"
 
 #: includes/ccw-admin-settings.php:73
-#: widget_init.php:240
+#: widget_init.php:247
 msgid "Theme"
 msgstr "ธีม"
 
 #: includes/ccw-admin-settings.php:76
-#: widget_init.php:242
+#: widget_init.php:249
 msgid "Light"
 msgstr "สว่าง"
 
 #: includes/ccw-admin-settings.php:77
-#: widget_init.php:243
+#: widget_init.php:250
 msgid "Dark"
 msgstr "มืด"
 
 #: includes/ccw-admin-settings.php:81
-#: widget_init.php:244
+#: widget_init.php:251
 msgid "Gradient"
 msgstr "การไล่สี"
 
 #: includes/ccw-admin-settings.php:83
-#: widget_init.php:224
+#: widget_init.php:231
 msgid "None"
 msgstr "ไม่มี"
 
 #: includes/ccw-admin-settings.php:90
-#: widget_init.php:212
+#: widget_init.php:219
 msgid "Color"
 msgstr "สี"
 
@@ -193,7 +193,7 @@ msgid "Use a hex color such as #2271b1."
 msgstr "ใช้รหัสสีฐานสิบหก เช่น #2271b1"
 
 #: includes/ccw-admin-settings.php:99
-#: widget_init.php:245
+#: widget_init.php:252
 msgid "Degrees"
 msgstr "องศา"
 
@@ -206,7 +206,7 @@ msgid "Random gradient"
 msgstr "สุ่มการไล่สี"
 
 #: includes/ccw-admin-settings.php:109
-#: widget_init.php:214
+#: widget_init.php:221
 msgid "Options"
 msgstr "ตัวเลือก"
 
@@ -223,13 +223,13 @@ msgid "Preview"
 msgstr "ดูตัวอย่าง"
 
 #: includes/ccw-admin-settings.php:130
-#: widget_init.php:246
-#: widget_init.php:538
+#: widget_init.php:253
+#: widget_init.php:514
 msgid "Source:"
 msgstr "ที่มา:"
 
 #: includes/ccw-admin-settings.php:136
-#: widget_init.php:220
+#: widget_init.php:227
 msgid "Shortcode"
 msgstr "ชอร์ตโค้ด"
 
@@ -282,149 +282,149 @@ msgid "Your feedback helps us improve the plugin, build new features and keep it
 msgstr "รีวิวของคุณช่วยให้เราปรับปรุงปลั๊กอิน พัฒนาฟีเจอร์ใหม่ และให้ทุกคนใช้งานได้ฟรีต่อไป"
 
 #: includes/ccw-admin-settings.php:219
-#: widget_init.php:581
+#: widget_init.php:557
 msgid "Leave a review"
 msgstr "เขียนรีวิว"
 
-#: widget_init.php:175
+#: widget_init.php:187
 msgid "Asset list unavailable. Reopen the selector to retry."
 msgstr "รายการสินทรัพย์ไม่พร้อมใช้งาน เปิดเมนูเลือกอีกครั้งเพื่อลองใหม่"
 
-#: widget_init.php:176
+#: widget_init.php:188
 msgid "An older widget is already loaded. Save your work and reload the page."
 msgstr "โหลดวิดเจ็ตเวอร์ชันเก่าไว้แล้ว โปรดบันทึกการเปลี่ยนแปลงและโหลดหน้าเว็บใหม่"
 
-#: widget_init.php:206
+#: widget_init.php:213
 msgid "A simple block for displaying Crypto Converter ⚡ Widget."
 msgstr "บล็อกสำหรับแสดงวิดเจ็ตแปลงสกุลเงินดิจิทัล ⚡"
 
-#: widget_init.php:207
+#: widget_init.php:214
 msgid "Container"
 msgstr "กล่องวิดเจ็ต"
 
-#: widget_init.php:209
+#: widget_init.php:216
 msgid "Decimal Places"
 msgstr "ตำแหน่งทศนิยม"
 
-#: widget_init.php:210
+#: widget_init.php:217
 msgid "Background Color"
 msgstr "สีพื้นหลัง"
 
-#: widget_init.php:211
+#: widget_init.php:218
 msgid "Style"
 msgstr "รูปแบบ"
 
-#: widget_init.php:215
+#: widget_init.php:222
 msgid "Display"
 msgstr "การแสดงผล"
 
-#: widget_init.php:216
+#: widget_init.php:223
 msgid "Fiat money"
 msgstr "สกุลเงินทั่วไป"
 
-#: widget_init.php:217
+#: widget_init.php:224
 msgid "Fiat symbol"
 msgstr "สัญลักษณ์สกุลเงิน"
 
-#: widget_init.php:218
+#: widget_init.php:225
 msgid "Font Family"
 msgstr "ตระกูลแบบอักษร"
 
-#: widget_init.php:219
+#: widget_init.php:226
 msgid "About"
 msgstr "เกี่ยวกับ"
 
-#: widget_init.php:221
+#: widget_init.php:228
 msgid "❤️ Rate plugin ★★★★★"
 msgstr "❤️ ให้คะแนนปลั๊กอิน ★★★★★"
 
-#: widget_init.php:222
+#: widget_init.php:229
 msgid "Widget"
 msgstr "วิดเจ็ต"
 
-#: widget_init.php:223
+#: widget_init.php:230
 msgid "DEMO 👀"
 msgstr "ตัวอย่าง 👀"
 
-#: widget_init.php:225
+#: widget_init.php:232
 msgid "Converter"
 msgstr "เครื่องมือแปลง"
 
-#: widget_init.php:226
+#: widget_init.php:233
 msgid "Crypto"
 msgstr "คริปโต"
 
-#: widget_init.php:227
+#: widget_init.php:234
 msgid "Live"
 msgstr "เรียลไทม์"
 
-#: widget_init.php:228
+#: widget_init.php:235
 msgid "Clear Colors"
 msgstr "รีเซ็ตสี"
 
-#: widget_init.php:234
+#: widget_init.php:241
 msgid "From"
 msgstr "จาก"
 
-#: widget_init.php:235
+#: widget_init.php:242
 msgid "To"
 msgstr "เป็น"
 
-#: widget_init.php:236
+#: widget_init.php:243
 msgid "Live price updates"
 msgstr "อัปเดตราคาแบบเรียลไทม์"
 
-#: widget_init.php:237
-#: widget_init.php:299
+#: widget_init.php:244
+#: widget_init.php:306
 msgid "This saved asset could not be identified. Select a replacement."
 msgstr "ไม่สามารถระบุสินทรัพย์ที่บันทึกไว้ได้ โปรดเลือกสินทรัพย์อื่นแทน"
 
-#: widget_init.php:238
-#: widget_init.php:317
+#: widget_init.php:245
+#: widget_init.php:324
 msgid "Check the amount, fee and appearance settings."
 msgstr "ตรวจสอบจำนวนเงิน ค่าธรรมเนียม และการตั้งค่ารูปลักษณ์"
 
-#: widget_init.php:409
+#: widget_init.php:385
 msgid "Search by symbol, name or ID"
 msgstr "ค้นหาด้วยสัญลักษณ์ ชื่อ หรือ ID"
 
-#: widget_init.php:410
+#: widget_init.php:386
 msgid "Searching…"
 msgstr "กำลังค้นหา…"
 
-#: widget_init.php:411
+#: widget_init.php:387
 msgid "Loading more results…"
 msgstr "กำลังโหลดผลลัพธ์เพิ่มเติม…"
 
-#: widget_init.php:412
+#: widget_init.php:388
 msgid "No matching assets."
 msgstr "ไม่พบสินทรัพย์ที่ตรงกัน"
 
-#: widget_init.php:413
+#: widget_init.php:389
 msgid "Correct the highlighted fields to generate a shortcode."
 msgstr "แก้ไขช่องที่ไฮไลต์เพื่อสร้างชอร์ตโค้ด"
 
-#: widget_init.php:414
+#: widget_init.php:390
 msgid "Shortcode copied."
 msgstr "คัดลอกชอร์ตโค้ดแล้ว"
 
-#: widget_init.php:415
+#: widget_init.php:391
 msgid "The shortcode is selected. Copy it manually."
 msgstr "เลือกชอร์ตโค้ดแล้ว โปรดคัดลอกด้วยตนเอง"
 
-#: widget_init.php:433
+#: widget_init.php:409
 msgid "Rate"
 msgstr "ให้คะแนน"
 
-#: widget_init.php:486
+#: widget_init.php:463
 msgid "Invalid asset identifier."
 msgstr "รหัสสินทรัพย์ไม่ถูกต้อง"
 
-#: widget_init.php:578
+#: widget_init.php:554
 msgid "Need help? (We reply quickly)"
 msgstr "ต้องการความช่วยเหลือไหม (เราตอบกลับรวดเร็ว)"
 
-#: widget_init.php:594
+#: widget_init.php:570
 msgid "Crypto Converter Settings"
 msgstr "การตั้งค่าเครื่องมือแปลงสกุลเงินดิจิทัล"
 

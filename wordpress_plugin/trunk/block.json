@@ -37,7 +37,5 @@
     "html": false
   },
   "editorScript": "crypto-converter-widget-block-editor",
-  "editorStyle": "file:./assets/admin/css/block.css",
-  "script": "crypto-converter-widget",
-  "style": "crypto-converter-widget-frontend"
+  "editorStyle": "file:./assets/admin/css/block.css"
 }

@@ -1,69 +1,46 @@
+// The settings page and Gutenberg preview can use different documents.
 (function () {
     'use strict';
 
-    var stateKey = '__cryptoConverterWidgetLoader';
-    if (window[stateKey]) {
-        return;
-    }
-    window[stateKey] = true;
-
-    var loaderScript = document.currentScript;
-    if (!loaderScript || !loaderScript.src) {
+    var loader = document.currentScript;
+    if (!loader || !loader.src || window.CCWLoadWidget) {
         return;
     }
 
-    var loaderUrl = new URL(loaderScript.src, document.baseURI);
-    var bundleUrl = new URL('3.4.0.min.js', loaderUrl);
-    var version = loaderUrl.searchParams.get('ver');
-    if (version) {
-        bundleUrl.searchParams.set('ver', version);
-    }
+    var url = new URL(loader.src, document.baseURI);
+    var bundle = new URL('3.4.0.min.js', url);
+    bundle.search = url.search;
 
-    var observer = null;
-
-    function cleanup() {
-        document.removeEventListener('readystatechange', loadWhenReady);
-        window.removeEventListener('load', loadWhenReady);
-        if (observer) {
-            observer.disconnect();
-            observer = null;
-        }
-    }
-
-    function loadWhenReady() {
-        if (
-            document.readyState !== 'complete' ||
-            !document.body ||
-            !document.body.isConnected
-        ) {
+    function loadWidget(doc) {
+        if (!doc.defaultView || doc.defaultView.customElements.get('crypto-converter-widget') ||
+            doc.querySelector('script[data-ccw-widget-bundle]')) {
             return;
         }
 
-        cleanup();
-
-        if (customElements.get('crypto-converter-widget')) {
-            return;
+        var script = doc.createElement('script');
+        script.src = bundle.href;
+        script.async = true;
+        script.dataset.ccwWidgetBundle = 'true';
+        if (loader.nonce) {
+            script.nonce = loader.nonce;
         }
-
-        var existingBundle = document.querySelector('script[data-ccw-widget-bundle]');
-        if (existingBundle) {
-            return;
-        }
-
-        var bundleScript = document.createElement('script');
-        bundleScript.src = bundleUrl.toString();
-        bundleScript.async = true;
-        bundleScript.dataset.ccwWidgetBundle = 'true';
-        if (loaderScript.nonce) {
-            bundleScript.nonce = loaderScript.nonce;
-        }
-
-        (document.head || document.body).appendChild(bundleScript);
+        script.onerror = function () {
+            script.remove();
+        };
+        doc.head.appendChild(script);
     }
 
-    document.addEventListener('readystatechange', loadWhenReady);
-    window.addEventListener('load', loadWhenReady);
-    observer = new MutationObserver(loadWhenReady);
-    observer.observe(document, { childList: true, subtree: true });
-    loadWhenReady();
+    window.CCWLoadWidget = loadWidget;
+
+    function loadSettingsPreview() {
+        if (document.querySelector('crypto-converter-widget')) {
+            loadWidget(document);
+        }
+    }
+
+    if (document.readyState === 'complete') {
+        loadSettingsPreview();
+    } else {
+        window.addEventListener('load', loadSettingsPreview, { once: true });
+    }
 }());
