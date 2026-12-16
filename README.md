@@ -1,15 +1,15 @@
 <h1 align="center">Crypto Converter ⚡ Widget 📟</h1>
 
 [![License](https://img.shields.io/github/license/dejurin/crypto-converter-widget?label=License)](./LICENSE)
-[![Bundle size (gzip)](https://img.shields.io/badge/gzip%20bundle-75.47%20kB-0A66C2)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
-[![JS CDN](https://img.shields.io/badge/jsDelivr%20CDN-up-brightgreen?logo=jsdelivr&logoColor=white)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
+[![Bundle size (gzip)](https://img.shields.io/badge/gzip%20bundle-99.34%20kB-0A66C2)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
+[![JS CDN](https://img.shields.io/badge/jsDelivr-%40latest-blue?logo=jsdelivr&logoColor=white)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
 [![Assets](https://img.shields.io/badge/dynamic/json?label=assets%20total&query=%24.total&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdejurin%2Fcrypto-converter-widget%2Fmaster%2Fpublic%2Fassets-stats.json)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets-stats.json)
 [![Fiat](https://img.shields.io/badge/dynamic/json?label=fiat%20assets&query=%24.fiat&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdejurin%2Fcrypto-converter-widget%2Fmaster%2Fpublic%2Fassets-stats.json)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets-stats.json)
 
 [![WordPress Plugin Version](https://img.shields.io/wordpress/plugin/v/crypto-converter-widget?label=WordPress&logo=wordpress)](https://wordpress.org/plugins/crypto-converter-widget/)
 [![WordPress Installs](https://img.shields.io/wordpress/plugin/installs/crypto-converter-widget?label=Installs&logo=wordpress&color=blue)](https://wordpress.org/plugins/crypto-converter-widget/)
 
-The **[Crypto Converter Widget](https://co-w.io)** converts cryptocurrencies, fiat currencies and precious metals in the browser. Set the base and quote by symbol and load one script. Standard usage requires no API key.
+The **[Crypto Converter Widget](https://co-w.io)** converts cryptocurrencies, fiat currencies and precious metals in the browser. Use the [generator](https://co-w.io/#assets) or set a pair such as BTC and USD and load one script. Standard usage requires no API key.
 
 ---
 
@@ -34,11 +34,11 @@ The **[Crypto Converter Widget](https://co-w.io)** converts cryptocurrencies, fi
 
 - [x] 🔑 No API key required for standard crypto, fiat and commodity conversion;
 - [x] 🧩 Drop-in Web Component: install with one CDN script and HTML attributes;
-- [x] Live Kraken spot quotes for supported crypto markets, CoinSpectrum snapshots and MoneyConvert fiat or metal rates.
+- [x] CoinLore crypto prices, live quotes for 441 Kraken USD markets and MoneyConvert fiat and metal rates.
 - [x] Two automatic retries after a transient failure, with an inline refresh control when needed.
 - [x] ₿ Symbol-based configuration for `BTC`, `ETH`, `USD`, `EUR` and thousands of other assets;
 - [x] 💵 Supports crypto assets, fiat currencies, tokens, blockchains and commodities;
-- [x] A searchable catalog with named markets and project-owned PNG icons.
+- [x] Choose from 14,814 cryptocurrencies, 162 fiat currencies and 4 metals. Search crypto assets by code, name or CoinLore ID.
 - [x] 🎛️ Reactive settings for amount, base, quote, locale, tax, decimals, theme and display options;
 - [x] 🌈 Custom colors, CSS backgrounds and gradients for brand-friendly embeds;
 - [x] 🌗 Light, dark and auto themes;
@@ -52,8 +52,8 @@ The **[Crypto Converter Widget](https://co-w.io)** converts cryptocurrencies, fi
 
 ### Install 🖥️
 
-0. Copy [example](#example-html-code-) below and set your attributes customize.
-1. Enjoy.
+1. Choose a pair in the [generator](https://co-w.io/#assets) or copy the example below.
+2. Paste the HTML where you want the converter to appear. Include the script once per page.
 
 ---
 
@@ -95,7 +95,9 @@ You can find many uses for this widget, not just on the website. See how I did a
 
 The recommended embed uses `@latest/dist/latest.min.js`. It follows new tagged releases as CDN and browser caches refresh. A page using a pinned script stays on that release until its embed URL changes.
 
-[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.3.6 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.3.6/dist/3.3.6.min.js)
+[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.4.0 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.4.0/dist/3.4.0.min.js)
+
+For self-hosting, keep [3.4.0.min.js](dist/3.4.0.min.js) and [assets-3.4.0.json](dist/assets-3.4.0.json) in the same directory. The optional [catalog client](dist/catalog-live.3.4.0.js) is for editors that run without a preview. A normal embed needs only the script tag.
 
 ---
 
@@ -121,20 +123,27 @@ WordPress themes, landing pages and no-build frontend projects. All public
 configuration is passed through HTML attributes, so webmasters can update the
 widget without changing JavaScript code.
 
-Boolean attributes accept `true` or `false`. Asset values remain symbol-based:
-use `BTC`, `ETH`, `USD`, `EUR`, `XAU` and similar symbols, not provider-specific
-asset ids.
+Boolean attributes accept `true` or `false`. Keep using familiar codes such as `BTC`, `ETH`, `DOGE`, `USD` and `XAU`. The generator adds `base-id` or `quote-id` only for a crypto asset outside the widget's built-in map. For example, `MNT` is the Mongolian tögrög and `CRYPTO-MNT` is Mantle.
+
+```html
+<crypto-converter-widget base="DOGE" quote="USD" stat="true"></crypto-converter-widget>
+<crypto-converter-widget base="AETHUSDT" base-id="186503" quote="ETH"></crypto-converter-widget>
+```
+
+When switching assets, replace or remove the corresponding ID. For editors with a preview, call `loadEditorCatalog()` on the registered custom element constructor when the selector first opens. Use the returned row's `SYMBOL` and optional `embedId`. Editors without a preview can pass the local JSON to `CCWMarketCatalog.decodeCatalog()` and the selected rows to `CCWMarketCatalog.embedAttributes(base, quote)`. A shared exchange ticker alone cannot identify a project.
 
 | Attribute        | Type / Values              | Default | Reactive | Description                                                                                        |
 | ---------------- | -------------------------- | ------- | -------- | -------------------------------------------------------------------------------------------------- |
 | base             | asset symbol               | BTC     | ☑️       | Source asset for conversion. Examples: `BTC`, `ETH`, `EUR`, `XAU`.                                 |
 | quote            | asset symbol               | USD     | ☑️       | Target asset used to calculate and display the converted value.                                    |
+| base-id          | positive integer           | -       | ☑️       | CoinLore ID for a selected base asset when the generator supplies one.                             |
+| quote-id         | positive integer           | -       | ☑️       | CoinLore ID for a selected quote asset when the generator supplies one.                            |
 | amount           | number                     | 1       | ☑️       | Amount of the base asset to convert.                                                               |
-| decimal          | integer                    | 2       | ☑️       | Number of decimal places used for formatted output.                                                |
-| decimal-places   | integer                    | 2       | ☑️       | Deprecated compatibility alias for `decimal`. Use `decimal` for new embeds.                        |
+| decimal          | integer from 0 to 8        | 4       | ☑️       | Maximum fractional digits. Trailing zeros are omitted.                                            |
+| decimal-places   | integer from 0 to 8        | 4       | ☑️       | Deprecated compatibility alias for `decimal`. Use `decimal` for new embeds.                        |
 | locale           | BCP 47 locale or `auto`    | auto    | ☑️       | Controls number formatting and currency display rules. Examples: `en`, `de-DE`, `uk-UA`.           |
 | symbol           | boolean                    | false   | ☑️       | Displays the localized currency symbol when available.                                             |
-| stat             | boolean                    | false   | ☑️       | Shows supported 24h market movement data. Unsupported high, low or open values are not fabricated. |
+| stat             | boolean                    | false   | ☑️       | Shows available price changes and 24-hour trading volume in USD.                                  |
 | indicator        | `high`, `low`, `open`      | -       | ☑️       | Selects a legacy stat indicator when the active provider can supply it.                            |
 | tax              | number                     | 0       | ☑️       | Applies an additional percentage adjustment to the quote value for fees, markup or tax scenarios.  |
 | theme            | `auto`, `light`, `dark`    | auto    | ☑️       | Controls the visual theme. `auto` follows the visitor's preferred color scheme.                    |
@@ -160,19 +169,35 @@ asset ids.
 
 ### Market data and attribution
 
-Crypto market data by [CoinSpectrum](https://coin-spectrum.com/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We normalize asset identities, match local artwork and calculate cross rates. [API documentation](https://coin-spectrum.com/api/).
+[CoinLore v2](https://www.coinlore.com/cryptocurrency-data-api) supplies USD crypto quotes by ID. Visible widgets share requests and normally refresh once a minute. Quotes expire five minutes after the provider's synchronization time. [MoneyConvert](https://moneyconvert.net/) provides fiat and precious metal rates. Conversion amounts stay in the browser.
 
-For 14 supported USD instruments, the widget opens a shared public Kraken spot WebSocket while requesting HTTP prices. Allow `wss://ws.kraken.com` in `connect-src` if your embed has a Content Security Policy. Kraken ticks are eligible for 120 seconds.
+CoinLore supplies the initial price. A shared [Kraken](https://www.kraken.com/) WebSocket updates supported USD markets. When the first HTTP request fails or stalls, a fresh Kraken quote can start the conversion. Each leg of a cross uses its own Kraken quote for up to 120 seconds, then falls back to valid HTTP data. Set `streaming="false"` for HTTP only.
 
-The widget shares the CoinSpectrum USD snapshot across the page. A market can have one exchange. The converter rejects expired snapshots (five minutes), missing markets and invalid prices. For projects sharing a ticker, it verifies the reference price against the named asset. [MoneyConvert](https://moneyconvert.net/) supplies fiat and metal rates. Amounts stay in the browser.
+For a restrictive Content Security Policy, allow `https://api.coinlore.net`, `https://cdn.moneyconvert.net`, the catalog origin and, when streaming, `wss://ws.kraken.com` in `connect-src`. CDN embeds also use `https://cdn.jsdelivr.net` for the script, catalog and available PNG icons.
 
-The release catalog is in [dist/assets-3.3.6.json](dist/assets-3.3.6.json). Pick an asset by its public code. For example, MNT is the Mongolian tögrög and CRYPTO-MNT is Mantle. Newly observed markets are available with a CRYPTO- prefix and a neutral initial until their identity and artwork have been reviewed. The full picker updates from the market snapshot. Icons are served from this repository’s `@latest/assets/` directory on jsDelivr.
+The [release catalog](dist/assets-3.4.0.json) is a selection list. Some assets have no current quote. The widget requests the catalog when a visitor opens the picker and caches it for 24 hours when storage is available. Known pairs and generated embeds can start without the JSON. An older embed with an unrecognized symbol and no ID may need an earlier lookup.
 
-The script loads the catalog from its own directory and caches it locally for 24 hours. Self-hosted installs should place the JS and JSON together.
+With `stat="true"`, the widget shows available hourly and daily changes and 24-hour USD volume from the CoinLore response. Missing values stay hidden. While a visitor edits an amount, only that converter holds its displayed price and statistics. Leaving the field applies the latest valid quote.
 
-With `stat="true"`, crypto and USD pairs load the shared 24-hour minute history in the background. Available exchange counts, trading volume and open interest appear with the current quote. The standard converter loads prices without requesting the history file.
+### Verifying a standalone release
+
+Keep the versioned script, JSON and editor client together in `dist/`. Copy the same script bytes to `dist/latest.min.js` and set the version in `package.json`. The legacy files in `public/` still serve earlier versions. Generate the counters and symbol pages offline from the versioned JSON, then run the same check as CI.
+
+```sh
+set -eu
+python3 scripts/assets_stats.py
+python3 scripts/list.py
+python3 scripts/check-release.py
+```
 
 ### Changelog ✳️
+
+#### [3.4.0] - 2026-12-16
+
+- Restored CoinLore pricing by ID and expanded Kraken streaming to 441 USD markets.
+- Added a compact catalog with 14,980 assets, optional IDs for generated embeds and compatibility aliases for existing codes.
+- Preserved the amount and caret during live updates. Decimal precision now sets a maximum of 0–8 digits.
+- Restored available 24-hour price changes and volume without a separate history download.
 
 #### [3.3.6] - 2026-12-04
 
@@ -181,7 +206,7 @@ With `stat="true"`, crypto and USD pairs load the shared 24-hour minute history 
 
 #### [3.3.5] - 2026-12-04
 
-- Switched the standalone widget to CoinSpectrum, added quote expiry checks, and moved the searchable catalog into a separately cached JSON file.
+- Switched the standalone widget to [CoinSpectrum](https://coin-spectrum.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), added quote expiry checks, and moved the searchable catalog into a separately cached JSON file.
 
 
 #### [3.3.4] - 2026-08-19

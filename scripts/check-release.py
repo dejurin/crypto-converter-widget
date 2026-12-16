@@ -1,25 +1,87 @@
-"""Validate the standalone CDN bundle, its catalog, and its icon references."""
-import collections
-import json
-from pathlib import Path
+"""Validate the standalone release without fetching market data."""
 
-root = Path(__file__).resolve().parents[1]
-version = json.loads((root / "package.json").read_text())["version"]
-catalog = root / "dist" / f"assets-{version}.json"
-assets = json.loads(catalog.read_bytes())
-stats = json.loads((root / "public/assets-stats.json").read_bytes())
-assert len(assets) == len({a["SYMBOL"] for a in assets}) == stats["total"]
-counts = collections.Counter(a["ASSET_TYPE"] for a in assets)
-assert counts["BLOCKCHAIN"] + counts["TOKEN"] == stats["crypto"]
-assert counts["FIAT"] == stats["fiat"] and counts["COMMODITY"] == stats["commodities"]
-for row in assets:
-    if "ICON" in row:
-        icon = row["ICON"]
-        assert icon == Path(icon).name
-        with (root / "assets" / f"{icon}.png").open("rb") as file:
-            assert file.read(8) == b"\x89PNG\r\n\x1a\n", icon
-script = (root / "dist" / f"{version}.min.js").read_bytes()
-assert script == (root / "dist/latest.min.js").read_bytes()
-assert (root / "dist" / f"catalog-live.{version}.js").stat().st_size > 0
-assert "BTC" in {a["SYMBOL"] for a in assets if a.get("ICON") == "BTC"}
-print(f"{version}: verified the widget, its alias, {len(assets)} assets and all catalog PNGs")
+import json
+import re
+from datetime import datetime
+
+from assets_stats import OUTPUT, ROOT, VERSION, build_stats, read_catalog
+from list import pages
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def check_catalog(data):
+    keys, ids = set(), set()
+    for row in data["crypto"]:
+        require(isinstance(row, list) and len(row) in (3, 4), f"Invalid row: {row!r}")
+        coin_id, key, *_ = row
+        require(type(coin_id) is int and coin_id > 0 and coin_id not in ids,
+                f"Invalid or duplicate CoinLore ID: {coin_id}")
+        require(all(isinstance(v, str) and v.strip() for v in row[1:]), f"Invalid row: {coin_id}")
+        require(key not in keys and key == key.strip().upper(), f"Invalid or duplicate key: {key}")
+        keys.add(key)
+        ids.add(coin_id)
+
+    chains = data["blockchains"]
+    require(len(set(chains)) == len(chains) and set(chains) <= ids, "Invalid blockchain IDs")
+    money = data["fiat"] + data["metals"]
+    require("USD" in data["fiat"] and "XAU" in data["metals"], "Missing USD or gold")
+    require(all(re.fullmatch("[A-Z]{3}", code) for code in money), "Invalid currency code")
+    require(len(set(money)) == len(money) and keys.isdisjoint(money), "Currency key collision")
+    aliases = data["aliases"]
+    require(set(aliases).isdisjoint(keys | set(money)), "Alias shadows a public key")
+    require(set(aliases.values()) <= keys, "Alias target missing from catalog")
+    require(set(data["searchNames"]) <= keys, "Unknown search key")
+    require({key: coin_id for coin_id, key, *_ in data["crypto"] if key in ("BTC", "ETH", "DOGE")}
+            == {"BTC": 90, "ETH": 80, "DOGE": 2}, "Popular asset identity changed")
+
+    icons = set(data["icons"])
+    overrides = data["iconOverrides"]
+    require(len(icons) == len(data["icons"]) and icons.isdisjoint(overrides), "Duplicate icon key")
+    require("BTC" in icons and (icons | set(overrides)) <= keys, "Unknown or missing icon key")
+    names = icons | set(overrides.values()) | set(money)
+    # Check actual filename case even on case-insensitive filesystems.
+    directory = ROOT / "assets"
+    files = {file.name for file in directory.iterdir()}
+    for icon in sorted(names):
+        filename = f"{icon}.png"
+        require(filename in files, f"Missing icon: {filename}")
+        with (directory / filename).open("rb") as file:
+            require(file.read(8) == b"\x89PNG\r\n\x1a\n", f"Invalid PNG: {filename}")
+    return len(names)
+
+
+def main():
+    dist = ROOT / "dist"
+    script = (dist / f"{VERSION}.min.js").read_bytes()
+    require(script == (dist / "latest.min.js").read_bytes(), "latest.min.js does not match")
+    for marker in (VERSION.encode(), b"loadEditorCatalog", b"api.coinlore.net"):
+        require(marker in script, f"Missing widget marker: {marker!r}")
+    client = (dist / f"catalog-live.{VERSION}.js").read_bytes()
+    for marker in (b"CCWMarketCatalog", b"decodeCatalog", b"embedAttributes"):
+        require(marker in client, f"Missing catalog client export: {marker!r}")
+
+    data = read_catalog()
+    icons = check_catalog(data)
+    stats = json.loads(OUTPUT.read_bytes())
+    expected = build_stats(data)
+    # Compressor implementations differ between Python builds.
+    for key, value in expected.items():
+        if key != "gzipSize":
+            require(stats.get(key) == value, f"Stale asset counter: {key}")
+    require(0 < stats["gzipSize"] <= stats["rawSize"], "Invalid gzip size")
+    datetime.strptime(stats["updatedAt"], "%Y-%m-%dT%H:%M:%SZ")
+    expected_pages = dict(pages(data))
+    existing_pages = {ROOT / "list.md", *(ROOT / "list").glob("list*.md")}
+    require(existing_pages == set(expected_pages), "Missing or obsolete list pages")
+    for path, text in expected_pages.items():
+        require(path.read_text(encoding="utf-8") == text, f"Stale list page: {path.name}")
+    print(f"{VERSION}: verified script, alias, client, {stats['total']} assets, "
+          f"{icons} PNGs and {len(expected_pages)} pages")
+
+
+if __name__ == "__main__":
+    main()
