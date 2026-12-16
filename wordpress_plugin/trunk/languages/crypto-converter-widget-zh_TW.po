@@ -1,215 +1,439 @@
+# Copyright (C) 2026 CurrencyRate.today
+# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Crypto Converter ⚡ Widget 3.3.6\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
-"POT-Creation-Date: 2026-12-03T22:13:22+00:00\n"
-"PO-Revision-Date: 2024-03-16 13:17+0200\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: zh_TW\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: zh_TW\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-16 22:21+0000\n"
+"POT-Creation-Date: 2026-12-16T22:21:07+00:00\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
+"X-Domain: crypto-converter-widget\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: zh_TW\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.4.2\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: widget_init.php\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
 #. Plugin Name of the plugin
+#: widget_init.php:8
+#: widget_init.php:205
 msgid "Crypto Converter ⚡ Widget"
-msgstr "⚡ 貨幣換算小工具"
+msgstr "加密貨幣換算器 ⚡ 小工具"
 
 #. Plugin URI of the plugin
+#: widget_init.php:9
 msgid "https://co-w.io/"
 msgstr "https://co-w.io/"
 
 #. Description of the plugin
-msgid "The Crypto Converter Widget for WordPress is a secure, fast, and intuitive plugin that instantly turns your website into a real-time cryptocurrency and fiat currency converter. Offering seamless integration without API keys or complicated setup, this powerful tool supports ≈2k crypto symbols plus fiat and commodity entries—all with elegant styling, dark-theme compatibility, and built-in caching to keep your site lightning-fast."
-msgstr "WordPress 的 Crypto Converter Widget 是一款安全、快速且操作直覺的外掛，可立即為網站加入加密貨幣與法定貨幣的即時換算功能。不需要 API 金鑰或複雜的設定，即可支援約 2,000 個加密貨幣代號，以及法定貨幣和商品。介面簡潔美觀，支援深色佈景主題，內建快取可讓網站保持流暢。"
+#: widget_init.php:10
+msgid "Add a cryptocurrency, fiat currency and precious metals converter with a block or shortcode. Search over 14,000 assets locally. No API key required."
+msgstr "使用區塊或短代碼加入加密貨幣、法定貨幣及貴金屬換算器。可在本機搜尋超過 14,000 種資產，無須 API 金鑰。"
 
 #. Author of the plugin
+#: widget_init.php:12
 msgid "CurrencyRate.today"
 msgstr "CurrencyRate.today"
 
 #. Author URI of the plugin
+#: widget_init.php:13
 msgid "https://currencyrate.today/"
 msgstr "https://currencyrate.today/"
 
+#: includes/ccw-admin-notices.php:98
 msgid "Please rate our free"
-msgstr "請給我們免費"
+msgstr "請為我們的免費外掛評分"
 
+#: includes/ccw-admin-notices.php:100
 msgid "Your valuable feedback will help us improve."
-msgstr "您的寶貴意見將幫助我們改進。"
+msgstr "您的意見能協助我們改善外掛。"
 
+#: includes/ccw-admin-notices.php:100
 msgid "It will only take a few minutes"
 msgstr "只需幾分鐘"
 
+#: includes/ccw-admin-notices.php:100
 msgid "Rate it now"
-msgstr "給我們打分"
+msgstr "立即評分"
 
+#: includes/ccw-admin-notices.php:104
 msgid "Rating"
 msgstr "評分"
 
-msgid "Settings"
-msgstr "設定"
-
-msgid "Base"
-msgstr ""
-
-msgid "Crypto ID list"
-msgstr "加密 ID 列表"
-
-msgid "Quote"
-msgstr ""
-
-msgid "Amount"
-msgstr "金額"
-
-msgid "Tax/Fee"
-msgstr ""
-
-msgid "Decimal places"
-msgstr "小數位數"
-
-msgid "Locale"
-msgstr ""
-
-msgid "Auto"
-msgstr ""
-
-msgid "Theme"
-msgstr ""
-
-msgid "Light"
-msgstr ""
-
-msgid "Dark"
-msgstr ""
-
-msgid "Gradient"
-msgstr ""
-
-msgid "Random gradient"
-msgstr ""
-
-msgid "Degrees"
-msgstr ""
-
-msgid "Color"
-msgstr "顏色"
-
-msgid "Random color"
-msgstr "隨機顏色"
-
-msgid "Options"
-msgstr "選項"
-
+#: includes/ccw-admin-settings.php:13
+#: widget_init.php:230
 msgid "Rounded"
-msgstr ""
+msgstr "圓角"
 
+#: includes/ccw-admin-settings.php:14
+#: widget_init.php:208
 msgid "Shadow"
 msgstr "陰影"
 
-msgid "Symbol"
-msgstr ""
-
-msgid "Stats"
-msgstr ""
-
+#: includes/ccw-admin-settings.php:15
+#: widget_init.php:213
 msgid "Border"
-msgstr ""
+msgstr "外框"
 
-msgid "Preview"
-msgstr "預覽"
+#: includes/ccw-admin-settings.php:16
+msgid "Symbol"
+msgstr "符號"
 
-msgid "Source:"
-msgstr "來源："
+#: includes/ccw-admin-settings.php:17
+#: widget_init.php:231
+msgid "Stats"
+msgstr "統計資料"
 
-msgid "Shortcode"
-msgstr "短代碼"
+#: includes/ccw-admin-settings.php:18
+msgid "Live updates"
+msgstr "即時更新"
 
-msgid "HTML code"
-msgstr ""
+#: includes/ccw-admin-settings.php:28
+#: widget_init.php:555
+msgid "Settings"
+msgstr "設定"
 
-msgid "Help"
-msgstr "說明"
+#: includes/ccw-admin-settings.php:31
+#: widget_init.php:232
+msgid "Base"
+msgstr "基準貨幣"
 
-msgid "Official website"
-msgstr "官方網站"
+#: includes/ccw-admin-settings.php:34
+msgid "Swap base and quote"
+msgstr "對調貨幣"
 
-msgid "Feel free, write if you will have any questions"
-msgstr "隨意，如果有任何疑問，請寫信"
+#: includes/ccw-admin-settings.php:38
+#: widget_init.php:233
+msgid "Quote"
+msgstr "報價貨幣"
 
-msgid "Online support"
-msgstr "在線支持"
+#: includes/ccw-admin-settings.php:42
+msgid "Search by symbol, name or ID. The shortcode includes an ID only when needed."
+msgstr "依代號、名稱或 ID 搜尋。短代碼只會在需要時加入 ID。"
 
-msgid "Your might like it"
-msgstr "你可能會喜歡"
+#: includes/ccw-admin-settings.php:45
+#: widget_init.php:204
+msgid "Amount"
+msgstr "金額"
 
-msgid "Supported by"
-msgstr "支持者"
+#: includes/ccw-admin-settings.php:47
+msgid "Enter a valid amount."
+msgstr "請輸入有效的金額。"
 
-msgid "A simple block for displaying Crypto Converter ⚡ Widget."
-msgstr "用於顯示加密貨幣轉換器⚡小工具的簡單區塊。"
+#: includes/ccw-admin-settings.php:50
+#: widget_init.php:239
+msgid "Tax/Fee"
+msgstr "稅金／手續費"
 
-msgid "Container"
-msgstr "容器"
+#: includes/ccw-admin-settings.php:52
+msgid "Enter a percentage greater than −100%."
+msgstr "請輸入大於 −100% 的百分比。"
 
-msgid "Decimal Places"
+#: includes/ccw-admin-settings.php:55
+msgid "Decimal places"
 msgstr "小數位數"
 
-msgid "Background Color"
-msgstr "背景顏色"
+#: includes/ccw-admin-settings.php:59
+#: widget_init.php:229
+msgid "Locale"
+msgstr "數字格式"
 
-msgid "Style"
-msgstr ""
+#: includes/ccw-admin-settings.php:61
+#: includes/ccw-admin-settings.php:75
+#: widget_init.php:241
+msgid "Auto"
+msgstr "自動"
 
-msgid "Display"
-msgstr "顯示"
+#: includes/ccw-admin-settings.php:70
+msgid "Appearance"
+msgstr "外觀"
 
-msgid "Fiat money"
-msgstr "菲亞特符號"
+#: includes/ccw-admin-settings.php:73
+#: widget_init.php:240
+msgid "Theme"
+msgstr "佈景主題"
 
-msgid "Fiat symbol"
-msgstr "菲亞特符號"
+#: includes/ccw-admin-settings.php:76
+#: widget_init.php:242
+msgid "Light"
+msgstr "淺色"
 
-msgid "Font Family"
-msgstr "字型系列"
+#: includes/ccw-admin-settings.php:77
+#: widget_init.php:243
+msgid "Dark"
+msgstr "深色"
 
-msgid "About"
-msgstr "關於"
+#: includes/ccw-admin-settings.php:81
+#: widget_init.php:244
+msgid "Gradient"
+msgstr "漸層"
 
-msgid "❤️ Rate plugin ★★★★★"
-msgstr "❤️ 給插件評分 ★★★★★"
-
-msgid "Widget"
-msgstr "小工具"
-
-msgid "DEMO 👀"
-msgstr "演示 👀"
-
+#: includes/ccw-admin-settings.php:83
+#: widget_init.php:224
 msgid "None"
 msgstr "無"
 
-msgid "Converter"
-msgstr "轉換器"
+#: includes/ccw-admin-settings.php:90
+#: widget_init.php:212
+msgid "Color"
+msgstr "色彩"
 
+#: includes/ccw-admin-settings.php:92
+msgid "Choose a background color"
+msgstr "選取背景色彩"
+
+#: includes/ccw-admin-settings.php:94
+msgid "Clear background"
+msgstr "清除背景"
+
+#: includes/ccw-admin-settings.php:96
+msgid "Use a hex color such as #2271b1."
+msgstr "請使用十六進位色碼，例如 #2271b1。"
+
+#: includes/ccw-admin-settings.php:99
+#: widget_init.php:245
+msgid "Degrees"
+msgstr "角度"
+
+#: includes/ccw-admin-settings.php:104
+msgid "Random color"
+msgstr "隨機色彩"
+
+#: includes/ccw-admin-settings.php:105
+msgid "Random gradient"
+msgstr "隨機漸層"
+
+#: includes/ccw-admin-settings.php:109
+#: widget_init.php:214
+msgid "Options"
+msgstr "選項"
+
+#: includes/ccw-admin-settings.php:119
+msgid "Stats show the 24-hour change and trading volume when available."
+msgstr "有資料時，統計資料會顯示過去 24 小時的價格漲跌幅及交易量。"
+
+#: includes/ccw-admin-settings.php:120
+msgid "Live updates use Kraken for supported assets. Regular price updates continue when this option is off."
+msgstr "支援的資產會透過 Kraken 即時更新價格。關閉此選項後，仍會定期更新價格。"
+
+#: includes/ccw-admin-settings.php:126
+msgid "Preview"
+msgstr "預覽"
+
+#: includes/ccw-admin-settings.php:130
+#: widget_init.php:246
+#: widget_init.php:538
+msgid "Source:"
+msgstr "資料來源："
+
+#: includes/ccw-admin-settings.php:136
+#: widget_init.php:220
+msgid "Shortcode"
+msgstr "短代碼"
+
+#: includes/ccw-admin-settings.php:143
+msgid "Copy shortcode"
+msgstr "複製短代碼"
+
+#: includes/ccw-admin-settings.php:149
+msgid "Resources and documentation"
+msgstr "資源與說明文件"
+
+#: includes/ccw-admin-settings.php:154
+msgid "Official website"
+msgstr "官方網站"
+
+#: includes/ccw-admin-settings.php:161
+msgid "Crypto ID list"
+msgstr "加密貨幣 ID 清單"
+
+#: includes/ccw-admin-settings.php:175
+msgid "You might also like"
+msgstr "您可能也會喜歡"
+
+#: includes/ccw-admin-settings.php:182
+msgid "Supported by"
+msgstr "支援單位"
+
+#: includes/ccw-admin-settings.php:198
+msgid "We reply quickly"
+msgstr "我們會儘快回覆"
+
+#: includes/ccw-admin-settings.php:199
+msgid "Need help?"
+msgstr "需要協助嗎？"
+
+#: includes/ccw-admin-settings.php:200
+msgid "Have a question or need help setting up your widget? Ask us on the WordPress support forum."
+msgstr "有任何問題，或在設定小工具時需要協助嗎？歡迎到 WordPress 支援論壇留言。"
+
+#: includes/ccw-admin-settings.php:202
+msgid "Contact support"
+msgstr "聯絡支援團隊"
+
+#: includes/ccw-admin-settings.php:216
+msgid "Enjoying the widget?"
+msgstr "喜歡這個小工具嗎？"
+
+#: includes/ccw-admin-settings.php:217
+msgid "Your feedback helps us improve the plugin, build new features and keep it free for everyone."
+msgstr "您的評論能協助我們改善外掛、開發新功能，並持續讓所有人免費使用。"
+
+#: includes/ccw-admin-settings.php:219
+#: widget_init.php:581
+msgid "Leave a review"
+msgstr "撰寫評論"
+
+#: widget_init.php:175
+msgid "Asset list unavailable. Reopen the selector to retry."
+msgstr "無法載入資產清單。請重新開啟選單再試一次。"
+
+#: widget_init.php:176
+msgid "An older widget is already loaded. Save your work and reload the page."
+msgstr "已載入舊版小工具。請儲存變更並重新載入頁面。"
+
+#: widget_init.php:206
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "用於顯示加密貨幣換算器 ⚡ 小工具的區塊。"
+
+#: widget_init.php:207
+msgid "Container"
+msgstr "容器"
+
+#: widget_init.php:209
+msgid "Decimal Places"
+msgstr "小數位數"
+
+#: widget_init.php:210
+msgid "Background Color"
+msgstr "背景色彩"
+
+#: widget_init.php:211
+msgid "Style"
+msgstr "樣式"
+
+#: widget_init.php:215
+msgid "Display"
+msgstr "顯示"
+
+#: widget_init.php:216
+msgid "Fiat money"
+msgstr "法定貨幣"
+
+#: widget_init.php:217
+msgid "Fiat symbol"
+msgstr "貨幣符號"
+
+#: widget_init.php:218
+msgid "Font Family"
+msgstr "字型系列"
+
+#: widget_init.php:219
+msgid "About"
+msgstr "關於"
+
+#: widget_init.php:221
+msgid "❤️ Rate plugin ★★★★★"
+msgstr "❤️ 為外掛評分 ★★★★★"
+
+#: widget_init.php:222
+msgid "Widget"
+msgstr "小工具"
+
+#: widget_init.php:223
+msgid "DEMO 👀"
+msgstr "示範 👀"
+
+#: widget_init.php:225
+msgid "Converter"
+msgstr "換算器"
+
+#: widget_init.php:226
 msgid "Crypto"
 msgstr "加密貨幣"
 
+#: widget_init.php:227
 msgid "Live"
-msgstr "線上"
+msgstr "即時"
 
+#: widget_init.php:228
 msgid "Clear Colors"
-msgstr "清除顏色"
+msgstr "重設色彩"
 
+#: widget_init.php:234
+msgid "From"
+msgstr "換算前"
+
+#: widget_init.php:235
+msgid "To"
+msgstr "換算後"
+
+#: widget_init.php:236
+msgid "Live price updates"
+msgstr "即時更新價格"
+
+#: widget_init.php:237
+#: widget_init.php:299
+msgid "This saved asset could not be identified. Select a replacement."
+msgstr "無法辨識已儲存的資產。請選取其他資產。"
+
+#: widget_init.php:238
+#: widget_init.php:317
+msgid "Check the amount, fee and appearance settings."
+msgstr "請檢查金額、手續費及外觀設定。"
+
+#: widget_init.php:409
+msgid "Search by symbol, name or ID"
+msgstr "依代號、名稱或 ID 搜尋"
+
+#: widget_init.php:410
+msgid "Searching…"
+msgstr "搜尋中…"
+
+#: widget_init.php:411
+msgid "Loading more results…"
+msgstr "正在載入更多結果…"
+
+#: widget_init.php:412
+msgid "No matching assets."
+msgstr "找不到符合條件的資產。"
+
+#: widget_init.php:413
+msgid "Correct the highlighted fields to generate a shortcode."
+msgstr "請修正標示的欄位以產生短代碼。"
+
+#: widget_init.php:414
+msgid "Shortcode copied."
+msgstr "已複製短代碼。"
+
+#: widget_init.php:415
+msgid "The shortcode is selected. Copy it manually."
+msgstr "已選取短代碼。請手動複製。"
+
+#: widget_init.php:433
 msgid "Rate"
 msgstr "評分"
 
+#: widget_init.php:486
+msgid "Invalid asset identifier."
+msgstr "資產 ID 無效。"
+
+#: widget_init.php:578
+msgid "Need help? (We reply quickly)"
+msgstr "需要協助嗎？（我們會儘快回覆）"
+
+#: widget_init.php:594
 msgid "Crypto Converter Settings"
-msgstr ""
+msgstr "加密貨幣換算器設定"
+
+#: block.json
+msgctxt "block title"
+msgid "Crypto Converter ⚡ Widget"
+msgstr "加密貨幣換算器 ⚡ 小工具"
+
+#: block.json
+msgctxt "block description"
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "用於顯示加密貨幣換算器 ⚡ 小工具的區塊。"

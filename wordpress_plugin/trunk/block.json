@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "crypto-converter-widget/widget-block",
+  "version": "3.4.0",
+  "title": "Crypto Converter ⚡ Widget",
+  "category": "widgets",
+  "description": "A simple block for displaying Crypto Converter ⚡ Widget.",
+  "textdomain": "crypto-converter-widget",
+  "attributes": {
+    "deg": { "type": "number", "default": 120 },
+    "theme": { "type": "string", "default": "auto" },
+    "locale": { "type": "string", "default": "auto" },
+    "backgroundColor": { "type": "string", "default": "#1e40af" },
+    "background": { "type": "string", "default": "#8E2DE2,#4A00E0" },
+    "decimal": { "type": "number", "default": 2 },
+    "symbol": { "type": "boolean", "default": true },
+    "shadow": { "type": "boolean", "default": true },
+    "rounded": { "type": "boolean", "default": true },
+    "border": { "type": "boolean", "default": true },
+    "stat": { "type": "boolean", "default": false },
+    "streaming": { "type": "boolean", "default": true },
+    "amount": { "type": "string", "default": "1" },
+    "tax": { "type": "string", "default": "0" },
+    "base": { "type": "string", "default": "BTC" },
+    "quote": { "type": "string", "default": "USD" },
+    "baseId": { "type": "string" },
+    "quoteId": { "type": "string" },
+    "legacyBase": { "type": "string" },
+    "legacyQuote": { "type": "string" },
+    "legacyFont": { "type": "string" },
+    "legacyRadius": { "type": "string" },
+    "gradient": { "type": "string", "default": "Amin" },
+    "mode": { "type": "boolean", "default": false }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "crypto-converter-widget-block-editor",
+  "editorStyle": "file:./assets/admin/css/block.css",
+  "script": "crypto-converter-widget",
+  "style": "crypto-converter-widget-frontend"
+}

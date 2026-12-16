@@ -1,100 +1,683 @@
-*,
-*::before,
-*::after {
-  -webkit-box-sizing: inherit;
-  box-sizing: inherit;
-}
-
-.ccw-row {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -ms-flex-wrap: wrap;
-  flex-wrap: wrap;
-  margin-right: -15px;
-  margin-left: -15px;
-}
-
-.col-12,
-.col-lg-6,
-.col-lg-auto {
+/* Settings only. Keep WordPress and other plugins' layout rules intact. */
+#ccw-admin-settings {
+  --ccw-accent: var(--wp-admin-theme-color, #2271b1);
+  --ccw-line: #dcdcde;
+  --ccw-control: 38px;
+  --ccw-gutter: clamp(16px, 1.7vw, 24px);
+  max-width: 1152px;
   position: relative;
+}
+
+#ccw-admin-settings,
+#ccw-admin-settings *,
+#ccw-admin-settings *::before,
+#ccw-admin-settings *::after {
+  box-sizing: border-box;
+}
+
+#ccw-admin-settings .ccw-version {
+  color: #646970;
+  font-size: 13px;
+  margin-inline-start: 5px;
+}
+
+#ccw-admin-settings .ccw-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(352px, 1fr);
+  gap: 20px;
+  margin-top: 16px;
+}
+
+#ccw-admin-settings .ccw-panel {
+  margin: 0;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-radius: 5px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 4%);
+}
+
+#ccw-admin-settings .ccw-section {
+  padding: 20px var(--ccw-gutter);
+}
+
+#ccw-admin-settings .ccw-section + .ccw-section {
+  border-top: 1px solid var(--ccw-line);
+}
+
+#ccw-admin-settings h2,
+#ccw-admin-settings .ccw-shortcode > label {
+  display: block;
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: #1d2327;
+}
+
+#ccw-admin-settings .ccw-fields,
+#ccw-admin-settings .ccw-pair,
+#ccw-admin-settings .ccw-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 20px;
+}
+
+#ccw-admin-settings .ccw-pair {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 10px;
+  align-items: end;
+}
+
+#ccw-admin-settings .ccw-swap {
+  width: var(--ccw-control);
+  height: var(--ccw-control);
+  display: grid;
+  place-items: center;
+  color: var(--ccw-accent);
+  padding: 0;
+  background-color: #f6f7f7;
+  border-color: var(--ccw-line);
+}
+
+#ccw-admin-settings .ccw-swap:hover {
+  border-color: var(--ccw-accent);
+}
+
+#ccw-admin-settings .button .dashicons {
+  line-height: 1;
+}
+
+#ccw-admin-settings .ccw-field,
+#ccw-admin-settings .ccw-result {
+  min-width: 0;
+}
+
+#ccw-admin-settings .ccw-field > label {
+  display: block;
+  margin-bottom: 6px;
+  line-height: 20px;
+  font-weight: 600;
+  color: #2c3338;
+}
+
+#ccw-admin-settings .description {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  font-style: normal;
+  color: #50575e;
+}
+
+#ccw-admin-settings .ccw-asset-help {
+  margin: 8px 0 16px;
+}
+
+#ccw-admin-settings input[type="text"],
+#ccw-admin-settings select:not(.select2-hidden-accessible),
+#ccw-admin-settings input[type="range"],
+#ccw-admin-settings .select2-selection--single {
+  display: block;
+  height: var(--ccw-control);
   width: 100%;
-  min-height: 1px;
-  padding-right: 15px;
-  padding-left: 15px;
-}
-
-.col-12 {
-  -webkit-box-flex: 0;
-  -ms-flex: 0 0 100%;
-  flex: 0 0 100%;
   max-width: 100%;
+  min-width: 0;
+  margin: 0;
 }
 
-@media (min-width: 992px) {
-  .col-lg-auto {
-    -webkit-box-flex: 0;
-    -ms-flex: 0 0 auto;
-    flex: 0 0 auto;
-    width: auto;
-    max-width: none;
+#ccw-admin-settings input[type="text"] {
+  padding-inline: 10px;
+}
+
+#ccw-admin-settings input[type="range"] {
+  accent-color: var(--ccw-accent);
+  cursor: pointer;
+}
+
+#ccw-admin-settings input[type="range"]:disabled {
+  cursor: default;
+}
+
+#ccw-admin-settings output {
+  color: var(--ccw-accent);
+  float: inline-end;
+  font-variant-numeric: tabular-nums;
+}
+
+#ccw-admin-settings .ccw-error {
+  display: block;
+  margin-top: 4px;
+  color: #b32d2e;
+}
+
+#ccw-admin-settings .ccw-error[hidden] {
+  display: none;
+}
+
+#ccw-admin-settings input[aria-invalid="true"] {
+  border-color: #b32d2e;
+}
+
+#ccw-admin-settings .select2-selection--single,
+#ccw-admin-settings .select2-dropdown {
+  border-color: #8c8f94;
+}
+
+#ccw-admin-settings .ccw-field > .select2-container {
+  display: block;
+}
+
+#ccw-admin-settings .select2-selection--single {
+  display: flex;
+  align-items: center;
+}
+
+#ccw-admin-settings .select2-selection--single .select2-selection__rendered {
+  color: #1d2327;
+  width: 100%;
+  line-height: 1.5;
+  padding-inline: 10px 26px;
+}
+
+#ccw-admin-settings .select2-selection--single .select2-selection__arrow {
+  height: 100%;
+  inset-inline: auto 4px;
+  top: 0;
+}
+
+#ccw-admin-settings .select2-selection:focus,
+#ccw-admin-settings .select2-container--open .select2-selection,
+#ccw-admin-settings .ccw-help a:focus-visible,
+#ccw-admin-settings input[type="range"]:focus-visible {
+  outline: 2px solid var(--ccw-accent);
+  outline-offset: 1px;
+}
+
+#ccw-admin-settings .select2-dropdown {
+  overflow: hidden;
+  box-shadow: 0 5px 16px rgb(0 0 0 / 12%);
+}
+
+#ccw-admin-settings .select2-search--dropdown {
+  padding: 8px;
+}
+
+#ccw-admin-settings .select2-results__options {
+  max-height: min(260px, 40vh);
+  overscroll-behavior: contain;
+}
+
+#ccw-admin-settings .select2-results__option {
+  padding: 9px 10px;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+#ccw-admin-settings .select2-results__option--highlighted[aria-selected] {
+  color: white;
+  background-color: var(--ccw-accent);
+}
+
+#ccw-admin-settings .ccw-asset {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+#ccw-admin-settings .select2-selection .ccw-asset > span:last-child {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+#ccw-admin-settings .ccw-pair .select2-selection {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+#ccw-admin-settings .ccw-asset-icon,
+#ccw-admin-settings .ccw-gradient {
+  position: relative;
+  display: grid;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #edf0f3;
+  color: #414b56;
+  font-weight: 600;
+  font-size: 11px;
+  outline: 1px solid rgb(0 0 0 / 8%);
+}
+
+#ccw-admin-settings .ccw-gradient {
+  border-radius: 4px;
+}
+
+#ccw-admin-settings .ccw-asset-icon::before {
+  content: attr(data-initial);
+}
+
+#ccw-admin-settings .ccw-asset-icon img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  background: white;
+  object-fit: contain;
+}
+
+#ccw-admin-settings .ccw-color-row,
+#ccw-admin-settings .ccw-actions,
+#ccw-admin-settings .ccw-copy-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+#ccw-admin-settings #ccw-color-swatch {
+  flex: 0 0 var(--ccw-control);
+  width: var(--ccw-control);
+  height: var(--ccw-control);
+  border: 1px solid #8c8f94;
+  border-radius: 4px;
+  padding: 3px;
+  background: #fff;
+  cursor: pointer;
+}
+
+#ccw-admin-settings #ccw-clear-color {
+  color: #50575e;
+  padding: 4px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+#ccw-admin-settings .ccw-actions {
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+#ccw-admin-settings .ccw-options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+#ccw-admin-settings .ccw-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+#ccw-admin-settings .ccw-options input {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+#ccw-admin-settings .ccw-preview {
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+#ccw-admin-settings .ccw-preview crypto-converter-widget {
+  width: 100%;
+  display: block;
+}
+
+#ccw-admin-settings .ccw-attribution--admin {
+  margin-top: 8px;
+}
+
+#ccw-admin-settings #widget-shortcode {
+  display: block;
+  width: 100%;
+  min-height: 134px;
+  field-sizing: content;
+  padding: 12px;
+  border-color: #c3c4c7;
+  background: #f6f7f7;
+  border-radius: 4px;
+  resize: vertical;
+  font: 13px/1.6 Consolas, Monaco, monospace;
+  overflow-wrap: anywhere;
+}
+
+#ccw-admin-settings .ccw-copy-row {
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+#ccw-admin-settings .copy-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding-inline: 14px;
+}
+
+#ccw-admin-settings .copy-button .dashicons {
+  width: 17px;
+  height: 17px;
+  font-size: 17px;
+}
+
+#ccw-admin-settings .ccw-community {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+#ccw-admin-settings .ccw-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: hidden;
+  border-radius: 16px;
+  padding: clamp(22px, 2.2vw, 32px);
+  overflow-wrap: anywhere;
+}
+
+#ccw-admin-settings .ccw-support {
+  color: #fff;
+  background: radial-gradient(ellipse at top right, #9935df, transparent 70%),
+    linear-gradient(120deg, #3823ad, #6414cd);
+}
+
+#ccw-admin-settings .ccw-review {
+  color: #43260a;
+  background: linear-gradient(115deg, #fffbef, #ffedc2);
+  box-shadow: inset 0 0 0 1px #f1d397;
+}
+
+#ccw-admin-settings .ccw-card-art {
+  position: absolute;
+  z-index: -1;
+  inset-block-start: 8%;
+  inset-inline-end: 3%;
+  width: 25%;
+  max-width: 135px;
+  opacity: .22;
+  pointer-events: none;
+  transform: rotate(9deg);
+}
+
+#ccw-admin-settings .ccw-review .ccw-card-art {
+  color: #e78108;
+  opacity: .27;
+}
+
+#ccw-admin-settings .ccw-reply,
+#ccw-admin-settings .ccw-rating {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  max-width: 75%;
+}
+
+#ccw-admin-settings .ccw-reply {
+  gap: 9px;
+  border-radius: 16px;
+  padding: 4px 12px;
+  color: #fff;
+  background: rgb(255 255 255 / 13%);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+#ccw-admin-settings .ccw-reply::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: #65f7ae;
+  box-shadow: 0 0 0 3px rgb(101 247 174 / 16%);
+}
+
+#ccw-admin-settings .ccw-rating {
+  gap: 3px;
+  color: #f4a205;
+}
+
+#ccw-admin-settings .ccw-card h2 {
+  color: inherit;
+  font-weight: 700;
+  font-size: clamp(22px, 2vw, 26px);
+  line-height: 1.2;
+  margin: 14px 0 8px;
+  max-width: 78%;
+}
+
+#ccw-admin-settings .ccw-card p {
+  max-width: 82%;
+  margin: 0 0 22px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+#ccw-admin-settings .ccw-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  max-width: 100%;
+  min-height: 42px;
+  padding: 10px 17px;
+  border-radius: 9px;
+  background: #fff;
+  color: #4721b1;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  box-shadow: 0 2px 4px rgb(42 18 83 / 12%);
+}
+
+#ccw-admin-settings .ccw-review .ccw-card-link {
+  color: #382000;
+  background: #ffb323;
+}
+
+#ccw-admin-settings .ccw-card-link .dashicons {
+  width: 17px;
+  height: 17px;
+  font-size: 17px;
+  flex: none;
+}
+
+#ccw-admin-settings .ccw-card-link:hover {
+  box-shadow: 0 5px 12px rgb(42 18 83 / 21%);
+}
+
+#ccw-admin-settings .ccw-card-link:focus-visible {
+  outline: 3px solid #29135e;
+  outline-offset: 3px;
+}
+
+#ccw-admin-settings .ccw-support .ccw-card-link:focus-visible {
+  outline-color: #fff;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #ccw-admin-settings .ccw-card-link {
+    transition: transform .16s ease, box-shadow .16s ease;
   }
 
-  .col-lg-6 {
-    -webkit-box-flex: 0;
-    -ms-flex: 0 0 50%;
-    flex: 0 0 50%;
-    max-width: 50%;
+  #ccw-admin-settings .ccw-card-link:hover {
+    transform: translateY(-2px);
   }
 }
+
+@media (max-width: 999px) {
+  #ccw-admin-settings .ccw-community {
+    max-width: 680px;
+  }
+}
+
+@media (max-width: 782px) {
+  #ccw-admin-settings .ccw-community {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  #ccw-admin-settings .ccw-card-link {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  #ccw-admin-settings .ccw-card p {
+    max-width: 100%;
+  }
+}
+
+#ccw-admin-settings .ccw-result {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+}
+
+#ccw-admin-settings .ccw-help {
+  display: flex;
+  flex-direction: column;
+  padding: 18px var(--ccw-gutter) 12px;
+}
+
+#ccw-admin-settings .ccw-help h2 {
+  margin-bottom: 8px;
+}
+
+#ccw-admin-settings .ccw-help ul {
+  display: grid;
+  flex: 1;
+  margin: 0;
+}
+
+#ccw-admin-settings .ccw-help li {
+  display: flex;
+  margin: 0;
+  min-width: 0;
+}
+
+#ccw-admin-settings .ccw-help li + li {
+  border-top: 1px solid var(--ccw-line);
+}
+
+#ccw-admin-settings .ccw-help a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: var(--ccw-control);
+  padding-block: 6px;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+#ccw-admin-settings .ccw-help .dashicons {
+  flex: none;
+  font-size: 18px;
+}
+
+#ccw-admin-settings .ccw-help .dashicons-external {
+  margin-inline-start: auto;
+  color: #646970;
+  font-size: 15px;
+}
+
+#ccw-admin-settings .ccw-resource-note {
+  color: #50575e;
+}
+
+@media (max-width: 999px) {
+  #ccw-admin-settings .ccw-workspace {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 680px;
+  }
+}
+
+@media (max-width: 782px) {
+  #ccw-admin-settings {
+    --ccw-control: 44px;
+  }
+  #ccw-admin-settings input[type="text"],
+  #ccw-admin-settings .select2-search__field {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 560px), (min-width: 1000px) and (max-width: 1090px) {
+  #ccw-admin-settings .ccw-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #ccw-admin-settings .ccw-fields {
+    gap: 14px;
+  }
+  #ccw-admin-settings .ccw-color-row {
+    gap: 4px;
+  }
+  #ccw-admin-settings .ccw-pair {
+    gap: 6px;
+  }
+  #ccw-admin-settings .ccw-pair .select2-selection__rendered {
+    padding-inline: 6px 19px;
+  }
+  #ccw-admin-settings .ccw-asset {
+    gap: 5px;
+  }
+  #ccw-admin-settings .ccw-pair .select2-selection .ccw-asset > span:last-child {
+    white-space: normal;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Select2 positions a popup using the width of just one of the two fields. */
+  #ccw-admin-settings > .select2-container--open {
+    left: var(--ccw-gutter) !important;
+    width: calc(100% - 2 * var(--ccw-gutter)) !important;
+  }
+  #ccw-admin-settings > .select2-container--open .select2-dropdown {
+    width: 100% !important;
+  }
+  #ccw-admin-settings .ccw-section + .ccw-section .ccw-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #ccw-admin-settings .ccw-fields {
+    align-items: end;
+  }
+  #ccw-admin-settings .ccw-copy-row {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  #ccw-admin-settings .ccw-copy-row span:empty:not(.dashicons) {
+    display: none;
+  }
+}
+
 .ccw-admin-notice .ccw-stars {
   display: inline-block;
   width: 100px;
   height: 20px;
   background: url("../img/stars.png") no-repeat center/contain;
 }
+
 .ccw-admin-notice .ccw-icon {
   width: 96px;
   height: 96px;
   background-image: url("../img/icon.svg");
-  margin-right: 15px;
-}
-
-.ccw-attribution {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 4px;
-  margin: 6px 0 0;
-  max-width: 100%;
-  color: #646970;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
-  font-size: 11px;
-  font-style: normal;
-  font-weight: 400;
-  letter-spacing: 0;
-  line-height: 1.4;
-  text-align: right;
-  text-transform: none;
-}
-
-.ccw-attribution--admin {
-  margin-top: 8px;
-}
-
-.ccw-attribution__label {
-  color: #8c8f94;
-}
-
-.ccw-attribution__link {
-  color: #3c434a;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.ccw-attribution__link:hover,
-.ccw-attribution__link:focus {
-  color: #135e96;
-  text-decoration: underline;
+  margin-inline-end: 15px;
 }

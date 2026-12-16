@@ -1,383 +1,259 @@
 /**
- * Admin code for dismissing notifications.
- *
+ * Local WordPress shortcode generator.
+ * @version 3.4.0
  */
-/**
- * @version 3.3.6
- */
-jQuery(document).ready(function () {
-  var { gradients, assetsUrl, allowed_attr } = ccwData;
+jQuery(function ($) {
+  "use strict";
 
-  var $form = jQuery("form#widget-settings");
-  var $widget = jQuery("crypto-converter-widget");
-  var $gradient = jQuery('select[name="gradient"]');
-  var $base = jQuery('select[name="base"]');
-  var $quote = jQuery('select[name="quote"]');
-  var $deg = jQuery('input[name="deg"]');
-  var $background = jQuery('input[name="background"]');
+  const root = document.getElementById("ccw-admin-settings");
+  if (!root) return;
 
-  var initialOptions = [
-    { id: "BTC", text: "BTC" },
-    { id: "USD", text: "USD" },
-  ];
+  const { messages, iconUrl, widgetUrl, allowed_attr: allowed } = ccwData;
+  const field = id => root.querySelector("#" + id);
+  const form = field("widget-settings");
+  const widget = root.querySelector("crypto-converter-widget");
+  const base = field("base"), quote = field("quote");
+  const theme = field("theme"), gradient = field("gradient");
+  const color = field("background-color"), swatch = field("ccw-color-swatch");
+  const degrees = field("deg"), decimal = field("decimal");
+  const output = field("widget-shortcode"), html = field("widget-htmlcode");
+  const button = field("ccw-copy"), status = field("ccw-copy-status");
+  const assetFields = [base, quote];
+  const pickerOptions = { width: "100%", dropdownParent: $(root) };
+  const hexColor = /^#(?:[\da-f]{3}|[\da-f]{6})$/i;
+  const gradients = new Map();
 
-  var initialGradientOptions = gradients.map((asset) => {
-    var hexValue = asset.hex;
-    if (Array.isArray(asset.hex)) {
-      hexValue = asset.hex.join(", ");
-    }
-    if (typeof hexValue !== "string" || !hexValue) {
-      hexValue = "#FFFFFF";
-    }
-    return {
-      id: (asset.name || "unnamed").replace(" ", "_"),
-      text: asset.name || "No name",
-      value: hexValue,
-    };
-  });
-
-  function getRandomColor() {
-    var letters = "0123456789ABCDEF";
-    var color = "#";
-    for (var i = 0; i < 6; i++) {
-      color += letters[Math.floor(Math.random() * 16)];
-    }
-    return color;
+  function fullHex(value) {
+    return value.length === 4 ? value.replace(/[\da-f]/gi, digit => digit + digit) : value;
   }
-  function isDark(hex) {
-    if (hex.startsWith("#")) {
-      hex = hex.slice(1);
-    }
-    if (hex.length === 3) {
-      hex = hex
-        .split("")
-        .map((ch) => ch + ch)
-        .join("");
-    }
-    var r = parseInt(hex.substring(0, 2), 16);
-    var g = parseInt(hex.substring(2, 4), 16);
-    var b = parseInt(hex.substring(4, 6), 16);
-    var brightness = (r * 299 + g * 587 + b * 114) / 1000;
 
-    return brightness < 128;
+  for (const option of gradient.options) {
+    if (!option.value) continue;
+    const colors = option.dataset.colors.split(",");
+    if (colors.length < 2 || !colors.every(c => hexColor.test(c))) {
+      option.disabled = true;
+      continue;
+    }
+    gradients.set(option.value, colors.map(fullHex));
   }
-  function normalizeAssetOptions(manifest) {
-    if (!Array.isArray(manifest)) return [];
-    return manifest.map(({ SYMBOL, NAME, ICON }) => ({
-      id: SYMBOL,
-      text: NAME ? SYMBOL + " · " + NAME : SYMBOL,
-      icon: ICON,
-    }));
 
-  }
-  function loadAssetOptions() {
-    var fallback = initialOptions.slice();
-    if (!assetsUrl) {
-      return jQuery.Deferred().resolve(fallback).promise();
+  function assetLabel(option, selected) {
+    if (!option.id) return option.text;
+    const asset = CCWEditorCatalog.lookup(option.id);
+    const icon = asset ? asset.icon : ["BTC", "USD"].includes(option.id) && option.id;
+    const code = option.id;
+    const marker = $("<span>", {
+      class: "ccw-asset-icon", "aria-hidden": "true",
+      "data-initial": code.replace(/^CRYPTO-/, "").slice(0, 1),
+    });
+    if (icon) {
+      const image = $("<img>", { alt: "", width: 24, height: 24 });
+      image.one("error", () => image.remove());
+      image.attr("src", iconUrl + encodeURIComponent(icon) + ".webp");
+      marker.append(image);
     }
+    const text = selected ? code : option.text;
+    return $("<span>", { class: "ccw-asset", title: asset?.label || option.text })
+      .append(marker, $("<span>").text(text));
+  }
 
-    return jQuery.getJSON(assetsUrl).then(
-      function (manifest) {
-        return CCWMarketCatalog.loadCatalog(manifest).catch(() => manifest).then(rows => {
-          var options = normalizeAssetOptions(rows);
-          return options.length ? options : fallback;
-        });
+  function labelPicker(select) {
+    const labelId = "ccw-" + select.id + "-label";
+    const input = $(select).next(".select2").find(".select2-selection");
+    input.attr("aria-labelledby", labelId + " select2-" + select.id + "-container");
+    if (select !== gradient) input.attr("aria-describedby", "ccw-asset-help");
+    $(select).on("select2:open", () => {
+      // Select2 4.0.13 carries Escape into the next paste if no new keydown occurs.
+      const dropdown = $(select).data("select2").dropdown;
+      if (dropdown) dropdown._keyUpPrevented = false;
+      const search = root.querySelector(".select2-dropdown .select2-search__field");
+      if (!search) return;
+      search.setAttribute("aria-labelledby", labelId);
+      if (select !== gradient) search.placeholder = messages.search;
+    });
+  }
+
+  function initAssetPicker(select) {
+    $(select).select2({
+      ...pickerOptions,
+      templateResult: option => assetLabel(option, false),
+      templateSelection: option => assetLabel(option, true),
+      language: {
+        errorLoading: CCWEditorCatalog.errorMessage,
+        noResults: () => messages.empty,
+        searching: () => messages.searching,
+        loadingMore: () => messages.more,
       },
-      function () {
-        return fallback;
-      }
-    );
-  }
-  function initAssetSelects(options) {
-    initialOptions = options;
-    $base.empty().prop("disabled", false);
-    $quote.empty().prop("disabled", false);
-
-    $base
-      .select2({
-        data: initialOptions,
-        placeholder: "BTC",
-        width: "100%",
-        matcher: matcherSelect2,
-        templateResult: renderOption,
-        templateSelection: renderOption,
-        escapeMarkup: (m) => m,
-      })
-      .on("change", () => {
-        ws();
-      });
-    $quote
-      .select2({
-        data: initialOptions,
-        placeholder: "USD",
-        width: "100%",
-        matcher: matcherSelect2,
-        templateResult: renderOption,
-        templateSelection: renderOption,
-        escapeMarkup: (m) => m,
-      })
-      .on("change", () => {
-        ws();
-      });
-
-    $base.val("BTC").trigger("change");
-    $quote.val("USD").trigger("change");
-  }
-  function ws() {
-    var data = $form.serializeArray();
-
-    if (!data.some((item) => item.name === "rounded")) {
-      data.push({ name: "rounded", value: "false" });
-    }
-
-    if (!data.some((item) => item.name === "border")) {
-      data.push({ name: "border", value: "false" });
-    }
-
-    $widget.removeAttributes();
-
-    var shortCode = "crypto-converter-widget ";
-    var htmlAttributes = [];
-
-    data.forEach(({ name, value }) => {
-      if (!allowed_attr.includes(name)) return;
-
-      if (name === "background" && $background.val() !== "") {
-        var gr = gradients.find((g) => g.name === $gradient.val());
-        if (!gr) return;
-        value = `linear-gradient(${$deg.val()}deg,${gr.hex.join(",")})`;
-      }
-
-      if (name === "gradient" || value === "" || name === "deg") return;
-
-      $widget.attr(name, value);
-
-      var htmlValue = String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      htmlAttributes.push(`${name}="${htmlValue}"`);
-      shortCode += `${name}="${value}" `;
-    });
-
-    jQuery("#deg").attr("disabled", !$gradient.val());
-
-    shortCode = shortCode.trim() + "";
-    jQuery("#widget-shortcode").val("[" + shortCode + "]");
-
-    var htmlCode =
-      `<crypto-converter-widget ${htmlAttributes.join(" ")}></crypto-converter-widget>\n` +
-      `<script async src="https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js"></script>`;
-    jQuery("#widget-htmlcode").text(htmlCode);
-  }
-
-  jQuery.fn.removeAttributes = function () {
-    return this.each(function () {
-      var attributes = jQuery.map(this.attributes, function (item) {
-        return item.name;
-      });
-      var img = jQuery(this);
-      jQuery.each(attributes, function (_, item) {
-        img.removeAttr(item);
-      });
-    });
-  };
-  jQuery(".copy-button").on("click", function () {
-    var targetId = jQuery(this).data("copy-target");
-    var $targetElement = jQuery("#" + targetId);
-
-    if ($targetElement.length) {
-      var textToCopy = $targetElement.text() || $targetElement.val();
-      navigator.clipboard
-        .writeText(textToCopy)
-        .then(() => {
-          var $button = jQuery(this);
-          var originalText = $button.html();
-          $button.html("<span class='dashicons dashicons-saved'></span>");
-          setTimeout(() => {
-            $button.html(originalText);
-          }, 2000);
-        })
-        .catch((err) => {
-          console.error("Copy error: ", err);
-          $(this).text("Error!");
-          setTimeout(() => {
-            $(this).text("Copy");
-          }, 2000);
-        });
-    }
-  });
-  jQuery('input[name="random-color"]').on("click", function () {
-    var newColor = getRandomColor();
-    jQuery('input[name="background-color"]').val(newColor);
-    jQuery("#background-color").wpColorPicker("color", newColor);
-    $background.val("");
-    ws();
-  });
-  jQuery('input[name="random-gradient"]').on("click", function () {
-    var $options = $gradient.find("option");
-    var idx = Math.floor(Math.random() * $options.length);
-    var randomVal = $options.eq(idx).val();
-    $gradient.val(randomVal).trigger("change");
-    ws();
-  });
-  jQuery('input[class="checkbox-options"]').on("change", function () {
-    ws();
-  });
-  jQuery('input[name="decimal"], input[name="amount"], input[name="tax"]').on(
-    "input",
-    function () {
-      ws();
-    }
-  );
-  jQuery("#decimal-value").text(
-    "(" + jQuery('input[name="decimal"]').val() + ")"
-  );
-  jQuery("#deg-value").text("(" + $deg.val() + ")");
-  jQuery('input[name="decimal"]').on("input", function () {
-    jQuery("#decimal-value").text("(" + this.value + ")");
-    ws();
-  });
-  $deg.on("input", function () {
-    jQuery("#deg-value").text("(" + this.value + ")");
-    ws();
-  });
-  jQuery('select[name="locale"]').on("change", function () {
-    ws();
-  });
-  jQuery('select[name="theme"]').on("change", function () {
-    jQuery('input[name="background-color"]').val("");
-    $background.val("");
-    $gradient.val(null).trigger("change");
-    ws();
-  });
-  jQuery(".color-field").wpColorPicker({
-    defaultColor: !1,
-    change: function (t, e) {
-      if (!$gradient.data("color-changed")) {
-        $gradient.val(null).trigger("change");
-        $gradient.data("color-changed", true);
-      }
-      jQuery('input[name="background-color"]').val(
-        jQuery(this).iris("color", true).toCSS("hex")
-      );
-      $background.val("");
-      ws();
-    },
-    clear: function () {
-      $background.val("");
-      $gradient.val(null).trigger("change");
-      ws();
-    },
-    hide: !0,
-    palettes: [
-      "#383a59",
-      "#414770",
-      "#4D5382",
-      "#0000FF",
-      "#007BFF",
-      "#6610F2",
-      "#5F00BA",
-      "#6F42C1",
-      "#E83E8C",
-      "#DC3545",
-      "#FD7E14",
-      "#FFC107",
-      "#28A745",
-      "#20C997",
-      "#17A2B8",
-      "#6C757D",
-      "#343A40",
-      "#F8F9FA",
-      "#343A40",
-      "#FFFFFF",
-      "#333333",
-    ],
-  });
-
-  $gradient.select2({
-    data: initialGradientOptions,
-    placeholder: "",
-    width: "50%",
-    matcher: (params, data) => {
-      if (!params.term || !data.text) {
-        return data;
-      }
-      return data.text.toLowerCase().includes(params.term.toLowerCase())
-        ? data
-        : null;
-    },
-    templateResult: (selection) => {
-      if (!selection) return;
-
-      var gradient =
-        typeof selection.value === "string" && selection.value
-          ? selection.value
-          : "transparent";
-
-      var firstColor = "#FFFFFF";
-      if (
-        typeof selection.value === "string" &&
-        selection.value.includes(",")
-      ) {
-        try {
-          firstColor = selection.value.split(",")[0].trim();
-          if (!/^#[0-9A-Fa-f]{6}$/i.test(firstColor)) {
-            console.warn("Invalid hex color:", firstColor);
-            firstColor = "#FFFFFF";
-          }
-        } catch (e) {
-          console.error("Error parsing firstColor:", e);
-          firstColor = "#FFFFFF";
-        }
-      }
-      var textColor = isDark(firstColor) ? "#fff" : "#000";
-      return jQuery("<div>", {
-        css: {
-          background: `linear-gradient(${$deg.val()}deg, ${gradient})`,
-          color: textColor,
-          padding: "10px",
-        },
-        text: selection.text || "Select...",
-      });
-    },
-    templateSelection: (selection) => {
-      if (!selection) return;
-      try {
-        if (selection.value) {
-          var firstColor = selection.value.split(",")[0].trim();
-          jQuery("#background").val(
-            `linear-gradient(${$deg.val()}deg,${selection.value})`
+      ajax: {
+        // Select2 calls this transport on open, typing and paging. The list stays local.
+        transport({ data }, success, failure) {
+          let cancelled = false;
+          CCWEditorCatalog.search(data.term, data.page).then(
+            ({ rows, more }) => {
+              if (cancelled) return;
+              success({
+                results: rows.map(row => ({ id: row.code, text: row.label })),
+                pagination: { more },
+              });
+            },
+            () => { if (!cancelled) failure(); }
           );
-          jQuery("#background-color").val(firstColor);
-        }
-        ws();
-      } catch (e) {
-        console.error("Error in ws function:", e);
-      }
-      return selection.text || "Select...";
-    },
-    selectOnClose: true,
-  });
-  function matcherSelect2(params, data) {
-    if (!params.term || !data.text) return data;
-    return data.text.toLowerCase().includes(params.term.toLowerCase())
-      ? data
-      : null;
+          return { abort() { cancelled = true; } };
+        },
+      },
+    });
+    labelPicker(select);
   }
-  function renderOption(option) {
-    const label = jQuery("<span>").text(option.text || "");
-    if (option.icon) {
-      const image = jQuery("<img>").attr({width:24, height:24, alt:"", loading:"lazy",
-        src:"https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/assets/" + encodeURIComponent(option.icon) + ".png"});
-      image.on("error", () => image.remove());
-      label.prepend(image.css("margin-right","6px"));
+
+  function gradientLabel(option) {
+    const colors = gradients.get(option.id);
+    if (!colors) return option.text;
+    const swatch = $("<span>", { class: "ccw-gradient", "aria-hidden": "true" })
+      .css("background", "linear-gradient(120deg," + colors.join(",") + ")");
+    return $("<span>", { class: "ccw-asset" }).append(swatch, $("<span>").text(option.text));
+  }
+
+  function setGradient(name) {
+    const colors = gradients.get(name);
+    $(gradient).val(colors ? name : "").trigger("change.select2");
+    degrees.disabled = !colors;
+    if (colors) {
+      theme.value = "auto";
+      color.value = colors[0];
+      swatch.value = colors[0];
     }
-    return label;
-
   }
 
-  $gradient.val("Amin");
-  $base.prop("disabled", true);
-  $quote.prop("disabled", true);
-  $gradient.trigger("change");
-  loadAssetOptions().then(initAssetSelects);
-  ws();
+  function setColor(value) {
+    setGradient("");
+    color.value = value;
+    if (value) theme.value = "auto";
+    if (!value || hexColor.test(value)) swatch.value = value ? fullHex(value) : "#ffffff";
+  }
+
+  function markInvalid(input, errorId, invalid) {
+    field(errorId).hidden = !invalid;
+    input.setAttribute("aria-invalid", String(invalid));
+    return invalid;
+  }
+
+  function number(input) {
+    return input.value.trim().replace(",", ".").replace(/^([+-]?)\./, (_, sign) => sign + "0.");
+  }
+
+  // Keep the draft in the input. Only validated values reach the widget and shortcode.
+  function attributes() {
+    const amount = number(field("amount"));
+    const tax = number(field("tax"));
+    const numeric = /^[+-]?\d+(?:\.\d*)?(?:e[+-]?\d{1,3})?$/i;
+    const badAmount = markInvalid(field("amount"), "ccw-amount-error",
+      !numeric.test(amount) || amount.length > 512 || !Number.isFinite(Number(amount)));
+    const badTax = markInvalid(field("tax"), "ccw-tax-error",
+      !numeric.test(tax) || !Number.isFinite(Number(tax)) || Number(tax) <= -100);
+    const badColor = markInvalid(color, "ccw-color-error", !!color.value && !hexColor.test(color.value));
+    if (badAmount || badTax || badColor) return null;
+
+    const attrs = {};
+    for (const select of assetFields) {
+      const code = select.value;
+      const asset = CCWEditorCatalog.lookup(code);
+      if (!asset && code !== "BTC" && code !== "USD") return null;
+      attrs[select.name] = code;
+      if (asset?.embedId) attrs[select.name + "-id"] = asset.embedId;
+    }
+    Object.assign(attrs, { amount, tax, decimal: decimal.value, locale: field("locale").value, theme: theme.value });
+    if (color.value) attrs["background-color"] = fullHex(color.value);
+    const colors = gradients.get(gradient.value);
+    if (colors) attrs.background = "linear-gradient(" + degrees.value + "deg," + colors.join(",") + ")";
+
+    for (const input of form.querySelectorAll(".checkbox-options")) {
+      if (input.name === "streaming") {
+        if (!input.checked) attrs.streaming = "false";
+      } else if (input.checked || input.name === "rounded" || input.name === "border") {
+        attrs[input.name] = String(input.checked);
+      }
+    }
+    if (Object.entries(attrs).some(([key,value]) => !allowed.includes(key) || /["'&<>\[\]\r\n]/.test(value))) return null;
+    return attrs;
+  }
+
+  function render() {
+    field("decimal-value").value = decimal.value;
+    field("deg-value").value = degrees.value + "°";
+    const attrs = attributes();
+    button.disabled = !attrs;
+    status.textContent = attrs ? "" : messages.invalid;
+    if (!attrs) {
+      output.value = "";
+      html.textContent = "";
+      return;
+    }
+    // Updating only changed attributes avoids restarting the preview on unrelated input.
+    for (const key of allowed) {
+      if (attrs[key] === undefined) {
+        if (widget.hasAttribute(key)) widget.removeAttribute(key);
+      } else if (widget.getAttribute(key) !== attrs[key]) {
+        widget.setAttribute(key, attrs[key]);
+      }
+    }
+    const args = Object.entries(attrs).map(([name, value]) => name + '="' + value + '"').join(" ");
+    output.value = "[crypto-converter-widget " + args + "]";
+    html.textContent = "<crypto-converter-widget " + args + "></crypto-converter-widget>\n" +
+      '<script async src="' + widgetUrl + '"></script>';
+  }
+
+  function swap() {
+    const options = assetFields.map(select => select.selectedOptions[0]);
+    assetFields.forEach((select, index) => {
+      const next = options[1 - index];
+      if (![...select.options].some(option => option.value === next.value)) {
+        select.add(new Option(next.text, next.value));
+      }
+      $(select).val(next.value).trigger("change.select2");
+    });
+    render();
+  }
+
+  assetFields.forEach(initAssetPicker);
+  $(gradient).select2({ ...pickerOptions, templateResult: gradientLabel, templateSelection: gradientLabel });
+  labelPicker(gradient);
+  setGradient(gradient.value);
+  form.addEventListener("submit", event => event.preventDefault());
+  $(form).on("change", "select, input[type=checkbox]", function () {
+    if (this === theme) setColor("");
+    if (this === gradient) {
+      if (gradient.value) setGradient(gradient.value);
+      else setColor("");
+    }
+    render();
+  });
+  $(form).on("input", "input[type=text], input[type=range], input[type=color]", function () {
+    if (this === color || this === swatch) setColor(this.value);
+    render();
+  });
+  field("ccw-swap").addEventListener("click", swap);
+  field("ccw-clear-color").addEventListener("click", () => { setColor(""); render(); });
+  field("random-color").addEventListener("click", () => {
+    setColor("#" + Math.floor(Math.random() * 0x1000000).toString(16).padStart(6, "0"));
+    render();
+  });
+  field("random-gradient").addEventListener("click", () => {
+    const choices = Array.from(gradients.keys()).filter(name => name !== gradient.value);
+    if (choices.length) setGradient(choices[Math.floor(Math.random() * choices.length)]);
+    render();
+  });
+  button.addEventListener("click", async () => {
+    const value = output.value;
+    if (!value) return;
+    try {
+      await navigator.clipboard.writeText(value);
+      if (output.value === value) status.textContent = messages.copied;
+    } catch {
+      if (output.value !== value) return;
+      output.focus();
+      output.select();
+      status.textContent = messages.manual;
+    }
+  });
+  render();
 });

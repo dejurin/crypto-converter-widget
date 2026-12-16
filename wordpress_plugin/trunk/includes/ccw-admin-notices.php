@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @version 3.3.6
+ * @version 3.4.0
  */
 
 // Exit if accessed directly.
@@ -76,6 +76,12 @@ if (!class_exists('CCW_Admin_Notices')) {
 
         public function CCW_admin_notice()
         {
+            // These screens already provide a review link.
+            $screen = get_current_screen();
+            if ($screen && in_array($screen->id, ['plugins', 'plugins-network', 'settings_page_' . CCW_PLUGIN_SLUG], true)) {
+                return;
+            }
+
             $user_id = get_current_user_id();
             $hide_notice = get_user_meta($user_id, 'CCW_admin_hide_notice', true);
 
@@ -91,9 +97,9 @@ if (!class_exists('CCW_Admin_Notices')) {
                     <div>
                         <h2>🥰 '.esc_html__('Please rate our free', 'crypto-converter-widget').' &laquo;'.esc_html(CCW_NAME).'&raquo;</h2>
                         <hr>
-                        <p>'.esc_html__('Your valuable feedback will help us improve.', 'crypto-converter-widget').'<br>'.esc_html__('It will only take a few minutes', 'crypto-converter-widget').': <a href="https://wordpress.org/support/plugin/crypto-converter-widget/reviews/#new-post" rel="noopener" target="_blank">'.esc_html__('Rate it now', 'crypto-converter-widget').'</a> 👍</p>
+                        <p>'.esc_html__('Your valuable feedback will help us improve.', 'crypto-converter-widget').'<br>'.esc_html__('It will only take a few minutes', 'crypto-converter-widget').': <a href="'.esc_url(CCW_Crypto_Converter_Widget::REVIEW_URL).'" rel="noopener noreferrer" target="_blank">'.esc_html__('Rate it now', 'crypto-converter-widget').'</a> 👍</p>
                         <p class="ccw-admin-notice">
-                            <a href="'.esc_url('https://wordpress.org/support/plugin/crypto-converter-widget/reviews/#new-post').'"
+                            <a href="'.esc_url(CCW_Crypto_Converter_Widget::REVIEW_URL).'"
                                 target="_blank" rel="noopener">
                                 <span class="ccw-stars" role="img" aria-label="'.esc_attr__('Rating', 'crypto-converter-widget').'"></span>
                             </a>

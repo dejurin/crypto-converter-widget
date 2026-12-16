@@ -1,0 +1,55 @@
+.ccw-block-panel.is-open > :not(.components-panel__body-title) {
+  margin-block-start: 16px;
+}
+.ccw-block-panel > a {
+  display: block;
+}
+.ccw-block-asset {
+  margin-block-end: 16px;
+}
+.ccw-block-field-label {
+  display: block;
+  position: relative;
+}
+.ccw-block-field input.components-combobox-control__input {
+  padding-inline-start: 30px;
+  text-overflow: ellipsis;
+}
+.ccw-block-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  outline: 1px solid rgb(0 0 0 / 8%);
+  background: #e9edf2;
+  color: #304861;
+  font: 600 12px/1 system-ui, sans-serif;
+}
+.ccw-block-field-label > .ccw-block-icon {
+  position: absolute;
+  inset-inline-start: 10px;
+  inset-block-start: calc(100% + 18px);
+  z-index: 1;
+  pointer-events: none;
+}
+.ccw-block-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: white;
+}
+.ccw-block-result {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.ccw-block-asset [role="status"] {
+  margin-block: 6px 0;
+  color: #8a4200;
+}

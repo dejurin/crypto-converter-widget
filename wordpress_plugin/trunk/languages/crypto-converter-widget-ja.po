@@ -1,215 +1,439 @@
+# Copyright (C) 2026 CurrencyRate.today
+# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Crypto Converter ⚡ Widget 3.3.6\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
-"POT-Creation-Date: 2026-12-03T22:13:22+00:00\n"
-"PO-Revision-Date: 2024-03-16 13:21+0200\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: ja\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: ja\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-16 22:21+0000\n"
+"POT-Creation-Date: 2026-12-16T22:21:07+00:00\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
+"X-Domain: crypto-converter-widget\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.4.2\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: widget_init.php\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.min.js\n"
 
 #. Plugin Name of the plugin
+#: widget_init.php:8
+#: widget_init.php:205
 msgid "Crypto Converter ⚡ Widget"
-msgstr "⚡ コインコンバータウィジェット"
+msgstr "暗号資産コンバーター ⚡ ウィジェット"
 
 #. Plugin URI of the plugin
+#: widget_init.php:9
 msgid "https://co-w.io/"
 msgstr "https://co-w.io/"
 
 #. Description of the plugin
-msgid "The Crypto Converter Widget for WordPress is a secure, fast, and intuitive plugin that instantly turns your website into a real-time cryptocurrency and fiat currency converter. Offering seamless integration without API keys or complicated setup, this powerful tool supports ≈2k crypto symbols plus fiat and commodity entries—all with elegant styling, dark-theme compatibility, and built-in caching to keep your site lightning-fast."
-msgstr "WordPress 用の Crypto Converter Widget は、安全で高速な、直感的に使えるプラグインです。サイトに暗号資産と法定通貨のリアルタイム換算機能をすぐに追加できます。API キーや複雑な設定は不要で、約2,000の暗号資産の銘柄に加え、法定通貨や商品にも対応します。洗練されたデザインはダークテーマにもなじみ、内蔵キャッシュがサイトの表示速度を保ちます。"
+#: widget_init.php:10
+msgid "Add a cryptocurrency, fiat currency and precious metals converter with a block or shortcode. Search over 14,000 assets locally. No API key required."
+msgstr "ブロックまたはショートコードで暗号資産、法定通貨、貴金属の換算ツールを追加できます。14,000 種類以上の資産をローカルで検索でき、API キーは不要です。"
 
 #. Author of the plugin
+#: widget_init.php:12
 msgid "CurrencyRate.today"
 msgstr "CurrencyRate.today"
 
 #. Author URI of the plugin
+#: widget_init.php:13
 msgid "https://currencyrate.today/"
 msgstr "https://currencyrate.today/"
 
+#: includes/ccw-admin-notices.php:98
 msgid "Please rate our free"
-msgstr "無料の評価をお願いします"
+msgstr "無料プラグインの評価をお願いします"
 
+#: includes/ccw-admin-notices.php:100
 msgid "Your valuable feedback will help us improve."
-msgstr "あなたの貴重なご意見は、私たちの改善に役立ちます。"
+msgstr "皆様のご意見をプラグインの改善に役立てます。"
 
+#: includes/ccw-admin-notices.php:100
 msgid "It will only take a few minutes"
-msgstr "ほんの数分で済む"
+msgstr "数分で完了します"
 
+#: includes/ccw-admin-notices.php:100
 msgid "Rate it now"
-msgstr "今すぐ評価する"
+msgstr "今すぐ評価"
 
+#: includes/ccw-admin-notices.php:104
 msgid "Rating"
 msgstr "評価"
 
-msgid "Settings"
-msgstr "設定"
-
-msgid "Base"
-msgstr ""
-
-msgid "Crypto ID list"
-msgstr "暗号通貨のIDリスト"
-
-msgid "Quote"
-msgstr ""
-
-msgid "Amount"
-msgstr "金額"
-
-msgid "Tax/Fee"
-msgstr ""
-
-msgid "Decimal places"
-msgstr "小数点以下"
-
-msgid "Locale"
-msgstr ""
-
-msgid "Auto"
-msgstr ""
-
-msgid "Theme"
-msgstr ""
-
-msgid "Light"
-msgstr ""
-
-msgid "Dark"
-msgstr ""
-
-msgid "Gradient"
-msgstr ""
-
-msgid "Random gradient"
-msgstr ""
-
-msgid "Degrees"
-msgstr ""
-
-msgid "Color"
-msgstr "色"
-
-msgid "Random color"
-msgstr "ランダムカラー"
-
-msgid "Options"
-msgstr "オプション"
-
+#: includes/ccw-admin-settings.php:13
+#: widget_init.php:230
 msgid "Rounded"
-msgstr ""
+msgstr "角丸"
 
+#: includes/ccw-admin-settings.php:14
+#: widget_init.php:208
 msgid "Shadow"
 msgstr "影"
 
-msgid "Symbol"
-msgstr ""
-
-msgid "Stats"
-msgstr ""
-
+#: includes/ccw-admin-settings.php:15
+#: widget_init.php:213
 msgid "Border"
-msgstr ""
+msgstr "枠線"
 
-msgid "Preview"
-msgstr "プレビュー"
+#: includes/ccw-admin-settings.php:16
+msgid "Symbol"
+msgstr "記号"
 
-msgid "Source:"
-msgstr "ソース:"
+#: includes/ccw-admin-settings.php:17
+#: widget_init.php:231
+msgid "Stats"
+msgstr "統計"
 
-msgid "Shortcode"
-msgstr "ショートコード"
+#: includes/ccw-admin-settings.php:18
+msgid "Live updates"
+msgstr "リアルタイム更新"
 
-msgid "HTML code"
-msgstr ""
+#: includes/ccw-admin-settings.php:28
+#: widget_init.php:555
+msgid "Settings"
+msgstr "設定"
 
-msgid "Help"
-msgstr "ヘルプ"
+#: includes/ccw-admin-settings.php:31
+#: widget_init.php:232
+msgid "Base"
+msgstr "基準通貨"
 
-msgid "Official website"
-msgstr "公式サイト"
+#: includes/ccw-admin-settings.php:34
+msgid "Swap base and quote"
+msgstr "換算元と換算先を入れ替える"
 
-msgid "Feel free, write if you will have any questions"
-msgstr "自由に感じて下さい、質問があれば書いて下さい"
+#: includes/ccw-admin-settings.php:38
+#: widget_init.php:233
+msgid "Quote"
+msgstr "決済通貨"
 
-msgid "Online support"
-msgstr "オンラインサポート"
+#: includes/ccw-admin-settings.php:42
+msgid "Search by symbol, name or ID. The shortcode includes an ID only when needed."
+msgstr "シンボル、名前、ID で検索できます。必要な場合のみショートコードに ID が追加されます。"
 
-msgid "Your might like it"
-msgstr "気に入るかもしれない"
+#: includes/ccw-admin-settings.php:45
+#: widget_init.php:204
+msgid "Amount"
+msgstr "金額"
 
-msgid "Supported by"
-msgstr "サポートされているのは"
+#: includes/ccw-admin-settings.php:47
+msgid "Enter a valid amount."
+msgstr "有効な金額を入力してください。"
 
-msgid "A simple block for displaying Crypto Converter ⚡ Widget."
-msgstr "クリプトコンバーター⚡ウィジェットを表示するためのシンプルなブロック。"
+#: includes/ccw-admin-settings.php:50
+#: widget_init.php:239
+msgid "Tax/Fee"
+msgstr "税金・手数料"
 
-msgid "Container"
-msgstr "コンテナ"
+#: includes/ccw-admin-settings.php:52
+msgid "Enter a percentage greater than −100%."
+msgstr "−100% より大きい割合を入力してください。"
 
-msgid "Decimal Places"
-msgstr "小数点以下"
+#: includes/ccw-admin-settings.php:55
+msgid "Decimal places"
+msgstr "小数点以下の桁数"
 
-msgid "Background Color"
-msgstr "背景色"
+#: includes/ccw-admin-settings.php:59
+#: widget_init.php:229
+msgid "Locale"
+msgstr "数値の表示形式"
 
-msgid "Style"
-msgstr ""
+#: includes/ccw-admin-settings.php:61
+#: includes/ccw-admin-settings.php:75
+#: widget_init.php:241
+msgid "Auto"
+msgstr "自動"
 
-msgid "Display"
-msgstr "ディスプレイ"
+#: includes/ccw-admin-settings.php:70
+msgid "Appearance"
+msgstr "外観"
 
-msgid "Fiat money"
-msgstr "フィアットマーク"
+#: includes/ccw-admin-settings.php:73
+#: widget_init.php:240
+msgid "Theme"
+msgstr "テーマ"
 
-msgid "Fiat symbol"
-msgstr "フィアットマーク"
+#: includes/ccw-admin-settings.php:76
+#: widget_init.php:242
+msgid "Light"
+msgstr "ライト"
 
-msgid "Font Family"
-msgstr "フォントファミリー"
+#: includes/ccw-admin-settings.php:77
+#: widget_init.php:243
+msgid "Dark"
+msgstr "ダーク"
 
-msgid "About"
-msgstr "約"
+#: includes/ccw-admin-settings.php:81
+#: widget_init.php:244
+msgid "Gradient"
+msgstr "グラデーション"
 
-msgid "❤️ Rate plugin ★★★★★"
-msgstr "❤️ プラグインを評価 ★★★★★"
-
-msgid "Widget"
-msgstr "ウィジェット"
-
-msgid "DEMO 👀"
-msgstr "デモ 👀"
-
+#: includes/ccw-admin-settings.php:83
+#: widget_init.php:224
 msgid "None"
 msgstr "なし"
 
+#: includes/ccw-admin-settings.php:90
+#: widget_init.php:212
+msgid "Color"
+msgstr "色"
+
+#: includes/ccw-admin-settings.php:92
+msgid "Choose a background color"
+msgstr "背景色を選択"
+
+#: includes/ccw-admin-settings.php:94
+msgid "Clear background"
+msgstr "背景を削除"
+
+#: includes/ccw-admin-settings.php:96
+msgid "Use a hex color such as #2271b1."
+msgstr "#2271b1 などの 16 進数で色を指定してください。"
+
+#: includes/ccw-admin-settings.php:99
+#: widget_init.php:245
+msgid "Degrees"
+msgstr "角度"
+
+#: includes/ccw-admin-settings.php:104
+msgid "Random color"
+msgstr "ランダムな色"
+
+#: includes/ccw-admin-settings.php:105
+msgid "Random gradient"
+msgstr "ランダムなグラデーション"
+
+#: includes/ccw-admin-settings.php:109
+#: widget_init.php:214
+msgid "Options"
+msgstr "オプション"
+
+#: includes/ccw-admin-settings.php:119
+msgid "Stats show the 24-hour change and trading volume when available."
+msgstr "データがある場合は、過去 24 時間の価格変動率と取引高が統計に表示されます。"
+
+#: includes/ccw-admin-settings.php:120
+msgid "Live updates use Kraken for supported assets. Regular price updates continue when this option is off."
+msgstr "対応する資産の価格は Kraken からリアルタイムで取得します。オフにしても定期的な価格更新は続きます。"
+
+#: includes/ccw-admin-settings.php:126
+msgid "Preview"
+msgstr "プレビュー"
+
+#: includes/ccw-admin-settings.php:130
+#: widget_init.php:246
+#: widget_init.php:538
+msgid "Source:"
+msgstr "提供元："
+
+#: includes/ccw-admin-settings.php:136
+#: widget_init.php:220
+msgid "Shortcode"
+msgstr "ショートコード"
+
+#: includes/ccw-admin-settings.php:143
+msgid "Copy shortcode"
+msgstr "ショートコードをコピー"
+
+#: includes/ccw-admin-settings.php:149
+msgid "Resources and documentation"
+msgstr "資料とドキュメント"
+
+#: includes/ccw-admin-settings.php:154
+msgid "Official website"
+msgstr "公式サイト"
+
+#: includes/ccw-admin-settings.php:161
+msgid "Crypto ID list"
+msgstr "暗号資産の ID 一覧"
+
+#: includes/ccw-admin-settings.php:175
+msgid "You might also like"
+msgstr "こちらもおすすめ"
+
+#: includes/ccw-admin-settings.php:182
+msgid "Supported by"
+msgstr "提供"
+
+#: includes/ccw-admin-settings.php:198
+msgid "We reply quickly"
+msgstr "迅速にお答えします"
+
+#: includes/ccw-admin-settings.php:199
+msgid "Need help?"
+msgstr "お困りですか？"
+
+#: includes/ccw-admin-settings.php:200
+msgid "Have a question or need help setting up your widget? Ask us on the WordPress support forum."
+msgstr "ご質問やウィジェットの設定でお困りのことがあれば、WordPress のサポートフォーラムでお気軽にご相談ください。"
+
+#: includes/ccw-admin-settings.php:202
+msgid "Contact support"
+msgstr "サポートに問い合わせる"
+
+#: includes/ccw-admin-settings.php:216
+msgid "Enjoying the widget?"
+msgstr "使い心地はいかがですか？"
+
+#: includes/ccw-admin-settings.php:217
+msgid "Your feedback helps us improve the plugin, build new features and keep it free for everyone."
+msgstr "皆様のレビューが、プラグインの改善や新機能の開発、無料での提供を続けるための支えになります。"
+
+#: includes/ccw-admin-settings.php:219
+#: widget_init.php:581
+msgid "Leave a review"
+msgstr "レビューを書く"
+
+#: widget_init.php:175
+msgid "Asset list unavailable. Reopen the selector to retry."
+msgstr "資産リストを取得できません。選択メニューを開き直してください。"
+
+#: widget_init.php:176
+msgid "An older widget is already loaded. Save your work and reload the page."
+msgstr "古いバージョンのウィジェットが読み込まれています。変更を保存してページを再読み込みしてください。"
+
+#: widget_init.php:206
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "暗号資産コンバーター ⚡ ウィジェットを表示するブロックです。"
+
+#: widget_init.php:207
+msgid "Container"
+msgstr "コンテナ"
+
+#: widget_init.php:209
+msgid "Decimal Places"
+msgstr "小数点以下の桁数"
+
+#: widget_init.php:210
+msgid "Background Color"
+msgstr "背景色"
+
+#: widget_init.php:211
+msgid "Style"
+msgstr "スタイル"
+
+#: widget_init.php:215
+msgid "Display"
+msgstr "表示"
+
+#: widget_init.php:216
+msgid "Fiat money"
+msgstr "法定通貨"
+
+#: widget_init.php:217
+msgid "Fiat symbol"
+msgstr "通貨記号"
+
+#: widget_init.php:218
+msgid "Font Family"
+msgstr "フォントファミリー"
+
+#: widget_init.php:219
+msgid "About"
+msgstr "このウィジェットについて"
+
+#: widget_init.php:221
+msgid "❤️ Rate plugin ★★★★★"
+msgstr "❤️ プラグインを評価 ★★★★★"
+
+#: widget_init.php:222
+msgid "Widget"
+msgstr "ウィジェット"
+
+#: widget_init.php:223
+msgid "DEMO 👀"
+msgstr "デモ 👀"
+
+#: widget_init.php:225
 msgid "Converter"
-msgstr "コンバータ"
+msgstr "換算"
 
+#: widget_init.php:226
 msgid "Crypto"
-msgstr "暗号"
+msgstr "暗号資産"
 
+#: widget_init.php:227
 msgid "Live"
-msgstr "ライブ"
+msgstr "リアルタイム"
 
+#: widget_init.php:228
 msgid "Clear Colors"
-msgstr "クリアカラー"
+msgstr "色をリセット"
 
+#: widget_init.php:234
+msgid "From"
+msgstr "換算元"
+
+#: widget_init.php:235
+msgid "To"
+msgstr "換算先"
+
+#: widget_init.php:236
+msgid "Live price updates"
+msgstr "価格のリアルタイム更新"
+
+#: widget_init.php:237
+#: widget_init.php:299
+msgid "This saved asset could not be identified. Select a replacement."
+msgstr "保存された資産を特定できません。別の資産を選択してください。"
+
+#: widget_init.php:238
+#: widget_init.php:317
+msgid "Check the amount, fee and appearance settings."
+msgstr "金額、手数料、外観の設定を確認してください。"
+
+#: widget_init.php:409
+msgid "Search by symbol, name or ID"
+msgstr "シンボル、名前、ID で検索"
+
+#: widget_init.php:410
+msgid "Searching…"
+msgstr "検索中…"
+
+#: widget_init.php:411
+msgid "Loading more results…"
+msgstr "次の検索結果を読み込み中…"
+
+#: widget_init.php:412
+msgid "No matching assets."
+msgstr "一致する資産がありません。"
+
+#: widget_init.php:413
+msgid "Correct the highlighted fields to generate a shortcode."
+msgstr "強調表示された項目を修正すると、ショートコードが生成されます。"
+
+#: widget_init.php:414
+msgid "Shortcode copied."
+msgstr "ショートコードをコピーしました。"
+
+#: widget_init.php:415
+msgid "The shortcode is selected. Copy it manually."
+msgstr "ショートコードを選択しました。手動でコピーしてください。"
+
+#: widget_init.php:433
 msgid "Rate"
-msgstr "評価"
+msgstr "評価する"
 
+#: widget_init.php:486
+msgid "Invalid asset identifier."
+msgstr "資産 ID が無効です。"
+
+#: widget_init.php:578
+msgid "Need help? (We reply quickly)"
+msgstr "お困りですか？（迅速にお答えします）"
+
+#: widget_init.php:594
 msgid "Crypto Converter Settings"
-msgstr ""
+msgstr "暗号資産コンバーターの設定"
+
+#: block.json
+msgctxt "block title"
+msgid "Crypto Converter ⚡ Widget"
+msgstr "暗号資産コンバーター ⚡ ウィジェット"
+
+#: block.json
+msgctxt "block description"
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "暗号資産コンバーター ⚡ ウィジェットを表示するブロックです。"

@@ -2,290 +2,436 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Crypto Converter ⚡ Widget 3.3.6\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-03T22:13:22+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.11.0\n"
+"POT-Creation-Date: 2026-12-16T22:33:37+00:00\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
 "X-Domain: crypto-converter-widget\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: widget_init.php
-#: widget_init.php:177
+#: widget_init.php:8
+#: widget_init.php:205
 msgid "Crypto Converter ⚡ Widget"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: widget_init.php
+#: widget_init.php:9
 msgid "https://co-w.io/"
 msgstr ""
 
 #. Description of the plugin
-#: widget_init.php
-msgid "The Crypto Converter Widget for WordPress is a secure, fast, and intuitive plugin that instantly turns your website into a real-time cryptocurrency and fiat currency converter. Offering seamless integration without API keys or complicated setup, this powerful tool supports ≈2k crypto symbols plus fiat and commodity entries—all with elegant styling, dark-theme compatibility, and built-in caching to keep your site lightning-fast."
+#: widget_init.php:10
+msgid "Add a cryptocurrency, fiat currency and precious metals converter with a block or shortcode. Search over 14,000 assets locally. No API key required."
 msgstr ""
 
 #. Author of the plugin
-#: widget_init.php
+#: widget_init.php:12
 msgid "CurrencyRate.today"
 msgstr ""
 
 #. Author URI of the plugin
-#: widget_init.php
+#: widget_init.php:13
 msgid "https://currencyrate.today/"
 msgstr ""
 
-#: includes/ccw-admin-notices.php:92
+#: includes/ccw-admin-notices.php:98
 msgid "Please rate our free"
 msgstr ""
 
-#: includes/ccw-admin-notices.php:94
+#: includes/ccw-admin-notices.php:100
 msgid "Your valuable feedback will help us improve."
 msgstr ""
 
-#: includes/ccw-admin-notices.php:94
+#: includes/ccw-admin-notices.php:100
 msgid "It will only take a few minutes"
 msgstr ""
 
-#: includes/ccw-admin-notices.php:94
+#: includes/ccw-admin-notices.php:100
 msgid "Rate it now"
 msgstr ""
 
-#: includes/ccw-admin-notices.php:98
+#: includes/ccw-admin-notices.php:104
 msgid "Rating"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:16
-#: widget_init.php:417
-msgid "Settings"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:23
-#: widget_init.php:203
-msgid "Base"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:23
-msgid "Crypto ID list"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:32
-#: widget_init.php:204
-msgid "Quote"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:41
-#: widget_init.php:176
-msgid "Amount"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:49
-#: widget_init.php:205
-msgid "Tax/Fee"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:58
-msgid "Decimal places"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:68
-#: widget_init.php:200
-msgid "Locale"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:72
-#: includes/ccw-admin-settings.php:85
-msgid "Auto"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:81
-#: widget_init.php:206
-msgid "Theme"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:86
-msgid "Light"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:87
-msgid "Dark"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:93
-#: widget_init.php:207
-msgid "Gradient"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:99
-msgid "Random gradient"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:104
-#: widget_init.php:208
-msgid "Degrees"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:113
-#: widget_init.php:184
-msgid "Color"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:117
-msgid "Random color"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:122
-#: widget_init.php:186
-msgid "Options"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:125
-#: widget_init.php:201
+#: includes/ccw-admin-settings.php:13
+#: widget_init.php:230
 msgid "Rounded"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:126
-#: widget_init.php:180
+#: includes/ccw-admin-settings.php:14
+#: widget_init.php:208
 msgid "Shadow"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:127
-msgid "Symbol"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:128
-#: widget_init.php:202
-msgid "Stats"
-msgstr ""
-
-#: includes/ccw-admin-settings.php:129
-#: widget_init.php:185
+#: includes/ccw-admin-settings.php:15
+#: widget_init.php:213
 msgid "Border"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:137
-msgid "Preview"
+#: includes/ccw-admin-settings.php:16
+msgid "Symbol"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:141
-#: widget_init.php:209
-#: widget_init.php:400
-msgid "Source:"
+#: includes/ccw-admin-settings.php:17
+#: widget_init.php:231
+msgid "Stats"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:151
-msgid "Shortcode"
+#: includes/ccw-admin-settings.php:18
+msgid "Live updates"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:175
-msgid "HTML code"
+#: includes/ccw-admin-settings.php:28
+#: widget_init.php:555
+msgid "Settings"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:183
-msgid "Help"
+#: includes/ccw-admin-settings.php:31
+#: widget_init.php:232
+msgid "Base"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:186
-msgid "Official website"
+#: includes/ccw-admin-settings.php:34
+msgid "Swap base and quote"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:187
-msgid "Feel free, write if you will have any questions"
+#: includes/ccw-admin-settings.php:38
+#: widget_init.php:233
+msgid "Quote"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:187
-msgid "Online support"
+#: includes/ccw-admin-settings.php:42
+msgid "Search by symbol, name or ID. The shortcode includes an ID only when needed."
 msgstr ""
 
-#: includes/ccw-admin-settings.php:188
-msgid "Your might like it"
+#: includes/ccw-admin-settings.php:45
+#: widget_init.php:204
+msgid "Amount"
 msgstr ""
 
-#: includes/ccw-admin-settings.php:189
-msgid "Supported by"
+#: includes/ccw-admin-settings.php:47
+msgid "Enter a valid amount."
 msgstr ""
 
-#: widget_init.php:178
-msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+#: includes/ccw-admin-settings.php:50
+#: widget_init.php:239
+msgid "Tax/Fee"
 msgstr ""
 
-#: widget_init.php:179
-msgid "Container"
+#: includes/ccw-admin-settings.php:52
+msgid "Enter a percentage greater than −100%."
 msgstr ""
 
-#: widget_init.php:181
-msgid "Decimal Places"
+#: includes/ccw-admin-settings.php:55
+msgid "Decimal places"
 msgstr ""
 
-#: widget_init.php:182
-msgid "Background Color"
+#: includes/ccw-admin-settings.php:59
+#: widget_init.php:229
+msgid "Locale"
 msgstr ""
 
-#: widget_init.php:183
-msgid "Style"
+#: includes/ccw-admin-settings.php:61
+#: includes/ccw-admin-settings.php:75
+#: widget_init.php:241
+msgid "Auto"
 msgstr ""
 
-#: widget_init.php:187
-msgid "Display"
+#: includes/ccw-admin-settings.php:70
+msgid "Appearance"
 msgstr ""
 
-#: widget_init.php:188
-msgid "Fiat money"
+#: includes/ccw-admin-settings.php:73
+#: widget_init.php:240
+msgid "Theme"
 msgstr ""
 
-#: widget_init.php:189
-msgid "Fiat symbol"
+#: includes/ccw-admin-settings.php:76
+#: widget_init.php:242
+msgid "Light"
 msgstr ""
 
-#: widget_init.php:190
-msgid "Font Family"
+#: includes/ccw-admin-settings.php:77
+#: widget_init.php:243
+msgid "Dark"
 msgstr ""
 
-#: widget_init.php:191
-msgid "About"
+#: includes/ccw-admin-settings.php:81
+#: widget_init.php:244
+msgid "Gradient"
 msgstr ""
 
-#: widget_init.php:192
-msgid "❤️ Rate plugin ★★★★★"
-msgstr ""
-
-#: widget_init.php:193
-msgid "Widget"
-msgstr ""
-
-#: widget_init.php:194
-msgid "DEMO 👀"
-msgstr ""
-
-#: widget_init.php:195
+#: includes/ccw-admin-settings.php:83
+#: widget_init.php:224
 msgid "None"
 msgstr ""
 
-#: widget_init.php:196
+#: includes/ccw-admin-settings.php:90
+#: widget_init.php:212
+msgid "Color"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:92
+msgid "Choose a background color"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:94
+msgid "Clear background"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:96
+msgid "Use a hex color such as #2271b1."
+msgstr ""
+
+#: includes/ccw-admin-settings.php:99
+#: widget_init.php:245
+msgid "Degrees"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:104
+msgid "Random color"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:105
+msgid "Random gradient"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:109
+#: widget_init.php:214
+msgid "Options"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:119
+msgid "Stats show the 24-hour change and trading volume when available."
+msgstr ""
+
+#: includes/ccw-admin-settings.php:120
+msgid "Live updates use Kraken for supported assets. Regular price updates continue when this option is off."
+msgstr ""
+
+#: includes/ccw-admin-settings.php:126
+msgid "Preview"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:130
+#: widget_init.php:246
+#: widget_init.php:538
+msgid "Source:"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:136
+#: widget_init.php:220
+msgid "Shortcode"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:143
+msgid "Copy shortcode"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:149
+msgid "Resources and documentation"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:154
+msgid "Official website"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:161
+msgid "Crypto ID list"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:175
+msgid "You might also like"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:182
+msgid "Supported by"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:198
+msgid "We reply quickly"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:199
+msgid "Need help?"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:200
+msgid "Have a question or need help setting up your widget? Ask us on the WordPress support forum."
+msgstr ""
+
+#: includes/ccw-admin-settings.php:202
+msgid "Contact support"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:216
+msgid "Enjoying the widget?"
+msgstr ""
+
+#: includes/ccw-admin-settings.php:217
+msgid "Your feedback helps us improve the plugin, build new features and keep it free for everyone."
+msgstr ""
+
+#: includes/ccw-admin-settings.php:219
+#: widget_init.php:581
+msgid "Leave a review"
+msgstr ""
+
+#: widget_init.php:175
+msgid "Asset list unavailable. Reopen the selector to retry."
+msgstr ""
+
+#: widget_init.php:176
+msgid "An older widget is already loaded. Save your work and reload the page."
+msgstr ""
+
+#: widget_init.php:206
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr ""
+
+#: widget_init.php:207
+msgid "Container"
+msgstr ""
+
+#: widget_init.php:209
+msgid "Decimal Places"
+msgstr ""
+
+#: widget_init.php:210
+msgid "Background Color"
+msgstr ""
+
+#: widget_init.php:211
+msgid "Style"
+msgstr ""
+
+#: widget_init.php:215
+msgid "Display"
+msgstr ""
+
+#: widget_init.php:216
+msgid "Fiat money"
+msgstr ""
+
+#: widget_init.php:217
+msgid "Fiat symbol"
+msgstr ""
+
+#: widget_init.php:218
+msgid "Font Family"
+msgstr ""
+
+#: widget_init.php:219
+msgid "About"
+msgstr ""
+
+#: widget_init.php:221
+msgid "❤️ Rate plugin ★★★★★"
+msgstr ""
+
+#: widget_init.php:222
+msgid "Widget"
+msgstr ""
+
+#: widget_init.php:223
+msgid "DEMO 👀"
+msgstr ""
+
+#: widget_init.php:225
 msgid "Converter"
 msgstr ""
 
-#: widget_init.php:197
+#: widget_init.php:226
 msgid "Crypto"
 msgstr ""
 
-#: widget_init.php:198
+#: widget_init.php:227
 msgid "Live"
 msgstr ""
 
-#: widget_init.php:199
+#: widget_init.php:228
 msgid "Clear Colors"
 msgstr ""
 
-#: widget_init.php:306
-msgid "Rate"
+#: widget_init.php:234
+msgid "From"
+msgstr ""
+
+#: widget_init.php:235
+msgid "To"
+msgstr ""
+
+#: widget_init.php:236
+msgid "Live price updates"
+msgstr ""
+
+#: widget_init.php:237
+#: widget_init.php:299
+msgid "This saved asset could not be identified. Select a replacement."
+msgstr ""
+
+#: widget_init.php:238
+#: widget_init.php:317
+msgid "Check the amount, fee and appearance settings."
+msgstr ""
+
+#: widget_init.php:409
+msgid "Search by symbol, name or ID"
+msgstr ""
+
+#: widget_init.php:410
+msgid "Searching…"
+msgstr ""
+
+#: widget_init.php:411
+msgid "Loading more results…"
+msgstr ""
+
+#: widget_init.php:412
+msgid "No matching assets."
+msgstr ""
+
+#: widget_init.php:413
+msgid "Correct the highlighted fields to generate a shortcode."
+msgstr ""
+
+#: widget_init.php:414
+msgid "Shortcode copied."
+msgstr ""
+
+#: widget_init.php:415
+msgid "The shortcode is selected. Copy it manually."
 msgstr ""
 
 #: widget_init.php:433
+msgid "Rate"
+msgstr ""
+
+#: widget_init.php:486
+msgid "Invalid asset identifier."
+msgstr ""
+
+#: widget_init.php:578
+msgid "Need help? (We reply quickly)"
+msgstr ""
+
+#: widget_init.php:594
 msgid "Crypto Converter Settings"
+msgstr ""
+
+#: block.json
+msgctxt "block title"
+msgid "Crypto Converter ⚡ Widget"
+msgstr ""
+
+#: block.json
+msgctxt "block description"
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
 msgstr ""

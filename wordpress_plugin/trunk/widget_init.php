@@ -1,14 +1,14 @@
 <?php
 
 /**
- * @version 3.3.6
+ * @version 3.4.0
  */
 
 /*
 Plugin Name: Crypto Converter ⚡ Widget
 Plugin URI: https://co-w.io/
-Description: The Crypto Converter Widget for WordPress is a secure, fast, and intuitive plugin that instantly turns your website into a real-time cryptocurrency and fiat currency converter. Offering seamless integration without API keys or complicated setup, this powerful tool supports ≈2k crypto symbols plus fiat and commodity entries—all with elegant styling, dark-theme compatibility, and built-in caching to keep your site lightning-fast.
-Version: 3.3.6
+Description: Add a cryptocurrency, fiat currency and precious metals converter with a block or shortcode. Search over 14,000 assets locally. No API key required.
+Version: 3.4.0
 Author: CurrencyRate.today
 Author URI: https://currencyrate.today/
 License: GPLv2 or later
@@ -22,18 +22,22 @@ if (!defined('ABSPATH')) {
 } // Exit if accessed directly
 
 define('CCW_NAME', 'Crypto Converter ⚡ Widget');
-define('CCW_VERSION', '3.3.6');
+define('CCW_VERSION', '3.4.0');
+define('CCW_WIDGET_VERSION', '3.4.0');
 define('CCW_PLUGIN_SLUG', 'crypto-converter-widget');
 
 class CCW_Crypto_Converter_Widget
 {
+    const SUPPORT_URL = 'https://wordpress.org/support/plugin/crypto-converter-widget/';
+    const REVIEW_URL = 'https://wordpress.org/support/plugin/crypto-converter-widget/reviews/#new-post';
+
     protected static $_instance = null;
 
     protected $handler = 'crypto-converter-widget';
     protected $gradients;
     protected $locales;
     protected $allowed_attr = [
-        'base', 'quote', 'amount', 'decimal', 'theme',
+        'base', 'quote', 'base-id', 'quote-id', 'amount', 'decimal', 'theme',
         'locale', 'tax', 'background', 'background-color',
         'rounded', 'shadow', 'symbol', 'stat', 'border', 'streaming'
     ];
@@ -88,6 +92,7 @@ class CCW_Crypto_Converter_Widget
         add_action('plugins_loaded', [$this, 'CCW_load_textdomain'], 5);
         add_action('init', [$this, 'CCW_register_public_script'], 5);
         add_action('init', [$this, 'CCW_register_block'], 10);
+        add_action('enqueue_block_editor_assets', [$this, 'CCW_block_editor_data']);
         add_action('wp_enqueue_scripts', [$this, 'CCW_enqueue_frontend_style']);
 
         // Shortcode
@@ -101,6 +106,7 @@ class CCW_Crypto_Converter_Widget
         add_action('admin_enqueue_scripts', [$this, 'CCW_enqueue_admin_public_script']);
 
         add_filter('plugin_action_links_' . plugin_basename(__FILE__), [$this, 'CCW_plugin_action_links'], 10, 1);
+        add_filter('plugin_row_meta', [$this, 'CCW_plugin_row_meta'], 10, 2);
     }
 
     /**
@@ -130,7 +136,7 @@ class CCW_Crypto_Converter_Widget
             plugins_url(
                 is_admin()
                     ? 'assets/public/crypto-converter-widget-loader.js'
-                    : 'assets/public/crypto-converter-widget.js',
+                    : 'assets/public/' . CCW_WIDGET_VERSION . '.min.js',
                 __FILE__
             ),
             [],
@@ -157,7 +163,18 @@ class CCW_Crypto_Converter_Widget
      */
     public function CCW_register_block()
     {
-        wp_register_script($this->handler . '-catalog', plugins_url('assets/public/catalog-live.js', __FILE__), [], CCW_VERSION, true);
+        // Search is shared with the settings page and runs entirely in the browser.
+        wp_register_script(
+            $this->handler . '-catalog',
+            plugins_url('assets/admin/js/ccw-catalog.js', __FILE__),
+            [$this->handler],
+            CCW_VERSION,
+            true
+        );
+        wp_localize_script($this->handler . '-catalog', 'ccwCatalogMessages', [
+            'unavailable' => __('Asset list unavailable. Reopen the selector to retry.', 'crypto-converter-widget'),
+            'outdated'    => __('An older widget is already loaded. Save your work and reload the page.', 'crypto-converter-widget'),
+        ]);
         wp_register_script(
             $this->handler . '-block-editor',
             plugins_url('block.js', __FILE__),
@@ -166,11 +183,22 @@ class CCW_Crypto_Converter_Widget
             true
         );
 
+        if (function_exists('register_block_type')) {
+            register_block_type(__DIR__ . '/block.json', [
+                'render_callback' => [$this, 'CCW_render_block'],
+            ]);
+        }
+    }
+
+    public function CCW_block_editor_data()
+    {
         wp_localize_script($this->handler . '-block-editor', 'blockData', [
             'locale' => get_locale(),
             'handler' => $this->handler,
+            'iconUrl' => plugins_url('assets/public/icons-' . CCW_WIDGET_VERSION . '/', __FILE__),
+            'cold' => $this->CCW_load_json_file(__DIR__ . '/includes/block-icons.json'),
+            'legacy' => $this->CCW_load_json_file(__DIR__ . '/includes/legacy-assets.json'),
             'gradients' => $this->gradients,
-            'assetsUrl' => plugins_url('assets/public/assets-' . CCW_VERSION . '.json', __FILE__),
             'locales'   => $this->locales,
             'i18n' => [
                 'amount' => esc_html__('Amount', 'crypto-converter-widget'),
@@ -189,6 +217,7 @@ class CCW_Crypto_Converter_Widget
                 'symbol' => esc_html__('Fiat symbol', 'crypto-converter-widget'),
                 'fontFamily' => esc_html__('Font Family', 'crypto-converter-widget'),
                 'about' => esc_html__('About', 'crypto-converter-widget'),
+                'shortcode' => __('Shortcode', 'crypto-converter-widget'),
                 'ratePlugin' => esc_html__('❤️ Rate plugin ★★★★★', 'crypto-converter-widget'),
                 'widget' => esc_html__('Widget', 'crypto-converter-widget'),
                 'demoPlugin' => esc_html__('DEMO 👀', 'crypto-converter-widget'),
@@ -202,21 +231,115 @@ class CCW_Crypto_Converter_Widget
                 'stat' => esc_html__('Stats', 'crypto-converter-widget'),
                 'base' => esc_html__('Base', 'crypto-converter-widget'),
                 'quote' => esc_html__('Quote', 'crypto-converter-widget'),
+                'from' => __('From', 'crypto-converter-widget'),
+                'to' => __('To', 'crypto-converter-widget'),
+                'streaming' => __('Live price updates', 'crypto-converter-widget'),
+                'unresolved' => __('This saved asset could not be identified. Select a replacement.', 'crypto-converter-widget'),
+                'invalid' => __('Check the amount, fee and appearance settings.', 'crypto-converter-widget'),
                 'tax' => esc_html__('Tax/Fee', 'crypto-converter-widget'),
                 'theme' => esc_html__('Theme', 'crypto-converter-widget'),
+                'auto' => __('Auto', 'crypto-converter-widget'),
+                'light' => __('Light', 'crypto-converter-widget'),
+                'dark' => __('Dark', 'crypto-converter-widget'),
                 'gradient' => esc_html__('Gradient', 'crypto-converter-widget'),
                 'degrees' => esc_html__('Degrees', 'crypto-converter-widget'),
                 'source' => esc_html__('Source:', 'crypto-converter-widget'),
             ],
         ]);
+    }
 
-        if (function_exists('register_block_type')) {
-            call_user_func('register_block_type', 'crypto-converter-widget/widget-block', [
-                'editor_script' => $this->handler . '-block-editor',
-                'script' => $this->handler,
-                'style' => $this->handler . '-frontend',
-            ]);
+    // WordPress supplies the current defaults even for a block saved by 2.x.
+    private function CCW_legacy_block($attrs, $raw)
+    {
+        $legacy = $this->CCW_load_json_file(__DIR__ . '/includes/legacy-assets.json');
+        foreach (['base' => ['crypto', 'bitcoin'], 'quote' => ['fiat', 'united-states-dollar']] as $side => $source) {
+            $slug = array_key_exists($source[0], $raw) ? $raw[$source[0]] : $source[1];
+            $entry = is_string($slug) && isset($legacy[$slug]) ? $legacy[$slug] : [];
+            $attrs[$side] = isset($entry[0]) ? $entry[0] : '';
+            unset($attrs[$side . 'Id']);
+            if (isset($entry[1])) {
+                $attrs[$side . 'Id'] = $entry[1];
+            }
         }
+        $attrs['decimal'] = isset($raw['decimalPlaces']) ? $raw['decimalPlaces'] : 2;
+        $attrs['streaming'] = !isset($raw['live']) || true === $raw['live'];
+        $attrs['rounded'] = !isset($raw['borderRadius']) || (is_string($raw['borderRadius']) && (float) $raw['borderRadius'] > 0);
+        $attrs['gradient'] = '';
+        $attrs['background'] = '';
+        return $attrs;
+    }
+
+    private function CCW_block_number($value)
+    {
+        $number = preg_replace('/^([+-]?)\./', '${1}0.', str_replace(',', '.', trim($value)));
+        if (strlen($number) > 512 || !preg_match('/^[+-]?\d+(?:\.\d*)?(?:e[+-]?\d{1,3})?$/iD', $number)
+            || !is_finite((float) $number)) {
+            return null;
+        }
+        return $number;
+    }
+
+    // Render from the comment's typed attributes only. A filtered or translated
+    // historical HTML body must never replace a setting or be echoed as markup.
+    public function CCW_render_block($attrs, $content, $block)
+    {
+        $raw = $block->parsed_block['attrs'];
+        $old_keys = ['crypto', 'fiat', 'live', 'borderRadius', 'decimalPlaces', 'fontFamily'];
+        $legacy = array_intersect($old_keys, array_keys($raw))
+            || preg_match('/<crypto-converter-widget\s[^>]*\b(?:crypto|fiat|decimal-places|border-radius)=/i', $content);
+        if ($legacy) {
+            $attrs = $this->CCW_legacy_block($attrs, $raw);
+        }
+        $widget = [];
+        foreach (['base', 'quote'] as $side) {
+            $id = $side . 'Id';
+            if (isset($attrs['legacy' . ucfirst($side)]) || !preg_match('/^[\p{L}\p{N}_.-]{1,32}$/uD', $attrs[$side])
+                || (!$legacy && array_key_exists($side, $raw) && $raw[$side] !== $attrs[$side])
+                || (array_key_exists($id, $raw) && (!isset($attrs[$id]) || $raw[$id] !== $attrs[$id]))) {
+                return esc_html__('This saved asset could not be identified. Select a replacement.', 'crypto-converter-widget');
+            }
+            $widget[$side] = $attrs[$side];
+            if (isset($attrs[$id])) {
+                $widget[$side . '-id'] = $attrs[$id];
+            }
+        }
+        // The static 3.x serializer omitted these fields when cleared.
+        $widget['amount'] = '' === $attrs['amount'] ? '1' : $this->CCW_block_number($attrs['amount']);
+        $widget['tax'] = '' === $attrs['tax'] ? '0' : $this->CCW_block_number($attrs['tax']);
+        $color = '#(?:[a-f0-9]{3}|[a-f0-9]{6})';
+        if (null === $widget['amount'] || null === $widget['tax'] || (float) $widget['tax'] <= -100
+            || !in_array($attrs['theme'], ['auto', 'dark', 'light'], true)
+            || !preg_match('/^[a-zA-Z0-9-]{1,32}$/D', $attrs['locale'])
+            || !is_int($attrs['decimal']) || $attrs['decimal'] < 0 || $attrs['decimal'] > 8
+            || ($attrs['backgroundColor'] !== '' && !preg_match('/^' . $color . '$/iD', $attrs['backgroundColor']))
+            || ($attrs['gradient'] && $attrs['background'] && (!preg_match('/^' . $color . '(?:,' . $color . ')+$/iD', $attrs['background'])
+                || !is_int($attrs['deg']) || $attrs['deg'] < 0 || $attrs['deg'] > 360))) {
+            return esc_html__('Check the amount, fee and appearance settings.', 'crypto-converter-widget');
+        }
+        foreach (['decimal', 'locale', 'theme'] as $key) {
+            $widget[$key] = $attrs[$key];
+        }
+        foreach (['rounded', 'border'] as $key) {
+            $widget[$key] = $attrs[$key] ? 'true' : 'false';
+        }
+        foreach (['symbol', 'stat', 'shadow'] as $key) {
+            if ($attrs[$key]) {
+                $widget[$key] = 'true';
+            }
+        }
+        if (!$attrs['streaming']) {
+            $widget['streaming'] = 'false';
+        }
+        if ($attrs['backgroundColor']) {
+            $widget['background-color'] = $attrs['backgroundColor'];
+        }
+        if ($attrs['gradient'] && $attrs['background']) {
+            $widget['background'] = sprintf('linear-gradient(%ddeg,%s)', $attrs['deg'], $attrs['background']);
+        }
+        $wrapper = function_exists('get_block_wrapper_attributes')
+            ? get_block_wrapper_attributes()
+            : 'class="wp-block-crypto-converter-widget-widget-block"';
+        return '<div ' . $wrapper . '>' . $this->CCW_shortcode($widget) . '</div>';
     }
 
     /**
@@ -262,16 +385,14 @@ class CCW_Crypto_Converter_Widget
             return;
         }
 
-        wp_register_style($this->handler.'-settings', plugins_url('assets/admin/css/style.css', __FILE__), null, CCW_VERSION, 'all');
+        wp_register_style($this->handler.'-settings', plugins_url('assets/admin/css/style.css', __FILE__), null, CCW_VERSION . '-resources-2', 'all');
         wp_register_style($this->handler.'-select2', plugins_url('assets/select2/css/select2.min.css', __FILE__), null, '4.0.13', 'all');
         wp_register_script($this->handler.'-select2', plugins_url('assets/select2/js/select2.min.js', __FILE__), ['jquery'], '4.0.13', true);
 
         wp_enqueue_style($this->handler.'-select2');
         wp_enqueue_style($this->handler.'-settings');
-        wp_enqueue_style('wp-color-picker');
 
         wp_enqueue_script($this->handler.'-select2');
-        wp_enqueue_script('wp-color-picker');
         wp_enqueue_script(
             $this->handler.'-settings',
             plugins_url('assets/admin/js/ccw-settings.js', __FILE__),
@@ -281,12 +402,18 @@ class CCW_Crypto_Converter_Widget
         );
 
         wp_localize_script($this->handler.'-settings', 'ccwData', [
-            'gradients'     => $this->gradients,
-            'assetsUrl'     => plugins_url('assets/public/assets-' . CCW_VERSION . '.json', __FILE__),
-            'locales'       => $this->locales,
+            'widgetUrl'     => plugins_url('assets/public/' . CCW_WIDGET_VERSION . '.min.js', __FILE__),
+            'iconUrl'       => plugins_url('assets/public/icons-' . CCW_WIDGET_VERSION . '/', __FILE__),
             'allowed_attr'  => $this->allowed_attr,
-            'ajaxUrl'       => admin_url('admin-ajax.php'),
-            'nonce'         => wp_create_nonce($this->handler.'-settings-nonce'),
+            'messages'      => [
+                'search'    => __('Search by symbol, name or ID', 'crypto-converter-widget'),
+                'searching' => __('Searching…', 'crypto-converter-widget'),
+                'more'      => __('Loading more results…', 'crypto-converter-widget'),
+                'empty'     => __('No matching assets.', 'crypto-converter-widget'),
+                'invalid'   => __('Correct the highlighted fields to generate a shortcode.', 'crypto-converter-widget'),
+                'copied'    => __('Shortcode copied.', 'crypto-converter-widget'),
+                'manual'    => __('The shortcode is selected. Copy it manually.', 'crypto-converter-widget'),
+            ],
         ]);
     }
 
@@ -350,6 +477,17 @@ class CCW_Crypto_Converter_Widget
      */
     public function CCW_shortcode($attr)
     {
+        // A malformed explicit ID must never silently resolve to another asset.
+        foreach (['base', 'quote'] as $side) {
+            $key = $side . '-id';
+            if (is_array($attr) && array_key_exists($key, $attr)) {
+                if (!is_scalar($attr[$key]) || !preg_match('/^[1-9][0-9]{0,8}$/D', (string) $attr[$key])
+                    || !isset($attr[$side]) || !is_string($attr[$side]) || '' === sanitize_text_field($attr[$side])) {
+                    return esc_html__('Invalid asset identifier.', 'crypto-converter-widget');
+                }
+            }
+        }
+
         // Do not modify or it will not work correctly.
         wp_enqueue_script($this->handler);
         wp_enqueue_style($this->handler . '-frontend');
@@ -418,6 +556,29 @@ class CCW_Crypto_Converter_Widget
                        . '</a>';
 
         array_unshift($links, $settings_link);
+
+        return $links;
+    }
+
+    /**
+     * Append links to this plugin's metadata without changing activation actions.
+     *
+     * @param string[] $links Existing metadata.
+     * @param string   $file Relative plugin file.
+     * @return string[]
+     */
+    public function CCW_plugin_row_meta($links, $file)
+    {
+        if (plugin_basename(__FILE__) !== $file) {
+            return $links;
+        }
+
+        $links[] = '<a href="' . esc_url(self::SUPPORT_URL) . '" target="_blank" rel="noopener noreferrer">'
+            . '<span class="dashicons dashicons-format-chat" aria-hidden="true"></span> '
+            . esc_html__('Need help? (We reply quickly)', 'crypto-converter-widget') . '</a>';
+        $links[] = '<a href="' . esc_url(self::REVIEW_URL) . '" target="_blank" rel="noopener noreferrer">'
+            . '<span class="dashicons dashicons-star-filled" aria-hidden="true"></span> '
+            . esc_html__('Leave a review', 'crypto-converter-widget') . '</a>';
 
         return $links;
     }

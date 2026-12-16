@@ -13,7 +13,7 @@
     }
 
     var loaderUrl = new URL(loaderScript.src, document.baseURI);
-    var bundleUrl = new URL('crypto-converter-widget.js', loaderUrl);
+    var bundleUrl = new URL('3.4.0.min.js', loaderUrl);
     var version = loaderUrl.searchParams.get('ver');
     if (version) {
         bundleUrl.searchParams.set('ver', version);

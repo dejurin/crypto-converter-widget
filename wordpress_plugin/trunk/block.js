@@ -1,84 +1,141 @@
 /**
- * @version 3.3.6
+ * @version 3.4.0
  * @since 2.0.0
  */
 (function (blocks, editor, element, components) {
-  const { locale: lang, i18n, gradients, assetsUrl, locales } = blockData;
+  "use strict";
 
-  const initialGradients = gradients.map((i) => ({
-    value: i.name,
-    label: i.name,
-  }));
+  const { i18n, gradients, locales, cold, iconUrl } = blockData;
+  const tag = "crypto-converter-widget";
+  const blockName = "crypto-converter-widget/widget-block";
+  const legacyKey = side => side === "base" ? "legacyBase" : "legacyQuote";
+  const known = new Set(cold.codes.split(" "));
+  const noIcon = new Set(cold.missing.split(" "));
+  const aliases = new Map(Object.entries(cold.aliases));
+  const icons = new Map(Object.entries(cold.icons));
+  const el = element.createElement;
+  const { InspectorControls, useBlockProps } = editor;
+  const { Button, ColorPicker, ComboboxControl, ExternalLink, PanelBody, RangeControl,
+    SelectControl, TextareaControl, TextControl, ToggleControl } = components;
+  const sizes = { __next40pxDefaultSize: true, __nextHasNoMarginBottom: true };
+  const initialGradients = gradients.map(({ name }) => ({ value: name, label: name }));
   const initialLocales = [
-    { value: "auto", label: "Auto" },
-    ...Object.entries(locales).map(([k, v]) => ({ value: k, label: v })),
+    { value: "auto", label: i18n.auto },
+    ...Object.entries(locales).map(([value, label]) => ({ value, label })),
   ];
-  const fallbackAssetOptions = [
-    { value: "BTC", label: "BTC" },
-    { value: "USD", label: "USD" },
-  ];
-  let assetOptionsCache = null;
-  let assetOptionsAt = 0;
-  let assetOptionsRequest = null;
 
-  const normalizeAssetOptions = (manifest) => {
-    if (!Array.isArray(manifest)) return [];
-    return manifest.map(({ SYMBOL, NAME }) => ({
-      value: SYMBOL,
-      label: NAME ? SYMBOL + " · " + NAME : SYMBOL,
-    }));
+  function AssetIcon({ code, icon, loading = "eager" }) {
+    const [failed, setFailed] = element.useState(null);
+    const letter = Array.from(code.replace(/^CRYPTO-/, ""))[0] || "?";
+    return el("span", { className: "ccw-block-icon", "aria-hidden": true },
+      icon && failed !== icon
+        ? el("img", { src: iconUrl + encodeURIComponent(icon) + ".webp", alt: "",
+            width: 20, height: 20, loading, onError: () => setFailed(icon) })
+        : letter);
+  }
 
-  };
+  function AssetField({ side, attributes, setAttributes }) {
+    const saved = attributes[legacyKey(side)];
+    const code = saved ?? attributes[side];
+    const canonical = aliases.get(code) || code;
+    const [options, setOptions] = element.useState([]);
+    const [error, setError] = element.useState(false);
+    const [dismissed, setDismissed] = element.useState(false);
+    const search = element.useRef(null);
+    const field = element.useRef(null);
+    element.useEffect(() => () => { search.current = null; }, []);
+    const row = CCWEditorCatalog.lookup(canonical);
+    const id = attributes[side + "Id"];
+    const unresolved = saved !== undefined || (!known.has(canonical) && !id && !row)
+      || (row && row.embedId && row.embedId !== id);
+    const icon = !unresolved && (row ? row.icon :
+      known.has(canonical) && !noIcon.has(canonical) && (icons.get(canonical) || canonical));
 
-  const loadAssetOptions = () => {
-    if (!assetsUrl || typeof fetch !== "function") {
-      return Promise.resolve(fallbackAssetOptions);
-    }
-    if (assetOptionsCache && Date.now()-assetOptionsAt < 60000) {
-      return Promise.resolve(assetOptionsCache);
-    }
-    if (assetOptionsRequest) {
-      return assetOptionsRequest;
-    }
-
-    assetOptionsRequest = fetch(assetsUrl, { credentials: "same-origin" })
-      .then((response) => {
-        if (!response.ok) {
-          throw new Error("Asset manifest request failed.");
-        }
-        return response.json();
-      })
-      .then(manifest => CCWMarketCatalog.loadCatalog(manifest).catch(() => manifest))
-      .then((manifest) => {
-        assetOptionsAt = Date.now();
-        const options = normalizeAssetOptions(manifest);
-        assetOptionsCache = options.length ? options : fallbackAssetOptions;
-        return options.length ? options : fallbackAssetOptions;
-      })
-      .catch(() => fallbackAssetOptions)
-      .finally(() => {
-        assetOptionsRequest = null;
+    function loadPage(input, page) {
+      const request = { input, page, more: false };
+      search.current = request;
+      CCWEditorCatalog.search(input, page).then(({ rows, more }) => {
+        if (request !== search.current) return;
+        request.more = more;
+        setError(false);
+        // ComboboxControl sorts prefixes before other matches across *all* pages.
+        // Use the same prefix for every result and render the actual name below.
+        const items = rows.map(asset => {
+          const label = input ? input + " " + asset.code : asset.code;
+          return { value: asset.code, label, asset };
+        });
+        // Keep option references stable so keyboard focus survives appending a page.
+        setOptions(previous => page === 1 ? items : previous.concat(items));
+      }, () => {
+        if (request !== search.current) return;
+        if (page === 1) setOptions([]);
+        setError(true);
       });
+    }
 
-    return assetOptionsRequest;
-  };
+    function onFilterValueChange(input) {
+      setDismissed(false);
+      const list = field.current?.querySelector('[role="listbox"]');
+      if (list) list.scrollTop = 0;
+      loadPage(input || "", 1);
+    }
 
-  const formatTag = ({ tag, content, ...attrs }, mode = "shortcode") => {
-    // build attributes string
-    const attrsStr = Object.entries(attrs)
-      .map(([key, val]) => ` ${key}="${val}"`)
-      .join("");
+    function nextPage() {
+      const current = search.current;
+      if (current?.more) loadPage(current.input, current.page + 1);
+    }
 
-    return mode === "html"
-      ? // HTML format with closing tag
-        `<${tag}${attrsStr}>${content || ""}</${tag}>`
-      : // default: WordPress shortcode
-        `[${tag}${attrsStr}]`;
-  };
+    function onScrollCapture({ target }) {
+      if (target.getAttribute("role") === "listbox" &&
+          target.scrollHeight - target.scrollTop <= target.clientHeight * 2) nextPage();
+    }
 
-  const buildWidgetAttributes = ({
+    function onKeyDownCapture({ key, currentTarget }) {
+      // Escape closes the list without blurring or clearing the native search.
+      if (key === "Escape") setDismissed(true);
+      if (key === "ArrowDown" || key === "ArrowUp") setDismissed(false);
+      // Fast key repeats can reach the last option before the next scroll event.
+      if (key === "ArrowDown" &&
+          currentTarget.querySelector('[aria-selected="true"]:nth-last-child(-n+6)')) nextPage();
+    }
+
+    function resetResults() {
+      search.current = null;
+      setOptions([]);
+    }
+
+    function select(value) {
+      const asset = CCWEditorCatalog.lookup(value);
+      if (!asset || !options.some(item => item.value === value)) return;
+      // Selection keeps input focus. A second click reopens without a focus event.
+      loadPage("", 1);
+      setAttributes({ [side]: asset.code, [side + "Id"]: asset.embedId, [legacyKey(side)]: undefined });
+    }
+
+    const current = { value: code, label: code, disabled: true };
+    const choices = dismissed ? [current] :
+      options.some(item => item.value === code) ? options : [...options, current];
+    const warning = error ? CCWEditorCatalog.errorMessage() : unresolved && i18n.unresolved;
+    return el("div", { className: "ccw-block-asset", "data-side": side },
+      el("div", { className: "ccw-block-field", ref: field, onScrollCapture, onKeyDownCapture,
+        onClickCapture: () => setDismissed(false), onBlur: resetResults },
+        el(ComboboxControl, {
+          ...sizes, value: code, options: choices, allowReset: false,
+          label: el("span", { className: "ccw-block-field-label" },
+            side === "base" ? i18n.from : i18n.to, el(AssetIcon, { code, icon })),
+          onChange: select, onFilterValueChange,
+          __experimentalRenderItem: ({ item }) => el("span", { className: "ccw-block-result" },
+            el(AssetIcon, { code: item.value, icon: item.asset ? item.asset.icon : icon, loading: "lazy" }),
+            el("span", null, item.asset ? item.asset.label : item.label)),
+        })),
+      warning && el("p", { role: "status" }, warning));
+  }
+
+  const staticV3 = ({
     base = "",
     quote = "",
+    baseId,
+    quoteId,
     amount = "",
     tax = "",
     symbol = false,
@@ -101,28 +158,25 @@
       border: border ? "true" : "false",
     };
 
-    // simple string props
     if (base) result.base = base;
     if (quote) result.quote = quote;
+    if (base && baseId) result["base-id"] = baseId;
+    if (quote && quoteId) result["quote-id"] = quoteId;
     if (amount) result.amount = amount;
     if (tax) result.tax = tax;
 
-    // boolean props (only when true)
     if (symbol) result.symbol = "true";
     if (shadow) result.shadow = "true";
     if (stat) result.stat = "true";
 
-    // numeric prop (allow 0)
     if (typeof decimal === "number") {
       result.decimal = decimal;
     }
 
-    // custom colors
     if (backgroundColor) {
       result["background-color"] = backgroundColor;
     }
 
-    // gradient background
     if (gradient) {
       result.background = `linear-gradient(${deg}deg,${background})`;
     }
@@ -130,24 +184,9 @@
     return result;
   };
 
-  var el = element.createElement;
-  var InspectorControls = editor.InspectorControls;
-  var ComboboxControl = components.ComboboxControl;
-  var TextareaControl = components.TextareaControl;
-  var Button = components.Button;
-  var PanelBody = components.PanelBody;
-  var ColorPicker = components.ColorPicker;
-  var TextControl = components.TextControl;
-  var ExternalLink = components.ExternalLink;
-  var RangeControl = components.RangeControl;
-  var SelectControl = components.SelectControl;
-  var ToggleControl = components.ToggleControl;
-  var Divider = components.__experimentalDivider;
-  var useBlockProps = editor.useBlockProps;
-  var Fragment = element.Fragment;
-  var source = "currencyrate.today";
+  const source = "currencyrate.today";
 
-  const renderAttribution = (modifier = "") =>
+  const renderAttribution = (modifier = "", label = i18n.source) =>
     el(
       "div",
       {
@@ -158,7 +197,7 @@
         {
           className: "ccw-attribution__label",
         },
-        i18n["source"] || "Source:"
+        label
       ),
       " ",
       el(
@@ -189,7 +228,138 @@
       )
     );
 
-  blocks.registerBlockType("crypto-converter-widget/widget-block", {
+  // Frozen static save formats. New blocks contain only the WordPress comment.
+  function schema(defaults) {
+    return Object.fromEntries(Object.entries(defaults).map(([key, value]) =>
+      [key, { type: typeof value, default: value }]));
+  }
+
+  const v3 = {
+    ...schema({
+      deg: 120, theme: "auto", locale: "auto", backgroundColor: "#1e40af",
+      background: "#8E2DE2,#4A00E0", decimal: 2, symbol: true, shadow: true,
+      rounded: true, border: true, stat: false, amount: "1", tax: "0",
+      base: "BTC", quote: "USD", gradient: "Amin", mode: false,
+    }),
+    baseId: { type: "string" }, quoteId: { type: "string" },
+  };
+  const v2 = schema({
+    fontFamily: "inherit", backgroundColor: "#1e40af", borderRadius: "0.5rem",
+    decimalPlaces: 2, symbol: true, live: true, shadow: true, amount: "1",
+    crypto: "bitcoin", fiat: "united-states-dollar",
+  });
+
+  function migrateV2(a) {
+    const next = {
+      amount: a.amount, shadow: a.shadow, symbol: a.symbol, streaming: a.live,
+      backgroundColor: a.backgroundColor, gradient: "", background: "",
+      rounded: parseFloat(a.borderRadius) > 0, decimal: a.decimalPlaces,
+    };
+    if (a.className) next.className = a.className;
+    if (a.fontFamily !== "inherit") next.legacyFont = a.fontFamily;
+    if (a.borderRadius !== "0.5rem") next.legacyRadius = a.borderRadius;
+    for (const [side, slug] of [["base", a.crypto], ["quote", a.fiat]]) {
+      const pair = blockData.legacy[slug];
+      if (Array.isArray(pair)) {
+        next[side] = pair[0];
+        if (pair[1]) next[side + "Id"] = pair[1];
+      } else {
+        next[side] = "";
+        next[legacyKey(side)] = slug;
+      }
+    }
+    return next;
+  }
+
+  function staticV2(a) {
+    const attrs = {
+      fiat: a.fiat, crypto: a.crypto, amount: a.amount,
+      symbol: a.symbol && "true", live: a.live && "true", shadow: a.shadow && "true",
+      "font-family": a.fontFamily, "background-color": a.backgroundColor,
+      "decimal-places": a.decimalPlaces, "border-radius": a.borderRadius,
+    };
+    return Object.fromEntries(Object.entries(attrs).filter(([, value]) => value));
+  }
+
+  // An author without unfiltered_html may have a wrapper and attribution only.
+  // Accept exactly the old wrapper in this case, never an arbitrary HTML body.
+  function historical(version, modernCredit, filtered = false) {
+    const attrs = version === 2 ? v2 : v3;
+    const attributes = { ...attrs };
+    if (modernCredit) {
+      attributes.savedLabel = { type: "string", source: "text", selector: ".ccw-attribution__label" };
+    }
+    if (filtered && !modernCredit) {
+      for (const key of Object.keys(v2)) {
+        if (!attributes[key]) attributes[key] = { type: v2[key].type };
+      }
+    }
+    return {
+      attributes,
+      save({ attributes: a }) {
+        return el("div", useBlockProps.save(),
+          filtered ? null : el(tag, version === 2 ? staticV2(a) : staticV3(a)),
+          modernCredit ? renderAttribution("", a.savedLabel) : renderLegacyAttribution()
+        );
+      },
+      migrate({ savedLabel, ...a }) {
+        // Gutenberg uses the migration result directly without adding new defaults.
+        if (version === 2 || (filtered && Object.keys(v2).some(k => !v3[k] && a[k] !== undefined))) {
+          const defaults = Object.fromEntries(Object.entries(v2).map(([k, v]) => [k, v.default]));
+          a = migrateV2({ ...defaults, ...a });
+        }
+        return blocks.getBlockAttributes(blockName, "", a);
+      },
+    };
+  }
+
+  function numeric(input) {
+    const value = input.trim().replace(",", ".").replace(/^([+-]?)\./, (_, sign) => sign + "0.");
+    const valid = /^[+-]?\d+(?:\.\d*)?(?:e[+-]?\d{1,3})?$/i;
+    return value.length <= 512 && valid.test(value) && Number.isFinite(Number(value)) ? value : null;
+  }
+
+  const safeColor = /^#(?:[a-f0-9]{3}|[a-f0-9]{6})$/i;
+  const inRange = (n, max) => Number.isInteger(n) && n >= 0 && n <= max;
+  function widgetAttrs(a) {
+    // The 3.x static block omitted empty fields, which used the widget defaults.
+    const amount = a.amount === "" ? "1" : numeric(a.amount);
+    const tax = a.tax === "" ? "0" : numeric(a.tax);
+    if (amount === null || tax === null || Number(tax) <= -100 ||
+        !inRange(a.decimal, 8) || !["auto", "light", "dark"].includes(a.theme) ||
+        !/^[a-z0-9-]{1,32}$/i.test(a.locale) ||
+        (a.backgroundColor && !safeColor.test(a.backgroundColor))) return null;
+    const attrs = { amount, tax, decimal: a.decimal, theme: a.theme, locale: a.locale,
+      rounded: String(a.rounded), border: String(a.border) };
+    for (const side of ["base", "quote"]) {
+      if (a[legacyKey(side)] !== undefined || !/^[\p{L}\p{N}_.-]{1,32}$/u.test(a[side])) return null;
+      attrs[side] = a[side];
+      const id = a[side + "Id"];
+      if (id !== undefined) {
+        if (!/^[1-9]\d{0,8}$/.test(id)) return null;
+        attrs[side + "-id"] = id;
+      }
+    }
+    for (const key of ["shadow", "symbol", "stat"]) {
+      if (a[key]) attrs[key] = "true";
+    }
+    if (!a.streaming) attrs.streaming = "false";
+    if (a.backgroundColor) attrs["background-color"] = a.backgroundColor;
+    if (a.gradient && a.background) {
+      const colors = a.background.split(",");
+      if (!inRange(a.deg, 360) || colors.length < 2 || !colors.every(c => safeColor.test(c))) return null;
+      attrs.background = "linear-gradient(" + a.deg + "deg," + a.background + ")";
+    }
+    return attrs;
+  }
+
+  function exportCode(attrs, html) {
+    if (!attrs) return "";
+    const pairs = Object.entries(attrs).map(([key, value]) => key + '="' + value + '"').join(" ");
+    return html ? "<" + tag + " " + pairs + "></" + tag + ">" : "[" + tag + " " + pairs + "]";
+  }
+
+  blocks.registerBlockType(blockName, {
     apiVersion: 3,
     title: i18n["title"] || "Crypto Converter Widget",
     description: i18n["description"] || "Crypto Converter Widget",
@@ -216,556 +386,72 @@
       "crypto",
       "Crypto Converter Widget",
     ],
-    attributes: {
-      deg: {
-        type: "number",
-        default: 120,
-      },
-      theme: {
-        type: "string",
-        default: "auto",
-      },
-      locale: {
-        type: "string",
-        default: "auto",
-      },
-      backgroundColor: {
-        type: "string",
-        default: "#1e40af",
-      },
-      background: {
-        type: "string",
-        default: "#8E2DE2,#4A00E0",
-      },
-      decimal: {
-        type: "number",
-        default: 2,
-      },
-      symbol: {
-        type: "boolean",
-        default: true,
-      },
-      shadow: {
-        type: "boolean",
-        default: true,
-      },
-      rounded: {
-        type: "boolean",
-        default: true,
-      },
-      border: {
-        type: "boolean",
-        default: true,
-      },
-      stat: {
-        type: "boolean",
-        default: false,
-      },
-      amount: {
-        type: "string",
-        default: "1",
-      },
-      tax: {
-        type: "string",
-        default: "0",
-      },
-      base: {
-        type: "string",
-        default: "BTC",
-      },
-      quote: {
-        type: "string",
-        default: "USD",
-      },
-      gradient: {
-        type: "string",
-        default: "Amin",
-      },
-      mode: {
-        type: "boolean",
-        default: false,
-      },
-    },
-    edit: function (props) {
-      function onChangeBackgroundColor(newValue) {
-        props.setAttributes({ backgroundColor: newValue.hex });
-        props.setAttributes({ background: "" });
-      }
-
-      function onChangeRounded(newValue) {
-        props.setAttributes({ rounded: newValue });
-      }
-
-      function onChangeBorder(newValue) {
-        props.setAttributes({ border: newValue });
-      }
-
-      function onChangeStat(newValue) {
-        props.setAttributes({ stat: newValue });
-      }
-
-      function onChangeSymbol(newValue) {
-        props.setAttributes({ symbol: newValue });
-      }
-
-      function onChangeshadow(newValue) {
-        props.setAttributes({ shadow: newValue });
-      }
-
-      function onChangeAmount(newValue) {
-        props.setAttributes({ amount: newValue });
-      }
-
-      function onChangeTax(newValue) {
-        props.setAttributes({ tax: newValue });
-      }
-
-      function onChangeLocale(newValue) {
-        props.setAttributes({ locale: newValue });
-      }
-
-      function onChangeTheme(newValue) {
-        if (newValue !== "auto") {
-          onChangeBackgroundColor({ hex: "" });
-          props.setAttributes({ gradient: "" });
-          props.setAttributes({ background: "" });
-        }
-        props.setAttributes({ theme: newValue });
-      }
-
-      function onChangeDecimal(newValue) {
-        props.setAttributes({ decimal: newValue });
-      }
-
-      function onChangeBase(newValue) {
-        props.setAttributes({ base: newValue });
-      }
-
-      function onChangeQuote(newValue) {
-        props.setAttributes({ quote: newValue });
-      }
-
-      function onChangeGradient(newValue) {
-        const gradient = gradients.find((g) => g.name === newValue);
-        props.setAttributes({ gradient: newValue });
-        props.setAttributes({ backgroundColor: gradient.hex[0].trim() || "" });
-        props.setAttributes({ background: gradient.hex.join(",").trim() });
-      }
-
-      function onChangedeg(newValue) {
-        props.setAttributes({ deg: newValue });
-      }
-
-      const [assetOptions, setAssetOptions] =
-        wp.element.useState(fallbackAssetOptions);
-      const [baseOptions, setBaseOptions] =
-        wp.element.useState(fallbackAssetOptions);
-      const [quoteOptions, setQuoteOptions] =
-        wp.element.useState(fallbackAssetOptions);
-      const [gradientOptions, setGradientOptions] =
-        wp.element.useState(initialGradients);
-      wp.element.useEffect(() => {
-        let isMounted = true;
-        loadAssetOptions().then((options) => {
-          if (!isMounted) {
-            return;
-          }
-
-          setAssetOptions(options);
-          setBaseOptions(options);
-          setQuoteOptions(options);
-        });
-
-        return () => {
-          isMounted = false;
-        };
-      }, []);
-      const blockProps = useBlockProps({
-        style: { ...props.style },
+    edit({ attributes: a, setAttributes }) {
+      const wrapper = useBlockProps();
+      const attrs = widgetAttrs(a);
+      const invalidAsset = a.legacyBase !== undefined || a.legacyQuote !== undefined || !a.base || !a.quote;
+      const warning = invalidAsset ? i18n.unresolved : i18n.invalid;
+      const change = key => value => setAttributes({ [key]: value });
+      const toggle = (key, label) => el(ToggleControl, {
+        label, checked: a[key], onChange: change(key), __nextHasNoMarginBottom: true,
       });
+      const text = (key, label) => el(TextControl, {
+        ...sizes, label, value: a[key], onChange: change(key),
+        placeholder: key === "amount" ? "1" : "0",
+      });
+      const range = (key, label, max) => el(RangeControl, {
+        ...sizes, label, value: a[key], min: 0, max, step: 1, onChange: change(key),
+      });
+      const field = side => el(AssetField, { side, attributes: a, setAttributes });
+      const clear = { gradient: "", background: "", backgroundColor: "" };
 
-      return el(
-        Fragment,
-        {},
-        el(
-          InspectorControls,
-          { key: "inspector-controls" },
-          el(
-            PanelBody,
-            {
-              key: "container-panel",
-              title: "🖼️ " + (i18n["container"] || "Container"),
-              initialOpen: false,
-            },
-            [
-              el(Divider, { key: "container-divider-top", style: { margin: "1rem 0" } }),
-              el(ToggleControl, {
-                key: "container-shadow",
-                label: i18n["shadow"] || "Shadow",
-                checked: props.attributes.shadow,
-                onChange: onChangeshadow,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(ToggleControl, {
-                key: "container-rounded",
-                label: i18n["rounded"] || "Rounded",
-                checked: props.attributes.rounded,
-                onChange: onChangeRounded,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(ToggleControl, {
-                key: "container-border",
-                label: i18n["border"] || "Border",
-                checked: props.attributes.border,
-                onChange: onChangeBorder,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(ToggleControl, {
-                key: "container-stat",
-                label: i18n["stat"] || "Stat",
-                checked: props.attributes.stat,
-                onChange: onChangeStat,
-                __nextHasNoMarginBottom: true,
-              }),
-            ]
-          ),
-          el(
-            PanelBody,
-            {
-              key: "style-panel",
-              title: "💅 " + (i18n["style"] || "Style"),
-              initialOpen: false,
-            },
-            [
-              el(SelectControl, {
-                key: "style-theme",
-                label: i18n["theme"] || "Theme",
-                value: props.attributes.theme,
-                options: [
-                  { value: "auto", label: i18n["auto"] || "Auto" },
-                  { value: "light", label: i18n["light"] || "Light" },
-                  { value: "dark", label: i18n["dark"] || "Dark" },
-                ],
-                onChange: onChangeTheme,
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(Divider, { key: "style-divider-gradient", style: { margin: "1rem 0" } }),
-              el(ComboboxControl, {
-                key: "style-gradient",
-                label: i18n["gradient"] || "Gradient",
-                value: props.attributes.gradient,
-                options: gradientOptions,
-                onChange: onChangeGradient,
-                onFilterValueChange: (inputValue) => {
-                  const q = inputValue.trim().toLowerCase();
-                  setGradientOptions(
-                    initialGradients.filter((o) =>
-                      o.label.toLowerCase().includes(q)
-                    )
-                  );
-                },
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(Divider, { key: "style-divider-degrees", style: { margin: "1rem 0" } }),
-              el(RangeControl, {
-                key: "style-degrees",
-                label: i18n["degrees"] || "Degrees",
-                value: props.attributes.deg,
-                min: 0,
-                max: 360,
-                step: 1,
-                onChange: onChangedeg,
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(Divider, { key: "style-divider-clear", style: { margin: "1rem 0" } }),
-              el(
-                Button,
-                {
-                  key: "style-clear-colors",
-                  variant: "secondary",
-                  onClick: () => {
-                    onChangeBackgroundColor({ hex: "" });
-                    props.setAttributes({ gradient: "" });
-                    props.setAttributes({ background: "" });
-                  },
-                },
-                i18n["clearColors"] || "Clear Colors"
-              ),
-              el(Divider, { key: "style-divider-color", style: { margin: "1rem 0" } }),
-              el(ColorPicker, {
-                key: "style-color",
-                label: i18n["color"] || "Color",
-                color: props.attributes.backgroundColor,
-                onChangeComplete: onChangeBackgroundColor,
-                disableAlpha: true,
-              }),
-            ]
-          ),
-          el(
-            PanelBody,
-            { key: "display-panel", title: "🖥️ " + (i18n["display"] || "Display"), initialOpen: false },
-            [
-              el(SelectControl, {
-                key: "display-locale",
-                label: i18n["locale"] || "Locale",
-                value: props.attributes.locale,
-                options: initialLocales,
-                onChange: onChangeLocale,
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(ToggleControl, {
-                key: "display-symbol",
-                label: i18n["symbol"] || "Symbol ($)",
-                checked: props.attributes.symbol,
-                onChange: onChangeSymbol,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(Divider, { key: "display-divider-base", style: { margin: "1rem 0" } }),
-              el(ComboboxControl, {
-                key: "display-base",
-                label: i18n["base"] || "Base",
-                value: props.attributes.base,
-                options: baseOptions,
-                onChange: onChangeBase,
-                onFilterValueChange: (inputValue) => {
-                  const q = inputValue.trim().toLowerCase();
-                  setBaseOptions(
-                    assetOptions.filter((o) =>
-                      o.label.toLowerCase().includes(q)
-                    )
-                  );
-                },
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(Divider, { key: "display-divider-quote", style: { margin: "1rem 0" } }),
-              el(ComboboxControl, {
-                key: "display-quote",
-                label: i18n["quote"] || "Quote",
-                value: props.attributes.quote,
-                options: quoteOptions,
-                onChange: onChangeQuote,
-                onFilterValueChange: (inputValue) => {
-                  const q = inputValue.trim().toLowerCase();
-                  setQuoteOptions(
-                    assetOptions.filter((o) =>
-                      o.label.toLowerCase().includes(q)
-                    )
-                  );
-                },
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(Divider, { key: "display-divider-amount", style: { margin: "1rem 0" } }),
-              el(TextControl, {
-                key: "display-amount",
-                label: i18n["amount"] || "Amount",
-                value: props.attributes.amount,
-                onChange: onChangeAmount,
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(Divider, { key: "display-divider-decimal", style: { margin: "1rem 0" } }),
-              el(RangeControl, {
-                key: "display-decimal",
-                label: i18n["decimal"] || "Decimal Places",
-                value: props.attributes.decimal,
-                onChange: onChangeDecimal,
-                min: 0,
-                max: 7,
-                step: 1,
-                __nextHasNoMarginBottom: true,
-                __next40pxDefaultSize: true,
-              }),
-              el(Divider, { key: "display-divider-tax", style: { margin: "1rem 0" } }),
-              el(TextControl, {
-                key: "display-tax",
-                label: i18n["tax"] || "Tax/Fee",
-                value: props.attributes.tax,
-                onChange: onChangeTax,
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-            ]
-          ),
-          el(
-            PanelBody,
-            { key: "about-panel", title: "ℹ️ " + (i18n["about"] || "About"), initialOpen: true },
-            [
-              el(
-                ExternalLink,
-                {
-                  key: "about-plugin",
-                  href: "https://wordpress.org/plugins/crypto-converter-widget/",
-                  target: "_blank",
-                  style: { textDecoration: "none" },
-                },
-                "📟 Crypto Converter ⚡ Widget"
-              ),
-              el(Divider, { key: "about-divider-rating", style: { margin: "1rem 0" } }),
-              el(
-                ExternalLink,
-                {
-                  key: "about-rating",
-                  href: "https://wordpress.org/support/plugin/crypto-converter-widget/reviews/#new-post",
-                  target: "_blank",
-                  style: { textDecoration: "none" },
-                },
-                i18n["ratePlugin"] || "❤️ Rate Plugin ★★★★★"
-              ),
-              el(Divider, { key: "about-divider-demo", style: { margin: "1rem 0" } }),
-              el(
-                ExternalLink,
-                {
-                  key: "about-demo",
-                  href: "https://co-w.io/",
-                  target: "_blank",
-                  style: { textDecoration: "none" },
-                },
-                i18n["demoPlugin"] || "DEMO 👀"
-              ),
-              el(Divider, { key: "about-divider-code", style: { margin: "1rem 0" } }),
-              el(TextareaControl, {
-                key: "about-code",
-                label: props.attributes.mode ? "HTML" : "Shortcode",
-                value: formatTag(
-                  {
-                    tag: "crypto-converter-widget",
-                    ...buildWidgetAttributes(props.attributes),
-                  },
-                  props.attributes.mode ? "html" : "shortcode"
-                ),
-                __next40pxDefaultSize: true,
-                __nextHasNoMarginBottom: true,
-              }),
-              el(ToggleControl, {
-                key: "about-code-mode",
-                label: "HTML",
-                checked: props.attributes.mode,
-                onChange: (value) => {
-                  props.setAttributes({ mode: value });
-                },
-                __nextHasNoMarginBottom: true,
-              }),
-            ]
-          )
-        ),
-        el(
-          "div",
-          {
-            key: "block-preview",
-            ...blockProps,
-          },
-          el(
-            "div",
-            {
-              key: "block-preview-inner",
-              style: { pointerEvents: "none" },
-            },
-            el("crypto-converter-widget", buildWidgetAttributes(props.attributes)),
-            renderAttribution("ccw-attribution--editor")
-          )
-        )
-      );
+      function selectGradient(name) {
+        const gradient = gradients.find(g => g.name === name);
+        if (!gradient) {
+          setAttributes(clear);
+          return;
+        }
+        setAttributes({ theme: "auto", gradient: name, backgroundColor: gradient.hex[0].trim(),
+          background: gradient.hex.map(c => c.trim()).join(",") });
+      }
+
+      return el(element.Fragment, null,
+        el(InspectorControls, null,
+          el(PanelBody, { title: i18n.display, initialOpen: true, className: "ccw-block-panel" },
+            field("base"), field("quote"),
+            text("amount", i18n.amount), text("tax", i18n.tax),
+            range("decimal", i18n.decimalPlaces, 8),
+            el(SelectControl, { ...sizes, label: i18n.locale, value: a.locale,
+              options: initialLocales, onChange: change("locale") }),
+            toggle("symbol", i18n.symbol), toggle("stat", i18n.stat), toggle("streaming", i18n.streaming)),
+          el(PanelBody, { title: i18n.container, initialOpen: false, className: "ccw-block-panel" },
+            toggle("shadow", i18n.shadow), toggle("rounded", i18n.rounded), toggle("border", i18n.border)),
+          el(PanelBody, { title: i18n.style, initialOpen: false, className: "ccw-block-panel" },
+            el(SelectControl, { ...sizes, label: i18n.theme, value: a.theme,
+              options: ["auto", "light", "dark"].map(value => ({ value, label: i18n[value] })),
+              onChange: theme => setAttributes(theme === "auto" ? { theme } : { ...clear, theme }) }),
+            el(ComboboxControl, { ...sizes, label: i18n.gradient, value: a.gradient,
+              options: initialGradients, onChange: selectGradient }),
+            range("deg", i18n.degrees, 360),
+            el(Button, { variant: "secondary", onClick: () => setAttributes(clear) }, i18n.clearColors),
+            el(ColorPicker, { color: a.backgroundColor || undefined, enableAlpha: false,
+              onChange: color => setAttributes({ ...clear, theme: "auto", backgroundColor: color }) })),
+          el(PanelBody, { title: i18n.about, initialOpen: true, className: "ccw-block-panel" },
+            el(ExternalLink, { href: "https://wordpress.org/plugins/crypto-converter-widget/" }, i18n.title),
+            el(ExternalLink, { href: "https://wordpress.org/support/plugin/crypto-converter-widget/reviews/#new-post" }, i18n.ratePlugin),
+            el(ExternalLink, { href: "https://co-w.io/" }, i18n.demoPlugin),
+            el(TextareaControl, { ...sizes, label: a.mode ? "HTML" : i18n.shortcode,
+              value: exportCode(attrs, a.mode), readOnly: true, onFocus: e => e.target.select() }),
+            toggle("mode", "HTML"))),
+        el("div", wrapper, attrs ?
+          el("div", { style: { pointerEvents: "none" } },
+            el(tag, attrs), renderAttribution("ccw-attribution--editor"))
+          : el("p", { role: "status" }, warning)));
     },
-    save: function (props) {
-      return el(
-        "div",
-        useBlockProps.save({ style: { ...props.style } }),
-        el("crypto-converter-widget", buildWidgetAttributes(props.attributes)),
-        renderAttribution()
-      );
-    },
+    save: () => null,
     deprecated: [
-      {
-        attributes: {
-          deg: {
-            type: "number",
-            default: 120,
-          },
-          theme: {
-            type: "string",
-            default: "auto",
-          },
-          locale: {
-            type: "string",
-            default: "auto",
-          },
-          backgroundColor: {
-            type: "string",
-            default: "#1e40af",
-          },
-          background: {
-            type: "string",
-            default: "#8E2DE2,#4A00E0",
-          },
-          decimal: {
-            type: "number",
-            default: 2,
-          },
-          symbol: {
-            type: "boolean",
-            default: true,
-          },
-          shadow: {
-            type: "boolean",
-            default: true,
-          },
-          rounded: {
-            type: "boolean",
-            default: true,
-          },
-          border: {
-            type: "boolean",
-            default: true,
-          },
-          stat: {
-            type: "boolean",
-            default: false,
-          },
-          amount: {
-            type: "string",
-            default: "1",
-          },
-          tax: {
-            type: "string",
-            default: "0",
-          },
-          base: {
-            type: "string",
-            default: "BTC",
-          },
-          quote: {
-            type: "string",
-            default: "USD",
-          },
-          gradient: {
-            type: "string",
-            default: "Amin",
-          },
-          mode: {
-            type: "boolean",
-            default: false,
-          },
-        },
-        save: function (props) {
-          return el(
-            "div",
-            useBlockProps.save({ style: { ...props.style } }),
-            el("crypto-converter-widget", buildWidgetAttributes(props.attributes)),
-            renderLegacyAttribution()
-          );
-        },
-      },
+      historical(3, true), historical(3, false), historical(2, false),
+      historical(3, true, true), historical(3, false, true),
     ],
   });
-})(
-  window.wp.blocks,
-  window.wp.blockEditor,
-  window.wp.element,
-  window.wp.components
-);
+})(window.wp.blocks, window.wp.blockEditor, window.wp.element, window.wp.components);

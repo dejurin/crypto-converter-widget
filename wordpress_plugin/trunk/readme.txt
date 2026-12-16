@@ -5,106 +5,86 @@ Donate link: https://currencyrate.today/
 Tested up to: 7.2
 Requires at least: 3.1
 Requires PHP: 5.4
-Stable tag: 3.3.6
+Stable tag: 3.4.0
 License: GPLv2 or later
-License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Live converter for ≈2k crypto, fiat and commodity symbols: Gutenberg block, shortcode, themes and no API key.
+Add a cryptocurrency, fiat currency and precious metals converter with a block or shortcode. Search over 14,000 assets locally. No API key required.
 
-== 📌 Description ==
-Crypto Converter Widget adds a lightweight, customizable converter to WordPress. Use it as a Gutenberg block, shortcode, or widget-area embed to show live crypto, fiat, token, blockchain, and commodity conversion on posts, pages, and sidebars.
+== Description ==
 
-The plugin is built around a browser-native Web Component, so the public markup stays simple and the interface remains easy to customize from WordPress. Standard usage does not require API keys or server-side setup.
+Crypto Converter Widget lets visitors convert between cryptocurrencies, fiat currencies and precious metals. Add the block to a post or page, or paste a shortcode into a sidebar or template that supports shortcodes.
 
-It supports ≈2k crypto symbols plus fiat and commodity entries. You can configure base and quote assets, amount, decimal precision, locale, tax/fee adjustment, fiat symbols, light/dark/auto themes, rounded corners, borders, shadows, custom colors, and gradients.
+Base cryptocurrency prices are aggregated from multiple exchanges, taking trading volume, liquidity and price consistency into account. Supported markets also receive live updates. CurrencyRate.Today supplies fiat and precious metal rates.
 
-[DEMO](https://co-w.io/) 👀 
-[DEMO](https://bitcoin-pulse.pages.dev/) 👀 
+The local catalog in version 3.4.0 includes 14,814 cryptocurrencies, 162 fiat currencies and 4 precious metals. Search by symbol, name or ID. The plugin includes the widget script, catalog and available icons. Only market data comes from external services during normal use.
+
+= Features =
+
+* Choose a pair, starting amount, fee or tax, number format and up to eight decimal places.
+* Select a light, dark or automatic theme, a solid color or a gradient. Adjust the border, shadow and rounded corners.
+* Show the 24-hour price change and trading volume when available. Stats are off by default.
+* Let visitors type without interrupting their input. The displayed rate and statistics catch up when they leave the field.
+
+[Try the converter](https://co-w.io/) | [Example site](https://bitcoin-pulse.pages.dev/) | [Project on GitHub](https://github.com/dejurin/crypto-converter-widget)
 
 [youtube https://www.youtube.com/watch?v=84HLvReF5VY]
 
-Learn more on the official website: [CO-W.io](https://co-w.io/) | [GitHub](https://github.com/dejurin/crypto-converter-widget)
-
-= ⭐️ Key features =
-* 🔑 No API key required for standard usage;
-* 📟 Gutenberg block, shortcode, and widget-area support;
-* 💵 Crypto, fiat, token, blockchain, and commodity conversion;
-* ₿ ≈2k crypto symbols plus fiat and commodity entries;
-* 💱 Works as an exchange-rate widget or interactive currency converter;
-* ⚙️ Settings for amount, base, quote, locale, decimals, tax/fee, and symbol display;
-* 🌗 Light, dark, and auto themes;
-* 🌈 Custom colors, CSS backgrounds, and gradients;
-* 🧩 Browser-native custom-element markup;
-* 🔐 SSL-ready and SEO-friendly;
-* 🆓 Free to use.
-
-== Usage ==
-= Gutenberg block =
-Add the "Crypto Converter ⚡ Widget" block to any post or page, then configure the converter from the block settings sidebar.
-
-= Shortcode =
-Use the shortcode anywhere shortcodes are supported:
-
-`[crypto-converter-widget base="BTC" quote="USD" amount="1"]`
-
-= Widget areas =
-Use the shortcode in a widget area or site-editor template part when you need the converter in a sidebar, footer, or reusable layout.
-
 == Installation ==
 
-📩 Feel free, write if you will have any questions: [Online support](https://wordpress.org/support/plugin/crypto-converter-widget/)
+1. In WordPress, go to Plugins → Add New Plugin and search for Crypto Converter Widget.
+2. Install and activate the plugin.
+3. Insert the block in the editor or generate a shortcode under Settings → ⚡ Crypto Converter.
 
-= From your WordPress dashboard =
-1. Visit "Plugins > Add New"
-2. Search for "Crypto Converter Widget"
-3. Activate "Crypto Converter Widget" from your Plugins page.
-4. Add the Gutenberg block, use the shortcode, or place it in a widget area.
+== Usage ==
 
-= From WordPress.org =
-1. Download "Crypto Converter Widget".
-2. Upload the "Crypto Converter Widget" directory to your "/wp-content/plugins/" directory, using your favorite method (ftp, sftp, scp, etc...).
-3. Activate "Crypto Converter Widget" from your Plugins page.
-4. Add the Gutenberg block, use the shortcode, or place it in a widget area.
+= Block editor =
+
+Insert the Crypto Converter ⚡ Widget block. Select it and open the block settings. Display starts with Bitcoin (BTC) and US dollars (USD). Search or scroll in From and To to choose a different pair. The amount, fee, formatting and appearance settings apply to this block.
+
+= Shortcode =
+
+Paste `[crypto-converter-widget base="BTC" quote="USD" amount="1"]` into a Shortcode block or another area that supports shortcodes.
+
+To convert ether to euros with up to four decimal places, use `[crypto-converter-widget base="ETH" quote="EUR" decimal="4"]`.
+
+= Choosing an asset =
+
+The generator adds `base-id` or `quote-id` only when the selected asset needs one. Keep these attributes when copying a shortcode. For example, `MNT` means the Mongolian tugrik and `CRYPTO-MNT` means Mantle.
 
 == Frequently Asked Questions ==
-= Do I need an API key? =
-No. Standard WordPress usage works without an API key.
 
-= How do I add the converter to a page? =
-Use the "Crypto Converter ⚡ Widget" Gutenberg block, or paste the shortcode into any shortcode-enabled area:
+= Can I keep my existing shortcodes and blocks? =
 
-`[crypto-converter-widget base="BTC" quote="USD" amount="1"]`
+Yes. The update does not rewrite saved posts. Open older posts in the editor and check any asset flagged for review. If a saved name cannot be identified, choose the correct asset before saving. Back up your site before upgrading, especially if you plan to return to a previous plugin version after editing blocks.
 
-= Can I use it without the Gutenberg block? =
-Yes. The shortcode works in posts, pages, classic editor content, widget areas, and site-editor template parts that support shortcodes.
+= Does every asset have a price and statistics? =
 
-= Which assets can I use? =
-Use symbol-based values such as `BTC`, `ETH`, `USD`, `EUR`, or `XAU`. The widget supports ≈2k crypto symbols plus fiat and commodity entries.
+No. The catalog lists assets you can select. A current quote depends on recent market data. Thinly traded assets may have no usable price. The widget leaves out unavailable statistics.
 
-= Can I customize the design? =
-Yes. You can use light, dark, or auto theme mode, rounded corners, border, shadow, custom background color, and CSS gradients.
+= Does every page load the full catalog? =
 
-= Can I control locale, decimals, and fees? =
-Yes. The widget supports locale-aware formatting, decimal precision, fiat symbol display, and an optional tax/fee percentage adjustment.
+Common pairs such as BTC/USD can start without it. Opening a picker loads the local catalog on demand. Some older codes without an ID may also need a local lookup.
 
-= How do I make a fixed-width converter? =
-Wrap the block or shortcode in a container with a fixed width. Keep the width at least 320px for a usable layout.
+= Can I disable streaming? =
 
-= Does the plugin do cryptojacking or mining? =
-No. The plugin renders a currency converter widget only.
+Turn off live updates or use `[crypto-converter-widget base="BTC" quote="USD" streaming="false"]`. The widget continues to refresh rates over HTTPS.
+
+= How do decimal places work? =
+
+Choose a maximum from 0 to 8. The result does not add trailing zeros. The widget preserves what visitors type while they edit the amount.
 
 = Where can I get support? =
-Use the official WordPress.org support forum: [Support](https://wordpress.org/support/plugin/crypto-converter-widget/)
 
-Tested locally with WordPress 7.1.5 and WordPress 7.2 Release Candidate 4.
+Visit the [WordPress support forum](https://wordpress.org/support/plugin/crypto-converter-widget/).
 
 == External services ==
 
-For supported crypto assets, the visitor's browser connects to Kraken's public spot WebSocket at `wss://ws.kraken.com/v2` to display price updates. Kraken receives the visitor's IP address and the subscribed market symbols. The amount stays in the browser. Use `[crypto-converter-widget streaming="false"]` to use HTTP pricing only. [Kraken terms](https://www.kraken.com/legal) and [privacy notice](https://www.kraken.com/legal/privacy).
+When you add a converter, the browser requests the market data needed to display rates. This also applies to live previews in the settings page and block editor. Providers receive the browser's IP address and normal connection metadata. The widget calculates conversions in the browser. It does not send entered amounts, fees, search terms or post content to these providers.
 
-The converter downloads a shared USD market snapshot from [CoinSpectrum](https://coin-spectrum.com/api/). When multiple projects share a ticker it also requests the relevant public asset slug. When statistics are enabled, the widget also loads available 24-hour history in the background. CoinSpectrum market data is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This plugin matches symbols and computes cross rates from that data.
-
-Fiat and metal rates come from [MoneyConvert](https://moneyconvert.net/). Icons are requested by filename from the project's @latest/assets/ directory on [jsDelivr](https://www.jsdelivr.com/terms/privacy-policy). These services receive the visitor's network address. The widget calculates the entered amount in the browser.
+* [CoinLore](https://www.coinlore.com/cryptocurrency-data-api) provides base cryptocurrency prices and available statistics. The browser sends numeric asset IDs to `https://api.coinlore.net/api/v2/ticker/` when it needs a quote and during refreshes. [Pricing methodology](https://www.coinlore.com/methodology) · [Terms](https://www.coinlore.com/terms-of-use) · [Privacy](https://www.coinlore.com/privacy-policy)
+* [Kraken](https://www.kraken.com/) provides live spot prices for supported markets. With streaming enabled, the browser subscribes to the selected market symbols at `wss://ws.kraken.com/v2`. If live data becomes stale, the widget uses current base prices when available. To disable streaming for a widget, set `streaming="false"`. [Terms](https://www.kraken.com/legal) · [Privacy](https://www.kraken.com/legal/privacy)
+* [MoneyConvert](https://moneyconvert.net/api/) delivers the fiat and precious metal rates. When the pair requires these rates, the browser requests a shared USD rate table from `https://cdn.moneyconvert.net/api/latest.json`. This request contains no selected currency codes. [Terms](https://moneyconvert.net/company/terms/) · [Privacy](https://moneyconvert.net/company/privacy-policy/)
 
 == Screenshots ==
 1. screenshot-1.gif - Animated converter preview in a compact layout.
@@ -117,6 +97,9 @@ Fiat and metal rates come from [MoneyConvert](https://moneyconvert.net/). Icons 
 8. screenshot-8.jpg - Example website integration.
 
 == Upgrade Notice ==
+
+= 3.4.0 =
+Restores base crypto rates and expands asset search. Check older blocks for assets that need a new selection. Keep generated IDs when copying shortcodes.
 
 = 3.3.6 =
 Adds live Kraken prices and automatic retries. Existing shortcodes and blocks continue to work.
@@ -137,6 +120,14 @@ Updated widget assets, Gutenberg block compatibility, attribution styling, metad
 🚀 Please update the widget as soon as possible to make it work properly;
 
 == Changelog ==
+
+= 3.4.0 =
+* Restore aggregated base prices and use fresh live prices for supported markets. Reject stale quotes.
+* Bundle the engine, icons and a searchable catalog of 14,980 assets. Distinguish assets that share a symbol.
+* Update the shortcode generator and block editor with icons, scrolling results and automatic IDs when needed.
+* Preserve existing block settings. Flag unresolved legacy names instead of silently substituting another asset.
+* Preserve typed amounts and cursor position during rate updates. Support up to eight decimal places without padding.
+* Refresh the bundled translations and document market data connections.
 
 = 3.3.6 =
 * Update the bundled widget to 3.3.6 with shared Kraken live prices for supported markets.
@@ -263,5 +254,5 @@ Updated widget assets, Gutenberg block compatibility, attribution styling, metad
 == 🍩 Donations ==
 ℹ️ Official website: [CO-W.io](https://co-w.io/) | [Github](https://github.com/dejurin/crypto-converter-widget)
 ❓ Feel free, write if you will have any questions: [Support](https://wordpress.org/support/plugin/crypto-converter-widget/)
-💰 Your might like it: [Cryptocurrency Price Widget](https://wordpress.org/plugins/cryptocurrency-price-widget/)
+💰 You might also like: [Cryptocurrency Price Widget](https://wordpress.org/plugins/cryptocurrency-price-widget/)
 💹 Source: [CurrencyRate.Today](https://currencyrate.today/)
