@@ -10,6 +10,8 @@ from urllib.parse import quote
 from assets_stats import ROOT, VERSION, read_catalog
 
 PAGE_SIZE = 1000
+WEBP = ROOT.parent / "asset-icons/webp"
+CDN = "https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/"
 
 
 def cell(value: str) -> str:
@@ -19,10 +21,24 @@ def cell(value: str) -> str:
     return " ".join(text.splitlines())
 
 
+def crypto_icons(data: dict) -> dict:
+    icons = {key: "assets/" + key for key in data["icons"]}
+    icons.update({key: "assets/" + name for key, name in data["iconOverrides"].items()})
+    # The legacy GOATS image is transparent. The widget shows an initial.
+    icons.pop("GOATS", None)
+    if not WEBP.is_dir():
+        raise FileNotFoundError("Check out co-w-io/asset-icons next to this repository")
+    files = {p.relative_to(WEBP).as_posix() for p in WEBP.glob("crypto/*/*.webp")}
+    for coin_id, key, *_ in data["crypto"]:
+        path = f"crypto/{coin_id % 10}/ccw-{coin_id}"
+        if path + ".webp" in files:
+            icons.setdefault(key, path)
+    return icons
+
+
 def pages(data: dict):
     rows = data["crypto"]
-    icons = {key: key for key in data["icons"]}
-    icons.update(data["iconOverrides"])
+    icons = crypto_icons(data)
     count = math.ceil(len(rows) / PAGE_SIZE)
     for page in range(1, count + 1):
         prefix = "./" if page == 1 else "../"
@@ -49,7 +65,7 @@ def pages(data: dict):
         ]
         for coin_id, key, name, *_ in rows[start:end]:
             icon = icons.get(key)
-            link = f"[PNG]({prefix}assets/{quote(icon, safe='')}.png)" if icon else ""
+            link = f"[WebP]({CDN}{quote(icon)}.webp)" if icon else ""
             lines.append(f"| {cell(key)} | {cell(name)} | {coin_id} | {link} |")
         lines.extend(["", " · ".join(nav), ""])
         yield path, "\n".join(lines)

@@ -1,6 +1,6 @@
-# Cryptocurrencies in 3.4.0
+# Cryptocurrencies in 3.4.1
 
-Entries 1–1,000 of 14,814 in the [release catalog](./dist/assets-3.4.0.json).
+Entries 1–1,000 of 14,814 in the [release catalog](./dist/assets-3.4.1.json).
 
 Use the widget code in the embed. The [generator](https://co-w.io/#assets) adds a CoinLore ID when required. Some assets have no active market.
 
@@ -8,1005 +8,1005 @@ Use the widget code in the embed. The [generator](https://co-w.io/#assets) adds 
 
 | Widget code | Name | CoinLore ID | Icon |
 | --- | --- | ---: | --- |
-| BTC | Bitcoin | 90 | [PNG](./assets/BTC.png) |
-| USDT | Tether | 518 | [PNG](./assets/USDT.png) |
-| ETH | Ethereum | 80 | [PNG](./assets/ETH.png) |
-| USDC | USDC | 33285 | [PNG](./assets/USDC.png) |
-| BNB | Binance Coin | 2710 | [PNG](./assets/BNB.png) |
-| XRP | XRP | 58 | [PNG](./assets/XRP.png) |
-| SOL | Solana | 48543 | [PNG](./assets/SOL.png) |
-| TRX | TRON | 2713 | [PNG](./assets/TRX.png) |
-| HYPE | Hyperliquid | 148109 | [PNG](./assets/HYPE.png) |
-| USDE | Ethena USDe | 158405 | [PNG](./assets/USDE.png) |
-| STETH | Staked Ether | 46971 | [PNG](./assets/STETH.png) |
-| ZEC | Zcash | 134 | [PNG](./assets/ZEC.png) |
-| DHN | Dohrnii | 70353 |  |
-| DOGE | Dogecoin | 2 | [PNG](./assets/DOGE.png) |
-| XMR | Monero | 28 | [PNG](./assets/XMR.png) |
-| WBTC | Wrapped Bitcoin | 33422 | [PNG](./assets/WBTC.png) |
-| WSTETH | Wrapped stETH | 65945 |  |
-| WBETH | Wrapped Beacon ETH | 96901 | [PNG](./assets/WBETH.png) |
-| WETH | WETH | 32610 |  |
-| LINK | Chainlink | 2751 | [PNG](./assets/LINK.png) |
-| ADA | Cardano | 257 | [PNG](./assets/ADA.png) |
-| XLM | Stellar | 89 | [PNG](./assets/XLM.png) |
-| BCH | Bitcoin Cash | 2321 | [PNG](./assets/BCH.png) |
-| LTC | Litecoin | 1 | [PNG](./assets/LTC.png) |
-| NEAR | NEAR Protocol | 48563 | [PNG](./assets/NEAR.png) |
-| UNI | Uniswap | 47305 | [PNG](./assets/UNI.png) |
-| AVAX | Avalanche | 44883 | [PNG](./assets/AVAX.png) |
+| BTC | Bitcoin | 90 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BTC.webp) |
+| USDT | Tether | 518 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/USDT.webp) |
+| ETH | Ethereum | 80 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ETH.webp) |
+| USDC | USDC | 33285 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/USDC.webp) |
+| BNB | Binance Coin | 2710 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BNB.webp) |
+| XRP | XRP | 58 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XRP.webp) |
+| SOL | Solana | 48543 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SOL.webp) |
+| TRX | TRON | 2713 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TRX.webp) |
+| HYPE | Hyperliquid | 148109 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HYPE.webp) |
+| USDE | Ethena USDe | 158405 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/USDE.webp) |
+| STETH | Staked Ether | 46971 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/STETH.webp) |
+| ZEC | Zcash | 134 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZEC.webp) |
+| DHN | Dohrnii | 70353 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-70353.webp) |
+| DOGE | Dogecoin | 2 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DOGE.webp) |
+| XMR | Monero | 28 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XMR.webp) |
+| WBTC | Wrapped Bitcoin | 33422 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WBTC.webp) |
+| WSTETH | Wrapped stETH | 65945 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-65945.webp) |
+| WBETH | Wrapped Beacon ETH | 96901 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WBETH.webp) |
+| WETH | WETH | 32610 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/0/ccw-32610.webp) |
+| LINK | Chainlink | 2751 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LINK.webp) |
+| ADA | Cardano | 257 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ADA.webp) |
+| XLM | Stellar | 89 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XLM.webp) |
+| BCH | Bitcoin Cash | 2321 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BCH.webp) |
+| LTC | Litecoin | 1 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LTC.webp) |
+| NEAR | NEAR Protocol | 48563 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NEAR.webp) |
+| UNI | Uniswap | 47305 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/UNI.webp) |
+| AVAX | Avalanche | 44883 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AVAX.webp) |
 | AETHUSDT | Aave Ethereum USDT | 186503 |  |
-| HBAR | Hedera Hashgraph | 48555 | [PNG](./assets/HBAR.png) |
-| SUI | Sui | 93845 | [PNG](./assets/SUI.png) |
-| SHIB | Shiba Inu | 45088 | [PNG](./assets/SHIB.png) |
-| OKB | OKB | 33531 | [PNG](./assets/OKB.png) |
-| BFUSD | BFUSD | 164809 | [PNG](./assets/BFUSD.png) |
-| JST | JUST | 44043 | [PNG](./assets/JST.png) |
-| PEPE | Pepe | 93841 | [PNG](./assets/PEPE.png) |
-| TAO | Bittensor | 121619 | [PNG](./assets/TAO.png) |
-| PYUSD | PayPal USD | 111357 | [PNG](./assets/PYUSD.png) |
-| XAUT | Tether Gold | 42855 | [PNG](./assets/XAUT.png) |
-| QNT | Quant | 33085 | [PNG](./assets/QNT.png) |
-| AAVE | Aave | 46018 | [PNG](./assets/AAVE.png) |
-| FDUSD | First Digital USD | 100423 | [PNG](./assets/FDUSD.png) |
-| PAXG | PAX Gold | 42227 | [PNG](./assets/PAXG.png) |
-| ALGO | Algorand | 34406 | [PNG](./assets/ALGO.png) |
-| JITOSOL | Jito Staked SOL | 80447 | [PNG](./assets/JITOSOL.png) |
-| BGB | Bitget Token | 67117 | [PNG](./assets/BGB.png) |
-| VVV | Venice Token | 148135 | [PNG](./assets/VVV.png) |
-| DOT | Polkadot | 45219 | [PNG](./assets/DOT.png) |
-| ICP | Internet Computer | 47311 |  |
-| RLUSD | Ripple USD | 146447 | [PNG](./assets/RLUSD.png) |
-| ETC | Ethereum Classic | 118 | [PNG](./assets/ETC.png) |
-| USDG | Global Dollar | 154209 | [PNG](./assets/USDG.png) |
-| ASTER | Aster | 165637 | [PNG](./assets/ASTER.png) |
-| ENA | Ethena | 126763 | [PNG](./assets/ENA.png) |
-| CRYPTO-MNT | Mantle | 121595 | [PNG](./assets/MANTLE.png) |
-| ONDO | Ondo | 121611 | [PNG](./assets/ONDO.png) |
-| KAS | Kaspa | 70485 | [PNG](./assets/KAS.png) |
-| WBNB | Wrapped BNB | 46722 |  |
-| USDD | USDD | 69801 | [PNG](./assets/USDD.png) |
-| ARB | Arbitrum | 93847 | [PNG](./assets/ARB.png) |
-| BDX | Beldex | 33389 | [PNG](./assets/BDX.png) |
-| RENDER | Render | 135601 | [PNG](./assets/RNDR.png) |
-| TUSD | TrueUSD | 32479 | [PNG](./assets/TUSD.png) |
-| CAKE | PancakeSwap | 45985 | [PNG](./assets/CAKE.png) |
-| INJ | Injective Protocol | 46183 | [PNG](./assets/INJ.png) |
-| MORPHO | Morpho | 161453 | [PNG](./assets/MORPHO.png) |
-| ATOM | Cosmos | 33830 | [PNG](./assets/ATOM.png) |
-| PI | Pi | 151099 | [PNG](./assets/PI.png) |
-| WLD | Worldcoin | 99329 | [PNG](./assets/WLD.png) |
-| METH | Mantle Staked Ether | 113497 | [PNG](./assets/METH.png) |
-| DASH | Dash | 8 | [PNG](./assets/DASH.png) |
-| STX | Stacks | 48569 | [PNG](./assets/STX.png) |
-| NEXO | Nexo | 32604 | [PNG](./assets/NEXO.png) |
-| VET | VeChain | 2741 | [PNG](./assets/VET.png) |
-| CRO | Crypto.com Chain | 33819 | [PNG](./assets/CRO.png) |
-| FLR | Flare | 84965 | [PNG](./assets/FLR.png) |
-| AERO | Aerodrome Finance | 122319 |  |
-| RAY | Raydium | 47371 | [PNG](./assets/RAY.png) |
-| BSV | Bitcoin SV | 33234 | [PNG](./assets/BSV.png) |
-| FIL | Filecoin | 32607 | [PNG](./assets/FIL.png) |
-| STABLE | Stable | 182907 | [PNG](./assets/STB.png) |
-| EURC | EURC | 111393 | [PNG](./assets/EURC.png) |
-| KCS | KuCoin Shares | 2750 | [PNG](./assets/KCS.png) |
-| DRV | Derive | 161497 | [PNG](./assets/DRV.png) |
-| PYTH | Pyth Network | 111347 | [PNG](./assets/PYTH.png) |
-| APT | Aptos | 111341 | [PNG](./assets/APT.png) |
-| SPX | SPX6900 | 136127 | [PNG](./assets/SPX.png) |
-| FET | Fetch.ai | 33718 | [PNG](./assets/FET.png) |
-| CBETH | Coinbase Wrapped Staked ETH | 86181 | [PNG](./assets/CBETH.png) |
-| CRYPTO-LUNC | Terra Classic | 48537 | [PNG](./assets/LUNC.png) |
-| PENGU | Pudgy Penguins | 151101 | [PNG](./assets/PENGU.png) |
-| XTZ | Tezos | 3682 | [PNG](./assets/XTZ.png) |
-| BEAM | Beam | 136107 | [PNG](./assets/BEAM.png) |
-| GNO | Gnosis | 167 | [PNG](./assets/GNO.png) |
-| TIA | Celestia | 136105 | [PNG](./assets/TIA.png) |
-| STRK | Starknet | 136109 | [PNG](./assets/STRK.png) |
-| SEI | Sei | 100427 | [PNG](./assets/SEI.png) |
-| ETHFI | ether.fi | 126771 | [PNG](./assets/ETHFI.png) |
-| CRV | Curve DAO Token | 48581 | [PNG](./assets/CRV.png) |
-| KAIA | Kaia | 141199 | [PNG](./assets/KAIA.png) |
-| NFT | APENFT | 62647 | [PNG](./assets/NFT.png) |
-| LDO | Lido DAO | 46981 | [PNG](./assets/LDO.png) |
-| VIRTUAL | Virtual Protocol | 127083 | [PNG](./assets/VIRTUAL.png) |
-| IMX | Immutable | 121593 | [PNG](./assets/IMX.png) |
-| TRUMP | OFFICIAL TRUMP | 148111 | [PNG](./assets/TRUMP.png) |
+| HBAR | Hedera Hashgraph | 48555 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HBAR.webp) |
+| SUI | Sui | 93845 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SUI.webp) |
+| SHIB | Shiba Inu | 45088 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SHIB.webp) |
+| OKB | OKB | 33531 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OKB.webp) |
+| BFUSD | BFUSD | 164809 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BFUSD.webp) |
+| JST | JUST | 44043 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/JST.webp) |
+| PEPE | Pepe | 93841 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PEPE.webp) |
+| TAO | Bittensor | 121619 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TAO.webp) |
+| PYUSD | PayPal USD | 111357 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PYUSD.webp) |
+| XAUT | Tether Gold | 42855 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XAUT.webp) |
+| QNT | Quant | 33085 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/QNT.webp) |
+| AAVE | Aave | 46018 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AAVE.webp) |
+| FDUSD | First Digital USD | 100423 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FDUSD.webp) |
+| PAXG | PAX Gold | 42227 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PAXG.webp) |
+| ALGO | Algorand | 34406 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALGO.webp) |
+| JITOSOL | Jito Staked SOL | 80447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/JITOSOL.webp) |
+| BGB | Bitget Token | 67117 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BGB.webp) |
+| VVV | Venice Token | 148135 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VVV.webp) |
+| DOT | Polkadot | 45219 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DOT.webp) |
+| ICP | Internet Computer | 47311 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-47311.webp) |
+| RLUSD | Ripple USD | 146447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RLUSD.webp) |
+| ETC | Ethereum Classic | 118 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ETC.webp) |
+| USDG | Global Dollar | 154209 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/USDG.webp) |
+| ASTER | Aster | 165637 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ASTER.webp) |
+| ENA | Ethena | 126763 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ENA.webp) |
+| CRYPTO-MNT | Mantle | 121595 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MANTLE.webp) |
+| ONDO | Ondo | 121611 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ONDO.webp) |
+| KAS | Kaspa | 70485 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KAS.webp) |
+| WBNB | Wrapped BNB | 46722 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/2/ccw-46722.webp) |
+| USDD | USDD | 69801 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/USDD.webp) |
+| ARB | Arbitrum | 93847 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ARB.webp) |
+| BDX | Beldex | 33389 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BDX.webp) |
+| RENDER | Render | 135601 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RNDR.webp) |
+| TUSD | TrueUSD | 32479 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TUSD.webp) |
+| CAKE | PancakeSwap | 45985 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CAKE.webp) |
+| INJ | Injective Protocol | 46183 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/INJ.webp) |
+| MORPHO | Morpho | 161453 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MORPHO.webp) |
+| ATOM | Cosmos | 33830 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ATOM.webp) |
+| PI | Pi | 151099 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PI.webp) |
+| WLD | Worldcoin | 99329 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WLD.webp) |
+| METH | Mantle Staked Ether | 113497 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/METH.webp) |
+| DASH | Dash | 8 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DASH.webp) |
+| STX | Stacks | 48569 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/STX.webp) |
+| NEXO | Nexo | 32604 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NEXO.webp) |
+| VET | VeChain | 2741 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VET.webp) |
+| CRO | Crypto.com Chain | 33819 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CRO.webp) |
+| FLR | Flare | 84965 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FLR.webp) |
+| AERO | Aerodrome Finance | 122319 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-122319.webp) |
+| RAY | Raydium | 47371 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RAY.webp) |
+| BSV | Bitcoin SV | 33234 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BSV.webp) |
+| FIL | Filecoin | 32607 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FIL.webp) |
+| STABLE | Stable | 182907 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/STB.webp) |
+| EURC | EURC | 111393 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EURC.webp) |
+| KCS | KuCoin Shares | 2750 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KCS.webp) |
+| DRV | Derive | 161497 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DRV.webp) |
+| PYTH | Pyth Network | 111347 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PYTH.webp) |
+| APT | Aptos | 111341 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/APT.webp) |
+| SPX | SPX6900 | 136127 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SPX.webp) |
+| FET | Fetch.ai | 33718 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FET.webp) |
+| CBETH | Coinbase Wrapped Staked ETH | 86181 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CBETH.webp) |
+| CRYPTO-LUNC | Terra Classic | 48537 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LUNC.webp) |
+| PENGU | Pudgy Penguins | 151101 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PENGU.webp) |
+| XTZ | Tezos | 3682 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XTZ.webp) |
+| BEAM | Beam | 136107 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BEAM.webp) |
+| GNO | Gnosis | 167 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GNO.webp) |
+| TIA | Celestia | 136105 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TIA.webp) |
+| STRK | Starknet | 136109 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/STRK.webp) |
+| SEI | Sei | 100427 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SEI.webp) |
+| ETHFI | ether.fi | 126771 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ETHFI.webp) |
+| CRV | Curve DAO Token | 48581 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CRV.webp) |
+| KAIA | Kaia | 141199 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KAIA.webp) |
+| NFT | APENFT | 62647 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NFT.webp) |
+| LDO | Lido DAO | 46981 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LDO.webp) |
+| VIRTUAL | Virtual Protocol | 127083 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VIRTUAL.webp) |
+| IMX | Immutable | 121593 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/IMX.webp) |
+| TRUMP | OFFICIAL TRUMP | 148111 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TRUMP.webp) |
 | GTBTC | GTBTC | 186535 |  |
-| WLFI | World Liberty Financial | 165635 | [PNG](./assets/WLFI.png) |
-| ZRO | LayerZero | 148123 | [PNG](./assets/ZRO.png) |
-| CFX | Conflux | 121599 |  |
-| DCR | Decred | 99 | [PNG](./assets/DCR.png) |
-| RUNE | THORChain | 36447 | [PNG](./assets/RUNE.png) |
-| BSOL | BlazeStake Staked SOL | 87251 |  |
-| PENDLE | Pendle | 48839 | [PNG](./assets/PENDLE.png) |
-| GRT | The Graph | 48561 | [PNG](./assets/GRT.png) |
-| OZO | Ozone Chain | 115409 | [PNG](./assets/OZO.png) |
-| BONK | Bonk | 82537 | [PNG](./assets/BONK.png) |
-| MX | MX Token | 36329 | [PNG](./assets/MX.png) |
-| CRYPTO-FLOKI | Floki Inu | 51947 | [PNG](./assets/FLOKI.png) |
-| GOMINING | Gomining | 131335 | [PNG](./assets/GOMINING.png) |
-| AUSD | AUSD | 136345 | [PNG](./assets/AUSD.png) |
-| ZBCN | Zebec Network | 126787 | [PNG](./assets/ZBCN.png) |
-| TEL | Telcoin | 32373 |  |
-| JASMY | JasmyCoin | 48039 | [PNG](./assets/JASMY.png) |
-| AR | Arweave | 42441 | [PNG](./assets/AR.png) |
-| CRVUSD | crvUSD | 99849 |  |
-| QRL | Quantum Resistant Ledger | 188 | [PNG](./assets/QRL.png) |
-| TRAC | OriginTrail | 32382 | [PNG](./assets/TRAC.png) |
-| CRYPTO-THETA | Theta Token | 32360 | [PNG](./assets/THETA.png) |
-| OP | Optimism | 70497 | [PNG](./assets/OP.png) |
-| ENS | Ethereum Name Service | 56821 | [PNG](./assets/ENS.png) |
-| COMP | Compound | 47304 | [PNG](./assets/COMP.png) |
-| IOTA | IOTA | 447 | [PNG](./assets/MIOTA.png) |
-| TIBBIR | Ribbita by Virtuals | 154243 |  |
-| WIF | dogwifhat | 121613 | [PNG](./assets/WIF.png) |
-| AKT | Akash Network | 46194 | [PNG](./assets/AKT.png) |
-| TWT | Trust Wallet Token | 44178 | [PNG](./assets/TWT.png) |
-| SHFL | Shuffle | 126809 |  |
-| CRYPTO-S | Sonic (prev. FTM) | 148191 | [PNG](./assets/S.png) |
-| MANA | Decentraland | 258 | [PNG](./assets/MANA.png) |
-| NEO | Neo | 133 | [PNG](./assets/NEO.png) |
-| DOLA | Dola USD Stablecoin | 48213 |  |
-| XCN | Onyxcoin | 148117 | [PNG](./assets/XCN.png) |
-| XEC | eCash | 51539 | [PNG](./assets/XEC.png) |
-| LBT | Law Blocks | 70775 |  |
-| BAT | Basic Attention Token | 184 | [PNG](./assets/BAT.png) |
-| AXS | Axie Infinity | 46575 | [PNG](./assets/AXS.png) |
+| WLFI | World Liberty Financial | 165635 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WLFI.webp) |
+| ZRO | LayerZero | 148123 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZRO.webp) |
+| CFX | Conflux | 121599 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-121599.webp) |
+| DCR | Decred | 99 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DCR.webp) |
+| RUNE | THORChain | 36447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RUNE.webp) |
+| BSOL | BlazeStake Staked SOL | 87251 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-87251.webp) |
+| PENDLE | Pendle | 48839 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PENDLE.webp) |
+| GRT | The Graph | 48561 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GRT.webp) |
+| OZO | Ozone Chain | 115409 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OZO.webp) |
+| BONK | Bonk | 82537 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BONK.webp) |
+| MX | MX Token | 36329 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MX.webp) |
+| CRYPTO-FLOKI | Floki Inu | 51947 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FLOKI.webp) |
+| GOMINING | Gomining | 131335 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GOMINING.webp) |
+| AUSD | AUSD | 136345 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AUSD.webp) |
+| ZBCN | Zebec Network | 126787 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZBCN.webp) |
+| TEL | Telcoin | 32373 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-32373.webp) |
+| JASMY | JasmyCoin | 48039 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/JASMY.webp) |
+| AR | Arweave | 42441 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AR.webp) |
+| CRVUSD | crvUSD | 99849 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-99849.webp) |
+| QRL | Quantum Resistant Ledger | 188 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/QRL.webp) |
+| TRAC | OriginTrail | 32382 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TRAC.webp) |
+| CRYPTO-THETA | Theta Token | 32360 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/THETA.webp) |
+| OP | Optimism | 70497 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OP.webp) |
+| ENS | Ethereum Name Service | 56821 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ENS.webp) |
+| COMP | Compound | 47304 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/COMP.webp) |
+| IOTA | IOTA | 447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MIOTA.webp) |
+| TIBBIR | Ribbita by Virtuals | 154243 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-154243.webp) |
+| WIF | dogwifhat | 121613 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WIF.webp) |
+| AKT | Akash Network | 46194 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AKT.webp) |
+| TWT | Trust Wallet Token | 44178 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TWT.webp) |
+| SHFL | Shuffle | 126809 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-126809.webp) |
+| CRYPTO-S | Sonic (prev. FTM) | 148191 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/S.webp) |
+| MANA | Decentraland | 258 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MANA.webp) |
+| NEO | Neo | 133 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NEO.webp) |
+| DOLA | Dola USD Stablecoin | 48213 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-48213.webp) |
+| XCN | Onyxcoin | 148117 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XCN.webp) |
+| XEC | eCash | 51539 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XEC.webp) |
+| LBT | Law Blocks | 70775 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-70775.webp) |
+| BAT | Basic Attention Token | 184 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BAT.webp) |
+| AXS | Axie Infinity | 46575 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AXS.webp) |
 | A | Vaulta | 161451 |  |
-| AWE | AWE | 158419 | [PNG](./assets/AWE.png) |
-| B | BUILDon | 158415 | [PNG](./assets/B.png) |
-| SYRUP | Maple Finance | 141535 | [PNG](./assets/SYRUP.png) |
-| CRYPTO-ICNT | Impossible Cloud Network | 161661 | [PNG](./assets/ICNT.png) |
-| SOSO | SoSoValue | 148215 | [PNG](./assets/SOSO.png) |
-| GLM | Golem | 46571 | [PNG](./assets/GLM.png) |
-| USDC.E | USD Coin Ethereum Bridged | 98667 |  |
-| BR | Bedrock | 161509 | [PNG](./assets/BR.png) |
-| PROM | Prometeus | 36439 | [PNG](./assets/PROM.png) |
-| GRASS | Grass | 141207 | [PNG](./assets/GRASS.png) |
-| SAND | The Sandbox | 45161 | [PNG](./assets/SAND.png) |
-| CVX | Convex Finance | 48829 | [PNG](./assets/CVX.png) |
-| GMX | GMX | 77735 | [PNG](./assets/GMX.png) |
-| SFP | SafePal | 47369 | [PNG](./assets/SFP.png) |
+| AWE | AWE | 158419 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AWE.webp) |
+| B | BUILDon | 158415 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/B.webp) |
+| SYRUP | Maple Finance | 141535 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SYRUP.webp) |
+| CRYPTO-ICNT | Impossible Cloud Network | 161661 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ICNT.webp) |
+| SOSO | SoSoValue | 148215 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SOSO.webp) |
+| GLM | Golem | 46571 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GLM.webp) |
+| USDC.E | USD Coin Ethereum Bridged | 98667 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-98667.webp) |
+| BR | Bedrock | 161509 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BR.webp) |
+| PROM | Prometeus | 36439 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PROM.webp) |
+| GRASS | Grass | 141207 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GRASS.webp) |
+| SAND | The Sandbox | 45161 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SAND.webp) |
+| CVX | Convex Finance | 48829 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CVX.webp) |
+| GMX | GMX | 77735 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GMX.webp) |
+| SFP | SafePal | 47369 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SFP.webp) |
 | OPEN | Open Platform | 32776 |  |
 | CL-3453 | Game.com | 3453 |  |
-| CHZ | Chiliz | 34391 | [PNG](./assets/CHZ.png) |
-| HEX | HEX | 42604 |  |
-| 1INCH | 1inch | 46966 | [PNG](./assets/1INCH.png) |
-| AIOZ | AIOZ Network | 48807 | [PNG](./assets/AIOZ.png) |
-| USDP | Pax Dollar | 64671 | [PNG](./assets/USDP.png) |
+| CHZ | Chiliz | 34391 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CHZ.webp) |
+| HEX | HEX | 42604 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/4/ccw-42604.webp) |
+| 1INCH | 1inch | 46966 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/1INCH.webp) |
+| AIOZ | AIOZ Network | 48807 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AIOZ.webp) |
+| USDP | Pax Dollar | 64671 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/USDP.webp) |
 | FIDD | Fidelity Digital Dollar | 182963 |  |
-| NPC | Non-Playable Coin | 122713 | [PNG](./assets/NPC.png) |
-| SLG | Land Of Conquest SLG | 71369 |  |
-| CKB | Nervos Network | 59971 | [PNG](./assets/CKB.png) |
-| DOG | Dog (Bitcoin) | 147537 | [PNG](./assets/DOG.png) |
-| APEPE | Ape and Pepe | 141445 | [PNG](./assets/APEPE.png) |
-| GEOD | GEODNET | 127565 | [PNG](./assets/GEOD.png) |
-| FARTCOIN | Fartcoin | 141213 | [PNG](./assets/FARTCOIN.png) |
+| NPC | Non-Playable Coin | 122713 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NPC.webp) |
+| SLG | Land Of Conquest SLG | 71369 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-71369.webp) |
+| CKB | Nervos Network | 59971 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CKB.webp) |
+| DOG | Dog (Bitcoin) | 147537 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DOG.webp) |
+| APEPE | Ape and Pepe | 141445 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/APEPE.webp) |
+| GEOD | GEODNET | 127565 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GEOD.webp) |
+| FARTCOIN | Fartcoin | 141213 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FARTCOIN.webp) |
 | SN51 | lium | 182969 |  |
-| RSR | Reserve Rights | 33878 | [PNG](./assets/RSR.png) |
-| QTUM | Qtum | 237 | [PNG](./assets/QTUM.png) |
-| AIAT | AI Analysis Token | 122421 |  |
-| JTO | Jito | 111351 | [PNG](./assets/JTO.png) |
-| ORCA | ORCA | 44909 | [PNG](./assets/ORCA.png) |
-| BUSD | Binance USD | 48591 | [PNG](./assets/BUSD.png) |
-| JELLYJELLY | Jelly-My-Jelly | 150199 | [PNG](./assets/JELLYJELLY.png) |
-| EURI | Eurite | 136129 | [PNG](./assets/EURI.png) |
-| QAI | QuantixAI | 127467 |  |
-| NMR | Numeraire | 202 | [PNG](./assets/NMR.png) |
-| STG | Stargate Finance | 65689 | [PNG](./assets/STG.png) |
-| ZRX | 0x | 2729 | [PNG](./assets/ZRX.png) |
-| ELG | Escoin Token | 47123 |  |
-| SUPER | SuperVerse | 120831 | [PNG](./assets/SUPER.png) |
-| RAIL | Railgun | 64731 | [PNG](./assets/RAIL.png) |
-| ZEN | Horizen | 186 | [PNG](./assets/ZEN.png) |
-| GAS | Gas | 2708 | [PNG](./assets/GAS.png) |
-| SKYAI | SKYAI | 151441 | [PNG](./assets/SKYAI.png) |
-| GUSD | Gemini Dollar | 33762 |  |
-| BANANAS31 | Banana For Scale | 141501 | [PNG](./assets/BANANAS31.png) |
-| CRYPTO-KMNO | Kamino Finance | 130985 | [PNG](./assets/KMNO.png) |
+| RSR | Reserve Rights | 33878 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RSR.webp) |
+| QTUM | Qtum | 237 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/QTUM.webp) |
+| AIAT | AI Analysis Token | 122421 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-122421.webp) |
+| JTO | Jito | 111351 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/JTO.webp) |
+| ORCA | ORCA | 44909 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ORCA.webp) |
+| BUSD | Binance USD | 48591 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BUSD.webp) |
+| JELLYJELLY | Jelly-My-Jelly | 150199 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/JELLYJELLY.webp) |
+| EURI | Eurite | 136129 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EURI.webp) |
+| QAI | QuantixAI | 127467 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-127467.webp) |
+| NMR | Numeraire | 202 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NMR.webp) |
+| STG | Stargate Finance | 65689 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/STG.webp) |
+| ZRX | 0x | 2729 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZRX.webp) |
+| ELG | Escoin Token | 47123 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-47123.webp) |
+| SUPER | SuperVerse | 120831 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SUPER.webp) |
+| RAIL | Railgun | 64731 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RAIL.webp) |
+| ZEN | Horizen | 186 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZEN.webp) |
+| GAS | Gas | 2708 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GAS.webp) |
+| SKYAI | SKYAI | 151441 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SKYAI.webp) |
+| GUSD | Gemini Dollar | 33762 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/2/ccw-33762.webp) |
+| BANANAS31 | Banana For Scale | 141501 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BANANAS31.webp) |
+| CRYPTO-KMNO | Kamino Finance | 130985 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KMNO.webp) |
 | AGT | Alaya Governance Token | 161507 |  |
-| HOT | Holo | 32686 | [PNG](./assets/HOT.png) |
-| CRYPTO-WEMIX | Wemix Token | 46642 | [PNG](./assets/WEMIX.png) |
-| CRYPTO-CHEEMS | Cheems (cheems.pet) | 147589 |  |
-| GALA | Gala | 45577 | [PNG](./assets/GALA.png) |
-| BAN | Comedian | 151129 | [PNG](./assets/BAN.png) |
-| DEXE | DeXe | 46273 | [PNG](./assets/DEXE.png) |
+| HOT | Holo | 32686 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HOT.webp) |
+| CRYPTO-WEMIX | Wemix Token | 46642 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WEMIX.webp) |
+| CRYPTO-CHEEMS | Cheems (cheems.pet) | 147589 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-147589.webp) |
+| GALA | Gala | 45577 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GALA.webp) |
+| BAN | Comedian | 151129 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BAN.webp) |
+| DEXE | DeXe | 46273 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DEXE.webp) |
 | KNTQ | Kinetiq | 182993 |  |
-| NILA | MindWaveDAO | 151483 |  |
-| ZK | zkSync | 136111 | [PNG](./assets/ZK.png) |
-| YFI | yearn.finance | 44710 | [PNG](./assets/YFI.png) |
+| NILA | MindWaveDAO | 151483 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-151483.webp) |
+| ZK | zkSync | 136111 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZK.webp) |
+| YFI | yearn.finance | 44710 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/YFI.webp) |
 | CRYPTO-ERN | Ethernity Chain | 47383 |  |
-| MINA | Mina Protocol | 62645 | [PNG](./assets/MINA.png) |
-| XDATA | Streamr XDATA | 64797 |  |
-| FTT | FTX Token | 48547 |  |
-| 2Z | DoubleZero | 165639 | [PNG](./assets/2Z.png) |
+| MINA | Mina Protocol | 62645 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MINA.webp) |
+| XDATA | Streamr XDATA | 64797 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-64797.webp) |
+| FTT | FTX Token | 48547 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-48547.webp) |
+| 2Z | DoubleZero | 165639 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/2Z.webp) |
 | CL-2765 | Streamr DATAcoin | 2765 |  |
-| COW | CoW Protocol | 147565 | [PNG](./assets/COW.png) |
-| ORDI | Ordinals | 97137 | [PNG](./assets/ORDI.png) |
-| TFUEL | Theta Fuel | 33768 | [PNG](./assets/TFUEL.png) |
-| DGB | Digibyte | 43 | [PNG](./assets/DGB.png) |
-| DYDX | dYdX | 54377 | [PNG](./assets/DYDX.png) |
-| AB | AB | 165041 | [PNG](./assets/AB.png) |
-| OMI | ECOMI | 36332 | [PNG](./assets/OMI.png) |
-| ULTIMA | Ultima | 111369 | [PNG](./assets/ULTIMA.png) |
-| LUSD | Liquity USD | 48711 |  |
-| CRYPTO-SNX | Synthetix Network | 33723 | [PNG](./assets/SNX.png) |
-| UNP | Unipoly | 113581 | [PNG](./assets/UNP.png) |
-| XPR | Proton | 44102 | [PNG](./assets/XPR.png) |
-| MELANIA | Official Melania Meme | 151103 | [PNG](./assets/MELANIA.png) |
-| VELO | Velo | 45544 | [PNG](./assets/VELO.png) |
-| APE | APEcoin | 45930 | [PNG](./assets/APE.png) |
+| COW | CoW Protocol | 147565 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/COW.webp) |
+| ORDI | Ordinals | 97137 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ORDI.webp) |
+| TFUEL | Theta Fuel | 33768 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TFUEL.webp) |
+| DGB | Digibyte | 43 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DGB.webp) |
+| DYDX | dYdX | 54377 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DYDX.webp) |
+| AB | AB | 165041 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AB.webp) |
+| OMI | ECOMI | 36332 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OMI.webp) |
+| ULTIMA | Ultima | 111369 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ULTIMA.webp) |
+| LUSD | Liquity USD | 48711 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-48711.webp) |
+| CRYPTO-SNX | Synthetix Network | 33723 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SNX.webp) |
+| UNP | Unipoly | 113581 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/UNP.webp) |
+| XPR | Proton | 44102 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XPR.webp) |
+| MELANIA | Official Melania Meme | 151103 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MELANIA.webp) |
+| VELO | Velo | 45544 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VELO.webp) |
+| APE | APEcoin | 45930 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/APE.webp) |
 | CRYPTO-SRX | StorX Network | 147755 |  |
-| SAFE | Safe | 161455 | [PNG](./assets/SAFE.png) |
-| MPLX | Metaplex | 79709 | [PNG](./assets/MPLX.png) |
-| XVS | Venus | 46184 | [PNG](./assets/XVS.png) |
-| LPT | Livepeer | 33433 | [PNG](./assets/LPT.png) |
-| KSM | Kusama | 42277 | [PNG](./assets/KSM.png) |
-| CFG | Centrifuge | 49753 | [PNG](./assets/CFG.png) |
-| CRYPTO-DEEP | DeepBook Protocol | 141221 |  |
-| HNT | Helium | 120827 | [PNG](./assets/HNT.png) |
-| TRB | Tellor | 64789 | [PNG](./assets/TRB.png) |
-| ATH | Aethir | 148129 | [PNG](./assets/ATH.png) |
-| W | Wormhole | 126765 | [PNG](./assets/W.png) |
-| VTHO | VeThor Token | 33157 |  |
-| QUBIC | QUBIC | 122163 | [PNG](./assets/QUBIC.png) |
-| DODO | DODO | 45886 | [PNG](./assets/DODO.png) |
-| CRYPTO-KUB | Bitkub Coin | 64677 |  |
-| XYO | XYO Network | 32762 | [PNG](./assets/XYO.png) |
-| IOTX | IoTeX | 32719 | [PNG](./assets/IOTX.png) |
-| ENJ | Enjin Coin | 2581 | [PNG](./assets/ENJ.png) |
-| CRYPTO-XNO | Nano | 2835 | [PNG](./assets/NANO.png) |
-| GOHOME | GOHOME | 150927 | [PNG](./assets/GOHOME.png) |
-| ASTR | Astar | 62661 | [PNG](./assets/ASTR.png) |
+| SAFE | Safe | 161455 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SAFE.webp) |
+| MPLX | Metaplex | 79709 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MPLX.webp) |
+| XVS | Venus | 46184 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XVS.webp) |
+| LPT | Livepeer | 33433 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LPT.webp) |
+| KSM | Kusama | 42277 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KSM.webp) |
+| CFG | Centrifuge | 49753 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CFG.webp) |
+| CRYPTO-DEEP | DeepBook Protocol | 141221 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-141221.webp) |
+| HNT | Helium | 120827 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HNT.webp) |
+| TRB | Tellor | 64789 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TRB.webp) |
+| ATH | Aethir | 148129 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ATH.webp) |
+| W | Wormhole | 126765 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/W.webp) |
+| VTHO | VeThor Token | 33157 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-33157.webp) |
+| QUBIC | QUBIC | 122163 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/QUBIC.webp) |
+| DODO | DODO | 45886 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DODO.webp) |
+| CRYPTO-KUB | Bitkub Coin | 64677 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-64677.webp) |
+| XYO | XYO Network | 32762 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XYO.webp) |
+| IOTX | IoTeX | 32719 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/IOTX.webp) |
+| ENJ | Enjin Coin | 2581 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ENJ.webp) |
+| CRYPTO-XNO | Nano | 2835 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NANO.webp) |
+| GOHOME | GOHOME | 150927 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GOHOME.webp) |
+| ASTR | Astar | 62661 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ASTR.webp) |
 | BIM | BIM | 112445 |  |
-| REQ | Request Network | 2792 | [PNG](./assets/REQ.png) |
-| DBR | deBridge | 141465 | [PNG](./assets/DBR.png) |
-| ARK | Ark | 149 | [PNG](./assets/ARK.png) |
-| ARKM | Arkham | 100449 | [PNG](./assets/ARKM.png) |
-| ELF | aelf | 32226 | [PNG](./assets/ELF.png) |
-| BOME | BOOK OF MEME | 126767 | [PNG](./assets/BOME.png) |
-| SC | Siacoin | 183 | [PNG](./assets/SC.png) |
-| CELO | Celo | 44425 | [PNG](./assets/CELO.png) |
-| CTC | Creditcoin | 121637 | [PNG](./assets/CTC.png) |
-| ACH | Alchemy Pay | 64721 |  |
-| ONT | Ontology | 32331 | [PNG](./assets/ONT.png) |
-| DEP | DEAPCOIN | 44086 | [PNG](./assets/DEP.png) |
-| UQC | Uquid Coin | 32450 | [PNG](./assets/UQC.png) |
-| XVG | Verge | 102 | [PNG](./assets/XVG.png) |
-| TOSHI | Toshi | 111431 | [PNG](./assets/TOSHI.png) |
-| MUBARAK | Mubarak | 151139 | [PNG](./assets/MUBARAK.png) |
-| INIT | Initia | 151117 | [PNG](./assets/INIT.png) |
-| AXL | Axelar | 99333 | [PNG](./assets/AXL.png) |
-| LINEA | Linea | 165043 | [PNG](./assets/LINEA.png) |
-| ARC | AI Rig Complex | 147535 | [PNG](./assets/ARC.png) |
-| POLYX | Polymesh | 70719 | [PNG](./assets/POLYX.png) |
-| ACX | Across Protocol | 121731 | [PNG](./assets/ACX.png) |
-| MERL | Merlin Chain | 126957 | [PNG](./assets/MERL.png) |
-| QANX | QANplatform | 122385 | [PNG](./assets/QANX.png) |
+| REQ | Request Network | 2792 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/REQ.webp) |
+| DBR | deBridge | 141465 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DBR.webp) |
+| ARK | Ark | 149 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ARK.webp) |
+| ARKM | Arkham | 100449 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ARKM.webp) |
+| ELF | aelf | 32226 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ELF.webp) |
+| BOME | BOOK OF MEME | 126767 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BOME.webp) |
+| SC | Siacoin | 183 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SC.webp) |
+| CELO | Celo | 44425 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CELO.webp) |
+| CTC | Creditcoin | 121637 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CTC.webp) |
+| ACH | Alchemy Pay | 64721 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-64721.webp) |
+| ONT | Ontology | 32331 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ONT.webp) |
+| DEP | DEAPCOIN | 44086 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DEP.webp) |
+| UQC | Uquid Coin | 32450 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/UQC.webp) |
+| XVG | Verge | 102 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XVG.webp) |
+| TOSHI | Toshi | 111431 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TOSHI.webp) |
+| MUBARAK | Mubarak | 151139 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MUBARAK.webp) |
+| INIT | Initia | 151117 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/INIT.webp) |
+| AXL | Axelar | 99333 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AXL.webp) |
+| LINEA | Linea | 165043 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LINEA.webp) |
+| ARC | AI Rig Complex | 147535 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ARC.webp) |
+| POLYX | Polymesh | 70719 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/POLYX.webp) |
+| ACX | Across Protocol | 121731 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ACX.webp) |
+| MERL | Merlin Chain | 126957 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MERL.webp) |
+| QANX | QANplatform | 122385 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/QANX.webp) |
 | VAM | Vitalum | 182979 |  |
-| BRETT | Brett | 126779 | [PNG](./assets/BRETT.png) |
-| KAVA | Kava | 64675 | [PNG](./assets/KAVA.png) |
-| ROSE | Oasis Network | 46572 | [PNG](./assets/ROSE.png) |
-| SOMI | Somnia | 165047 | [PNG](./assets/SOMI.png) |
-| KAITO | KAITO | 150885 | [PNG](./assets/KAITO.png) |
-| ZANO | Zano | 34795 | [PNG](./assets/ZANO.png) |
+| BRETT | Brett | 126779 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BRETT.webp) |
+| KAVA | Kava | 64675 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KAVA.webp) |
+| ROSE | Oasis Network | 46572 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ROSE.webp) |
+| SOMI | Somnia | 165047 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SOMI.webp) |
+| KAITO | KAITO | 150885 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KAITO.webp) |
+| ZANO | Zano | 34795 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZANO.webp) |
 | ELSA | HeyElsa | 183055 |  |
-| CRYPTO-EGLD | Elrond eGold | 45467 | [PNG](./assets/EGLD.png) |
-| DUSK | Dusk Network | 36449 | [PNG](./assets/DUSK.png) |
-| SUSHI | Sushi | 45228 | [PNG](./assets/SUSHI.png) |
-| RLC | iExec RLC | 166 | [PNG](./assets/RLC.png) |
-| PCI | Pay Coin | 41314 |  |
-| LSK | Lisk | 108 | [PNG](./assets/LSK.png) |
-| MAGIC | Magic | 64737 | [PNG](./assets/MAGIC.png) |
+| CRYPTO-EGLD | Elrond eGold | 45467 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EGLD.webp) |
+| DUSK | Dusk Network | 36449 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DUSK.webp) |
+| SUSHI | Sushi | 45228 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SUSHI.webp) |
+| RLC | iExec RLC | 166 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RLC.webp) |
+| PCI | Pay Coin | 41314 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/4/ccw-41314.webp) |
+| LSK | Lisk | 108 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LSK.webp) |
+| MAGIC | Magic | 64737 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MAGIC.webp) |
 | SPK | Spark | 161469 |  |
-| SNEK | Snek | 94287 | [PNG](./assets/SNEK.png) |
+| SNEK | Snek | 94287 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SNEK.webp) |
 | IDOL | MEET48 | 158461 |  |
-| LCX | LCX | 42605 | [PNG](./assets/LCX.png) |
-| PEAQ | peaq | 141453 | [PNG](./assets/PEAQ.png) |
-| RPL | Rocket Pool | 33213 | [PNG](./assets/RPL.png) |
-| CRYPTO-MOODENG | Moo Deng (moodengsol.com) | 136125 | [PNG](./assets/MOODENG.png) |
-| MASK | Mask Network | 47375 | [PNG](./assets/MASK.png) |
-| POWR | Power Ledger | 269 | [PNG](./assets/POWR.png) |
-| SSV | SSV Network | 56145 | [PNG](./assets/SSV.png) |
-| SNT | Status Network Token | 207 | [PNG](./assets/SNT.png) |
-| CRYPTO-G | Gravity | 147551 | [PNG](./assets/G.png) |
-| HSK | HashKey Platform Token | 141451 | [PNG](./assets/HSK.png) |
-| NOT | Notcoin | 130947 | [PNG](./assets/NOT.png) |
-| MEW | cat in a dogs world | 126769 | [PNG](./assets/MEW.png) |
-| POPCAT | Popcat | 122333 | [PNG](./assets/POPCAT.png) |
-| ZEREBRO | Zerebro | 141211 | [PNG](./assets/ZEREBRO.png) |
-| USDTE | Tether Avalanche Bridged (USDT.e) | 72385 |  |
-| XAN | Anoma | 165643 | [PNG](./assets/XAN.png) |
-| MOG | Mog Coin | 111457 | [PNG](./assets/MOG.png) |
-| MMUI | MetaMUI | 51751 |  |
-| EIGEN | EigenLayer | 141205 | [PNG](./assets/EIGEN.png) |
-| ORBS | Orbs | 33824 | [PNG](./assets/ORBS.png) |
-| PLUME | Plume | 147099 | [PNG](./assets/PLUME.png) |
+| LCX | LCX | 42605 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LCX.webp) |
+| PEAQ | peaq | 141453 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PEAQ.webp) |
+| RPL | Rocket Pool | 33213 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RPL.webp) |
+| CRYPTO-MOODENG | Moo Deng (moodengsol.com) | 136125 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MOODENG.webp) |
+| MASK | Mask Network | 47375 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MASK.webp) |
+| POWR | Power Ledger | 269 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/POWR.webp) |
+| SSV | SSV Network | 56145 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SSV.webp) |
+| SNT | Status Network Token | 207 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SNT.webp) |
+| CRYPTO-G | Gravity | 147551 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/G.webp) |
+| HSK | HashKey Platform Token | 141451 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HSK.webp) |
+| NOT | Notcoin | 130947 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NOT.webp) |
+| MEW | cat in a dogs world | 126769 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MEW.webp) |
+| POPCAT | Popcat | 122333 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/POPCAT.webp) |
+| ZEREBRO | Zerebro | 141211 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZEREBRO.webp) |
+| USDTE | Tether Avalanche Bridged (USDT.e) | 72385 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-72385.webp) |
+| XAN | Anoma | 165643 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XAN.webp) |
+| MOG | Mog Coin | 111457 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MOG.webp) |
+| MMUI | MetaMUI | 51751 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-51751.webp) |
+| EIGEN | EigenLayer | 141205 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EIGEN.webp) |
+| ORBS | Orbs | 33824 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ORBS.webp) |
+| PLUME | Plume | 147099 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PLUME.webp) |
 | NOCK | Nockchain | 183031 |  |
-| BNT | Bancor | 200 | [PNG](./assets/BNT.png) |
-| RED | RedStone | 151113 | [PNG](./assets/RED.png) |
-| NXPC | NEXPACE | 158407 | [PNG](./assets/NXPC.png) |
-| ONG | Ontology Gas | 33540 | [PNG](./assets/ONGAS.png) |
-| WKC | Wiki Cat | 70961 | [PNG](./assets/WKC.png) |
-| PEOPLE | ConstitutionDAO | 59005 | [PNG](./assets/PEOPLE.png) |
-| STEEM | STEEM | 106 | [PNG](./assets/STEEM.png) |
-| CRYPTO-RON | Ronin | 64703 | [PNG](./assets/RONIN.png) |
-| CSPR | Casper Network | 48703 | [PNG](./assets/CSPR.png) |
-| BORA | BORA | 33430 | [PNG](./assets/BORA.png) |
-| IP | Story | 150883 |  |
-| BAND | Band Protocol | 42222 | [PNG](./assets/BAND.png) |
+| BNT | Bancor | 200 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BNT.webp) |
+| RED | RedStone | 151113 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RED.webp) |
+| NXPC | NEXPACE | 158407 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NXPC.webp) |
+| ONG | Ontology Gas | 33540 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ONGAS.webp) |
+| WKC | Wiki Cat | 70961 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WKC.webp) |
+| PEOPLE | ConstitutionDAO | 59005 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PEOPLE.webp) |
+| STEEM | STEEM | 106 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/STEEM.webp) |
+| CRYPTO-RON | Ronin | 64703 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RONIN.webp) |
+| CSPR | Casper Network | 48703 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CSPR.webp) |
+| BORA | BORA | 33430 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BORA.webp) |
+| IP | Story | 150883 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-150883.webp) |
+| BAND | Band Protocol | 42222 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BAND.webp) |
 | NEET | Not in Employment, Education, or Training | 154319 |  |
-| CCD | Concordium | 63431 | [PNG](./assets/CCD.png) |
-| PRO | Propy | 3014 | [PNG](./assets/PRO.png) |
-| VANA | Vana | 148195 | [PNG](./assets/VANA.png) |
-| LISTA | Lista DAO | 131333 | [PNG](./assets/LISTA.png) |
-| TA | Trusta.AI | 161879 | [PNG](./assets/TA.png) |
-| PROVE | Succinct | 161839 | [PNG](./assets/PROVE.png) |
-| MVL | MVL | 147613 | [PNG](./assets/MVL.png) |
-| BIO | Bio Protocol | 147523 | [PNG](./assets/BIO.png) |
-| CRYPTO-PHA | Phala Network | 45613 | [PNG](./assets/PHA.png) |
-| UMA | UMA | 44040 | [PNG](./assets/UMA.png) |
-| EDU | Open Campus | 147563 | [PNG](./assets/EDU.png) |
-| FLOW | Flow | 48589 | [PNG](./assets/FLOW.png) |
-| BFC | Bifrost | 64723 | [PNG](./assets/BFC.png) |
-| ILV | Illuvium | 48761 | [PNG](./assets/ILV.png) |
-| GPS | GoPlus Security | 147103 | [PNG](./assets/GPS.png) |
-| ABT | Arcblock | 32350 | [PNG](./assets/ABT.png) |
-| ARDR | Ardor | 131 | [PNG](./assets/ARDR.png) |
-| B2 | BSquared Network | 151147 | [PNG](./assets/B2.png) |
-| SWFTC | SwftCoin | 32402 | [PNG](./assets/SWFTC.png) |
-| XT | XT.com Token | 41756 | [PNG](./assets/XT.png) |
-| CGO | Comtech Gold | 70365 | [PNG](./assets/CGO.png) |
-| WTAO | Wrapped TAO | 100025 |  |
-| SHX | Stronghold Token | 33401 | [PNG](./assets/SHX.png) |
-| RIF | RIF Token | 33764 | [PNG](./assets/RIF.png) |
-| PUNDIX | Pundi X (New) | 76581 |  |
-| ALCH | Alchemist AI | 146443 | [PNG](./assets/ALCH.png) |
-| ETN | Electroneum | 2623 | [PNG](./assets/ETN.png) |
-| OSMO | Osmosis | 64669 | [PNG](./assets/OSMO.png) |
-| BGSC | BugsCoin | 146517 | [PNG](./assets/BGSC.png) |
-| ARARA | Araracoin | 154321 |  |
-| KNC | Kyber Network | 2515 |  |
+| CCD | Concordium | 63431 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CCD.webp) |
+| PRO | Propy | 3014 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PRO.webp) |
+| VANA | Vana | 148195 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VANA.webp) |
+| LISTA | Lista DAO | 131333 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LISTA.webp) |
+| TA | Trusta.AI | 161879 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TA.webp) |
+| PROVE | Succinct | 161839 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PROVE.webp) |
+| MVL | MVL | 147613 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MVL.webp) |
+| BIO | Bio Protocol | 147523 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BIO.webp) |
+| CRYPTO-PHA | Phala Network | 45613 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PHA.webp) |
+| UMA | UMA | 44040 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/UMA.webp) |
+| EDU | Open Campus | 147563 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EDU.webp) |
+| FLOW | Flow | 48589 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FLOW.webp) |
+| BFC | Bifrost | 64723 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BFC.webp) |
+| ILV | Illuvium | 48761 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ILV.webp) |
+| GPS | GoPlus Security | 147103 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GPS.webp) |
+| ABT | Arcblock | 32350 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ABT.webp) |
+| ARDR | Ardor | 131 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ARDR.webp) |
+| B2 | BSquared Network | 151147 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/B2.webp) |
+| SWFTC | SwftCoin | 32402 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SWFTC.webp) |
+| XT | XT.com Token | 41756 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XT.webp) |
+| CGO | Comtech Gold | 70365 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CGO.webp) |
+| WTAO | Wrapped TAO | 100025 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-100025.webp) |
+| SHX | Stronghold Token | 33401 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SHX.webp) |
+| RIF | RIF Token | 33764 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RIF.webp) |
+| PUNDIX | Pundi X (New) | 76581 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-76581.webp) |
+| ALCH | Alchemist AI | 146443 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALCH.webp) |
+| ETN | Electroneum | 2623 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ETN.webp) |
+| OSMO | Osmosis | 64669 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OSMO.webp) |
+| BGSC | BugsCoin | 146517 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BGSC.webp) |
+| ARARA | Araracoin | 154321 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-154321.webp) |
+| KNC | Kyber Network | 2515 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-2515.webp) |
 | GIGGLE | Giggle Fund | 165651 |  |
-| RIVER | River | 165659 | [PNG](./assets/RIVER.png) |
+| RIVER | River | 165659 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RIVER.webp) |
 | COLLECT | Collect on Fanable | 183043 |  |
-| MOCA | Moca Network | 136329 | [PNG](./assets/MOCA.png) |
-| JETT | JETT CRYPTO | 154287 |  |
-| SIREN | siren | 150891 | [PNG](./assets/SIREN.png) |
+| MOCA | Moca Network | 136329 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MOCA.webp) |
+| JETT | JETT CRYPTO | 154287 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-154287.webp) |
+| SIREN | siren | 150891 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SIREN.webp) |
 | FB | Fractal Bitcoin | 147893 |  |
-| 0G | 0G | 165641 | [PNG](./assets/0G.png) |
-| BDCA | BitDCA | 151093 | [PNG](./assets/BDCA.png) |
-| BARD | Lombard | 165647 | [PNG](./assets/BARD.png) |
-| FLUX | Flux | 121617 | [PNG](./assets/FLUX.png) |
-| MTL | Metal | 219 | [PNG](./assets/MTL.png) |
-| CRYPTO-NEIRO | Neiro (First Neiro On Ethereum) | 147547 | [PNG](./assets/NEIRO.png) |
-| QKA | Qkacoin | 165435 | [PNG](./assets/QKA.png) |
-| CTSI | Cartesi | 44041 | [PNG](./assets/CTSI.png) |
-| KTA | Keeta | 151499 | [PNG](./assets/KTA.png) |
-| ALT | Altlayer | 121607 | [PNG](./assets/ALT.png) |
+| 0G | 0G | 165641 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/0G.webp) |
+| BDCA | BitDCA | 151093 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BDCA.webp) |
+| BARD | Lombard | 165647 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BARD.webp) |
+| FLUX | Flux | 121617 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FLUX.webp) |
+| MTL | Metal | 219 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MTL.webp) |
+| CRYPTO-NEIRO | Neiro (First Neiro On Ethereum) | 147547 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NEIRO.webp) |
+| QKA | Qkacoin | 165435 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/QKA.webp) |
+| CTSI | Cartesi | 44041 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CTSI.webp) |
+| KTA | Keeta | 151499 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KTA.webp) |
+| ALT | Altlayer | 121607 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALT.webp) |
 | VR | Victoria VR | 59537 |  |
-| EUL | Euler | 89363 | [PNG](./assets/EUL.png) |
-| PNUT | Peanut the Squirrel | 141201 | [PNG](./assets/PNUT.png) |
-| IOST | IOStoken | 32229 | [PNG](./assets/IOST.png) |
-| CRYPTO-REKT | Rekt (rektcoin.com) | 147711 | [PNG](./assets/REKT.png) |
-| HIVE | Hive | 59969 | [PNG](./assets/HIVE.png) |
-| NYM | Nym | 69001 |  |
-| IO | io.net | 136011 | [PNG](./assets/IO.png) |
-| STRX | StrikeX | 64905 |  |
-| SYN | Synapse | 64679 | [PNG](./assets/SYN.png) |
-| XYM | Symbol | 49729 | [PNG](./assets/XYM.png) |
-| HEZ | Hermez Network Token | 46270 |  |
-| ETHW | EthereumPoW | 77733 | [PNG](./assets/ETHW.png) |
-| NOS | Nosana | 122151 | [PNG](./assets/NOS.png) |
-| CRYPTO-SKL | SKALE Network | 46568 | [PNG](./assets/SKL.png) |
-| AVNT | Avantis | 165045 | [PNG](./assets/AVNT.png) |
-| XCH | Chia | 120837 | [PNG](./assets/XCH.png) |
-| APFC | APF coin | 111509 |  |
-| WAXP | WAX | 32238 |  |
-| ZIL | Zilliqa | 32334 | [PNG](./assets/ZIL.png) |
-| GMT | GMT | 121609 | [PNG](./assets/GMT.png) |
-| COTI | COTI | 33874 | [PNG](./assets/COTI.png) |
-| CBK | Cobak Token | 60113 | [PNG](./assets/CBK.png) |
-| TORN | Tornado Cash | 47401 |  |
-| KLED | Kled AI | 165489 |  |
-| HIFI | Hifi Finance | 121675 |  |
-| CPOOL | Clearpool | 56837 | [PNG](./assets/CPOOL.png) |
-| AEVO | Aevo | 33319 | [PNG](./assets/AEVO.png) |
-| ERG | Ergo | 121655 | [PNG](./assets/ERG.png) |
-| SQUIDGROW | SquidGrow | 71425 |  |
-| NMD | Nexusmind | 127769 |  |
+| EUL | Euler | 89363 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EUL.webp) |
+| PNUT | Peanut the Squirrel | 141201 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PNUT.webp) |
+| IOST | IOStoken | 32229 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/IOST.webp) |
+| CRYPTO-REKT | Rekt (rektcoin.com) | 147711 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/REKT.webp) |
+| HIVE | Hive | 59969 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HIVE.webp) |
+| NYM | Nym | 69001 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-69001.webp) |
+| IO | io.net | 136011 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/IO.webp) |
+| STRX | StrikeX | 64905 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-64905.webp) |
+| SYN | Synapse | 64679 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SYN.webp) |
+| XYM | Symbol | 49729 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XYM.webp) |
+| HEZ | Hermez Network Token | 46270 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/0/ccw-46270.webp) |
+| ETHW | EthereumPoW | 77733 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ETHW.webp) |
+| NOS | Nosana | 122151 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NOS.webp) |
+| CRYPTO-SKL | SKALE Network | 46568 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SKL.webp) |
+| AVNT | Avantis | 165045 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AVNT.webp) |
+| XCH | Chia | 120837 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XCH.webp) |
+| APFC | APF coin | 111509 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-111509.webp) |
+| WAXP | WAX | 32238 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/8/ccw-32238.webp) |
+| ZIL | Zilliqa | 32334 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZIL.webp) |
+| GMT | GMT | 121609 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GMT.webp) |
+| COTI | COTI | 33874 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/COTI.webp) |
+| CBK | Cobak Token | 60113 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CBK.webp) |
+| TORN | Tornado Cash | 47401 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-47401.webp) |
+| KLED | Kled AI | 165489 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-165489.webp) |
+| HIFI | Hifi Finance | 121675 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-121675.webp) |
+| CPOOL | Clearpool | 56837 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CPOOL.webp) |
+| AEVO | Aevo | 33319 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AEVO.webp) |
+| ERG | Ergo | 121655 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ERG.webp) |
+| SQUIDGROW | SquidGrow | 71425 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-71425.webp) |
+| NMD | Nexusmind | 127769 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-127769.webp) |
 | MAP | Marcopolo | 42744 |  |
-| CRYPTO-AVA | Travala | 32817 |  |
-| AUCTION | Bounce | 64759 | [PNG](./assets/AUCTION.png) |
-| SATS | SATS (Ordinals) | 122091 | [PNG](./assets/SATS.png) |
-| 1000SATS | SATS | 115653 |  |
-| API3 | API3 | 46577 | [PNG](./assets/API3.png) |
-| SLP | Smooth Love Potion | 147603 | [PNG](./assets/SLP.png) |
-| MANTA | Manta Network | 121603 | [PNG](./assets/MANTA.png) |
-| USUAL | Usual | 141225 | [PNG](./assets/USUAL.png) |
-| NCT | PolySwarm | 32455 | [PNG](./assets/NCT.png) |
-| GAME | GameBuild | 147639 |  |
-| IQ | IQ | 147599 | [PNG](./assets/IQ.png) |
-| BTR | Bitlayer | 165669 | [PNG](./assets/BITLAYER.png) |
-| QKC | QuarkChain | 32787 | [PNG](./assets/QKC.png) |
-| BTRST | Braintrust | 54879 | [PNG](./assets/BTRST.png) |
-| ONE | Harmony | 48567 |  |
-| CELR | Celer Network | 33772 | [PNG](./assets/CELR.png) |
-| WMATIC | Wrapped Matic | 67021 |  |
-| KGEN | KGeN | 172275 | [PNG](./assets/KGEN.png) |
-| CRYPTO-NAORIS | Naoris Protocol | 161897 | [PNG](./assets/NAORIS.png) |
-| HUNT | HUNT Token | 41201 | [PNG](./assets/HUNT.png) |
-| DIA | DIA | 45056 | [PNG](./assets/DIA.png) |
-| CKBTC | Chain-key Bitcoin | 186589 |  |
-| CRYPTO-STRAX | Stratis \[New\] | 147607 |  |
-| XSGD | XSGD | 46324 | [PNG](./assets/XSGD.png) |
+| CRYPTO-AVA | Travala | 32817 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-32817.webp) |
+| AUCTION | Bounce | 64759 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AUCTION.webp) |
+| SATS | SATS (Ordinals) | 122091 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SATS.webp) |
+| 1000SATS | SATS | 115653 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-115653.webp) |
+| API3 | API3 | 46577 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/API3.webp) |
+| SLP | Smooth Love Potion | 147603 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SLP.webp) |
+| MANTA | Manta Network | 121603 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MANTA.webp) |
+| USUAL | Usual | 141225 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/USUAL.webp) |
+| NCT | PolySwarm | 32455 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NCT.webp) |
+| GAME | GameBuild | 147639 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-147639.webp) |
+| IQ | IQ | 147599 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/IQ.webp) |
+| BTR | Bitlayer | 165669 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BITLAYER.webp) |
+| QKC | QuarkChain | 32787 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/QKC.webp) |
+| BTRST | Braintrust | 54879 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BTRST.webp) |
+| ONE | Harmony | 48567 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-48567.webp) |
+| CELR | Celer Network | 33772 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CELR.webp) |
+| WMATIC | Wrapped Matic | 67021 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-67021.webp) |
+| KGEN | KGeN | 172275 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KGEN.webp) |
+| CRYPTO-NAORIS | Naoris Protocol | 161897 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NAORIS.webp) |
+| HUNT | HUNT Token | 41201 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HUNT.webp) |
+| DIA | DIA | 45056 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DIA.webp) |
+| CKBTC | Chain-key Bitcoin | 186589 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-186589.webp) |
+| CRYPTO-STRAX | Stratis \[New\] | 147607 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-147607.webp) |
+| XSGD | XSGD | 46324 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XSGD.webp) |
 | SIGN | Sign | 161465 |  |
-| ANYONE | ANyONe Protocol | 135301 | [PNG](./assets/ANYONE.png) |
-| FTRB | Faith Tribe | 63583 | [PNG](./assets/FTRB.png) |
-| AUDIO | Audius | 46186 | [PNG](./assets/AUDIO.png) |
+| ANYONE | ANyONe Protocol | 135301 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ANYONE.webp) |
+| FTRB | Faith Tribe | 63583 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FTRB.webp) |
+| AUDIO | Audius | 46186 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AUDIO.webp) |
 | INC | WorldAssets | 168595 |  |
-| YGG | Yield Guild Games | 53987 | [PNG](./assets/YGG.png) |
-| LQR | Laqira Protocol | 58625 | [PNG](./assets/LQR.png) |
-| LQTY | Liquity | 48737 | [PNG](./assets/LQTY.png) |
-| CVC | Civic | 234 | [PNG](./assets/CVC.png) |
-| AKE | AKEDO | 161917 | [PNG](./assets/AKE.png) |
-| CETUS | Cetus Protocol | 97213 | [PNG](./assets/CETUS.png) |
-| WAVES | Waves | 113 | [PNG](./assets/WAVES.png) |
-| XPIN | XPIN Network | 161961 | [PNG](./assets/XPIN.png) |
+| YGG | Yield Guild Games | 53987 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/YGG.webp) |
+| LQR | Laqira Protocol | 58625 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LQR.webp) |
+| LQTY | Liquity | 48737 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LQTY.webp) |
+| CVC | Civic | 234 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CVC.webp) |
+| AKE | AKEDO | 161917 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AKE.webp) |
+| CETUS | Cetus Protocol | 97213 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CETUS.webp) |
+| WAVES | Waves | 113 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WAVES.webp) |
+| XPIN | XPIN Network | 161961 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XPIN.webp) |
 | CL-183135 | 雪球 | 183135 |  |
-| HUMA | Huma Finance | 158425 |  |
-| METIS | Metis Token | 49563 | [PNG](./assets/METIS.png) |
-| CATI | Catizen | 136123 | [PNG](./assets/CATI.png) |
-| ANIME | Animecoin | 151115 | [PNG](./assets/ANIME.png) |
+| HUMA | Huma Finance | 158425 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-158425.webp) |
+| METIS | Metis Token | 49563 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/METIS.webp) |
+| CATI | Catizen | 136123 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CATI.webp) |
+| ANIME | Animecoin | 151115 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ANIME.webp) |
 | 哈基米 | 哈基米 | 183061 |  |
-| ADS | Adshares | 77761 |  |
-| LOCUS | Locus Chain | 33870 | [PNG](./assets/LOCUS.png) |
-| OGN | Origin Protocol | 64697 | [PNG](./assets/OGN.png) |
-| QI | BENQI | 147677 | [PNG](./assets/QI.png) |
-| DOGS | DOGS | 147569 | [PNG](./assets/DOGS.png) |
-| CRYPTO-FIDA | Solana Name Service | 147553 | [PNG](./assets/FIDA.png) |
+| ADS | Adshares | 77761 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-77761.webp) |
+| LOCUS | Locus Chain | 33870 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LOCUS.webp) |
+| OGN | Origin Protocol | 64697 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OGN.webp) |
+| QI | BENQI | 147677 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/QI.webp) |
+| DOGS | DOGS | 147569 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DOGS.webp) |
+| CRYPTO-FIDA | Solana Name Service | 147553 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FIDA.webp) |
 | FORM | Formation FI | 51971 |  |
-| FAI | Freysa | 144587 | [PNG](./assets/FAI.png) |
-| MOVE | Movement | 148115 | [PNG](./assets/MOVE.png) |
-| CRYPTO-ARPA | ARPA Chain | 36416 | [PNG](./assets/ARPA.png) |
-| FIRO | Firo | 46573 | [PNG](./assets/FIRO.png) |
-| SAPIEN | Sapien | 161865 | [PNG](./assets/SAPIEN.png) |
-| FORT | Forta | 147705 | [PNG](./assets/FORT.png) |
-| AIXBT | aixbt by Virtuals | 141475 | [PNG](./assets/AIXBT.png) |
-| MBL | MovieBloc | 34418 | [PNG](./assets/MBL.png) |
-| DEGEN | Degen | 147623 | [PNG](./assets/DEGEN.png) |
-| EWT | Energy Web Token | 44174 | [PNG](./assets/EWT.png) |
-| KERNEL | KernelDAO | 151149 | [PNG](./assets/KERNEL.png) |
-| AIC | AI Companions | 144615 | [PNG](./assets/AIC.png) |
-| GOAT | Goatseus Maximus | 141203 | [PNG](./assets/GOAT.png) |
-| ALEO | Aleo | 136335 | [PNG](./assets/ALEO.png) |
-| VOW | Vow | 53581 | [PNG](./assets/VOW.png) |
-| TAIKO | Taiko | 131337 | [PNG](./assets/TAIKO.png) |
-| REZ | Renzo | 130949 | [PNG](./assets/REZ.png) |
-| DEOD | Decentrawood | 88325 | [PNG](./assets/DEOD.png) |
-| PIPPIN | pippin | 147065 | [PNG](./assets/PIPPIN.png) |
-| XNY | Codatta | 161891 | [PNG](./assets/XNY.png) |
+| FAI | Freysa | 144587 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FAI.webp) |
+| MOVE | Movement | 148115 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MOVE.webp) |
+| CRYPTO-ARPA | ARPA Chain | 36416 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ARPA.webp) |
+| FIRO | Firo | 46573 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FIRO.webp) |
+| SAPIEN | Sapien | 161865 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SAPIEN.webp) |
+| FORT | Forta | 147705 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FORT.webp) |
+| AIXBT | aixbt by Virtuals | 141475 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AIXBT.webp) |
+| MBL | MovieBloc | 34418 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MBL.webp) |
+| DEGEN | Degen | 147623 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DEGEN.webp) |
+| EWT | Energy Web Token | 44174 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EWT.webp) |
+| KERNEL | KernelDAO | 151149 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KERNEL.webp) |
+| AIC | AI Companions | 144615 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AIC.webp) |
+| GOAT | Goatseus Maximus | 141203 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GOAT.webp) |
+| ALEO | Aleo | 136335 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALEO.webp) |
+| VOW | Vow | 53581 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VOW.webp) |
+| TAIKO | Taiko | 131337 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TAIKO.webp) |
+| REZ | Renzo | 130949 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/REZ.webp) |
+| DEOD | Decentrawood | 88325 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DEOD.webp) |
+| PIPPIN | pippin | 147065 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PIPPIN.webp) |
+| XNY | Codatta | 161891 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XNY.webp) |
 | PXP | PXP Token | 44585 |  |
-| OSAK | Osaka Protocol | 111415 | [PNG](./assets/OSAK.png) |
-| CTK | Shentu | 147633 | [PNG](./assets/CTK.png) |
-| CRYPTO-H | Humanity Protocol | 161613 | [PNG](./assets/H.png) |
-| CHR | Chromia | 33879 | [PNG](./assets/CHR.png) |
+| OSAK | Osaka Protocol | 111415 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OSAK.webp) |
+| CTK | Shentu | 147633 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CTK.webp) |
+| CRYPTO-H | Humanity Protocol | 161613 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/H.webp) |
+| CHR | Chromia | 33879 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CHR.webp) |
 | 龙虾 | 龙虾 (Lobster) | 183111 |  |
-| MEY | Mey Network | 144565 | [PNG](./assets/MEY.png) |
-| BANANA | Banana Gun | 121679 | [PNG](./assets/BANANA.png) |
-| TST | Test | 183093 | [PNG](./assets/TST.png) |
-| DKA | dKargo | 44728 | [PNG](./assets/DKA.png) |
-| META | Metadium | 33770 |  |
-| JOE | JOE | 54653 | [PNG](./assets/JOE.png) |
-| CLANKER | tokenbot | 144517 | [PNG](./assets/CLANKER.png) |
-| CRYPTO-MBG | MultiBank Group | 161843 |  |
-| TRADOOR | Tradoor | 165053 | [PNG](./assets/TRADOOR.png) |
-| SXT | Space and Time | 158421 | [PNG](./assets/SXT.png) |
-| SLC | Silencio | 183387 | [PNG](./assets/SLC.png) |
-| CRYPTO-TON | Tokamak Network | 147069 | [PNG](./assets/TOKAMAK.png) |
-| RVN | Ravencoin | 32386 | [PNG](./assets/RVN.png) |
-| CGPT | ChainGPT | 90833 | [PNG](./assets/CGPT.png) |
-| BZZ | Swarm | 64765 | [PNG](./assets/BZZ.png) |
-| AGLD | Adventure Gold | 54855 | [PNG](./assets/AGLD.png) |
-| POKT | Pocket Network | 61273 | [PNG](./assets/POKT.png) |
-| ZENT | Zentry | 130951 | [PNG](./assets/ZENT.png) |
-| DOOD | Doodles | 158445 | [PNG](./assets/DOOD.png) |
-| NATIX | NATIX Network | 135281 | [PNG](./assets/NATIX.png) |
-| SPELL | Spell Token | 48831 | [PNG](./assets/SPELL.png) |
-| CAT | Simon's Cat | 147595 | [PNG](./assets/CAT.png) |
-| ALI | Artificial Liquid Intelligence | 121643 | [PNG](./assets/ALI.png) |
-| FARTBOY | Fartboy | 151145 |  |
-| UW3S | Utility Web3Shot | 100447 |  |
-| LYX | LUKSO | 111353 | [PNG](./assets/LYX.png) |
-| ORBR | Orbler | 64263 | [PNG](./assets/ORBR.png) |
-| BERA | Berachain | 150197 | [PNG](./assets/BERA.png) |
-| BONE | Bone ShibaSwap | 147647 | [PNG](./assets/BONE.png) |
-| BIGTIME | Big Time | 111371 | [PNG](./assets/BIGTIME.png) |
-| SAHARA | Sahara AI | 161611 | [PNG](./assets/SAHARA.png) |
-| PARTI | Particle Network | 151127 | [PNG](./assets/PARTI.png) |
-| RARE | SuperRare | 121667 | [PNG](./assets/RARE.png) |
-| CHEEL | Cheelee | 87933 | [PNG](./assets/CHEEL.png) |
-| CRYPTO-CYBER | CyberConnect | 111387 |  |
-| GRIFFAIN | GRIFFAIN | 146381 | [PNG](./assets/GRIFFAIN.png) |
-| JAGER | Jager Hunter | 158469 |  |
-| SCLP | Scallop | 56851 |  |
-| ACT | Act I : The AI Prophecy | 147579 | [PNG](./assets/ACT.png) |
-| BAL | Balancer | 44689 | [PNG](./assets/BAL.png) |
-| TUT | Tutorial | 151153 | [PNG](./assets/TUT.png) |
-| BLUR | Blur | 90065 | [PNG](./assets/BLUR.png) |
-| PEPECOIN | PepeCoin | 147577 | [PNG](./assets/PEPECOIN.png) |
-| IAG | IAGON | 54299 | [PNG](./assets/IAG.png) |
-| EL | ELYSIA | 77859 | [PNG](./assets/EL.png) |
-| LRC | Loopring | 2781 | [PNG](./assets/LRC.png) |
+| MEY | Mey Network | 144565 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MEY.webp) |
+| BANANA | Banana Gun | 121679 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BANANA.webp) |
+| TST | Test | 183093 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TST.webp) |
+| DKA | dKargo | 44728 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DKA.webp) |
+| META | Metadium | 33770 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/0/ccw-33770.webp) |
+| JOE | JOE | 54653 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/JOE.webp) |
+| CLANKER | tokenbot | 144517 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CLANKER.webp) |
+| CRYPTO-MBG | MultiBank Group | 161843 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-161843.webp) |
+| TRADOOR | Tradoor | 165053 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TRADOOR.webp) |
+| SXT | Space and Time | 158421 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SXT.webp) |
+| SLC | Silencio | 183387 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SLC.webp) |
+| CRYPTO-TON | Tokamak Network | 147069 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TOKAMAK.webp) |
+| RVN | Ravencoin | 32386 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RVN.webp) |
+| CGPT | ChainGPT | 90833 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CGPT.webp) |
+| BZZ | Swarm | 64765 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BZZ.webp) |
+| AGLD | Adventure Gold | 54855 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AGLD.webp) |
+| POKT | Pocket Network | 61273 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/POKT.webp) |
+| ZENT | Zentry | 130951 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZENT.webp) |
+| DOOD | Doodles | 158445 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DOOD.webp) |
+| NATIX | NATIX Network | 135281 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NATIX.webp) |
+| SPELL | Spell Token | 48831 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SPELL.webp) |
+| CAT | Simon's Cat | 147595 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CAT.webp) |
+| ALI | Artificial Liquid Intelligence | 121643 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALI.webp) |
+| FARTBOY | Fartboy | 151145 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-151145.webp) |
+| UW3S | Utility Web3Shot | 100447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-100447.webp) |
+| LYX | LUKSO | 111353 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LYX.webp) |
+| ORBR | Orbler | 64263 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ORBR.webp) |
+| BERA | Berachain | 150197 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BERA.webp) |
+| BONE | Bone ShibaSwap | 147647 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BONE.webp) |
+| BIGTIME | Big Time | 111371 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BIGTIME.webp) |
+| SAHARA | Sahara AI | 161611 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SAHARA.webp) |
+| PARTI | Particle Network | 151127 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PARTI.webp) |
+| RARE | SuperRare | 121667 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RARE.webp) |
+| CHEEL | Cheelee | 87933 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CHEEL.webp) |
+| CRYPTO-CYBER | CyberConnect | 111387 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-111387.webp) |
+| GRIFFAIN | GRIFFAIN | 146381 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GRIFFAIN.webp) |
+| JAGER | Jager Hunter | 158469 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-158469.webp) |
+| SCLP | Scallop | 56851 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-56851.webp) |
+| ACT | Act I : The AI Prophecy | 147579 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ACT.webp) |
+| BAL | Balancer | 44689 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BAL.webp) |
+| TUT | Tutorial | 151153 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TUT.webp) |
+| BLUR | Blur | 90065 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BLUR.webp) |
+| PEPECOIN | PepeCoin | 147577 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PEPECOIN.webp) |
+| IAG | IAGON | 54299 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/IAG.webp) |
+| EL | ELYSIA | 77859 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EL.webp) |
+| LRC | Loopring | 2781 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LRC.webp) |
 | PEP | Pepecoin | 137071 |  |
-| BSU | Baby Shark Universe | 161895 |  |
-| 4 | 4 | 165649 | [PNG](./assets/4.png) |
-| CHEX | Chintai | 122649 | [PNG](./assets/CHEX.png) |
-| GRND | SuperWalk | 79577 | [PNG](./assets/GRND.png) |
-| ALICE | My Neighbor Alice | 47367 | [PNG](./assets/ALICE.png) |
-| EGL1 | EGL1 | 158695 | [PNG](./assets/EGL1.png) |
-| BICO | Biconomy | 59323 | [PNG](./assets/BICO.png) |
-| CHILLGUY | Just a chill guy | 141209 | [PNG](./assets/CHILLGUY.png) |
-| C98 | Coin98 | 54111 | [PNG](./assets/C98.png) |
-| GODS | Gods Unchained | 56829 | [PNG](./assets/GODS.png) |
-| RUJI | Rujira | 165323 | [PNG](./assets/RUJI.png) |
-| CRYPTO-AGRS | Agoras Tokens | 33451 | [PNG](./assets/AGRS.png) |
-| BERT | Bertram The Pomeranian | 141247 | [PNG](./assets/BERT.png) |
-| SQD | Subsquid | 130957 | [PNG](./assets/SQD.png) |
-| UPC | UPCX | 115633 | [PNG](./assets/UPC.png) |
-| PIXEL | Pixels | 120833 | [PNG](./assets/PIXEL.png) |
-| POND | Marlin | 46974 | [PNG](./assets/POND.png) |
-| M87 | MESSIER | 70663 | [PNG](./assets/M87.png) |
-| VINE | Vine Coin | 148013 | [PNG](./assets/VINE.png) |
-| NIL | Nillion | 161473 | [PNG](./assets/NIL.png) |
-| XRD | Radix | 121605 | [PNG](./assets/XRD.png) |
-| PONKE | Ponke | 121753 | [PNG](./assets/PONKE.png) |
+| BSU | Baby Shark Universe | 161895 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-161895.webp) |
+| 4 | 4 | 165649 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/4.webp) |
+| CHEX | Chintai | 122649 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CHEX.webp) |
+| GRND | SuperWalk | 79577 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GRND.webp) |
+| ALICE | My Neighbor Alice | 47367 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALICE.webp) |
+| EGL1 | EGL1 | 158695 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EGL1.webp) |
+| BICO | Biconomy | 59323 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BICO.webp) |
+| CHILLGUY | Just a chill guy | 141209 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CHILLGUY.webp) |
+| C98 | Coin98 | 54111 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/C98.webp) |
+| GODS | Gods Unchained | 56829 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GODS.webp) |
+| RUJI | Rujira | 165323 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RUJI.webp) |
+| CRYPTO-AGRS | Agoras Tokens | 33451 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AGRS.webp) |
+| BERT | Bertram The Pomeranian | 141247 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BERT.webp) |
+| SQD | Subsquid | 130957 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SQD.webp) |
+| UPC | UPCX | 115633 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/UPC.webp) |
+| PIXEL | Pixels | 120833 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PIXEL.webp) |
+| POND | Marlin | 46974 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/POND.webp) |
+| M87 | MESSIER | 70663 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/M87.webp) |
+| VINE | Vine Coin | 148013 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VINE.webp) |
+| NIL | Nillion | 161473 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NIL.webp) |
+| XRD | Radix | 121605 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XRD.webp) |
+| PONKE | Ponke | 121753 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PONKE.webp) |
 | TGC | TG Casino | 122437 |  |
 | ANDY | ANDY | 126987 |  |
-| MANTRA | MANTRA | 182973 | [PNG](./assets/OM.png) |
-| MOC | Moss Coin | 89091 | [PNG](./assets/MOC.png) |
-| ELA | Elastos | 32341 | [PNG](./assets/ELA.png) |
-| PLAY | Play Token | 121961 |  |
-| OG | OG Fan Token | 121729 | [PNG](./assets/OG.png) |
+| MANTRA | MANTRA | 182973 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OM.webp) |
+| MOC | Moss Coin | 89091 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MOC.webp) |
+| ELA | Elastos | 32341 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ELA.webp) |
+| PLAY | Play Token | 121961 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-121961.webp) |
+| OG | OG Fan Token | 121729 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OG.webp) |
 | KGST | KGST | 183139 |  |
-| ENSO | Enso | 172277 | [PNG](./assets/ENSO.png) |
-| CRYPTO-ORDER | Orderly Network | 136141 | [PNG](./assets/ORDER.png) |
+| ENSO | Enso | 172277 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ENSO.webp) |
+| CRYPTO-ORDER | Orderly Network | 136141 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ORDER.webp) |
 | HP | Hippo Protocol | 161475 |  |
-| CAW | A Hunters Dream | 69705 |  |
-| CRYPTO-OGY | ORIGYN Foundation | 70855 | [PNG](./assets/OGY.png) |
-| CRYPTO-XFC | Footballcoin | 33807 | [PNG](./assets/XFC.png) |
-| CRYPTO-AO | AO | 161477 | [PNG](./assets/AO.png) |
-| CARV | CARV | 141223 | [PNG](./assets/CARV.png) |
-| CRYPTO-RAD | Radicle | 47395 | [PNG](./assets/RAD.png) |
+| CAW | A Hunters Dream | 69705 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-69705.webp) |
+| CRYPTO-OGY | ORIGYN Foundation | 70855 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OGY.webp) |
+| CRYPTO-XFC | Footballcoin | 33807 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XFC.webp) |
+| CRYPTO-AO | AO | 161477 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AO.webp) |
+| CARV | CARV | 141223 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CARV.webp) |
+| CRYPTO-RAD | Radicle | 47395 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RAD.webp) |
 | 我踏马来了 | 我踏马来了 | 183089 |  |
 | TAKE | OVERTAKE | 161915 |  |
-| DOLO | Dolomite | 151159 | [PNG](./assets/DOLO.png) |
-| WUSD | Worldwide USD | 123225 |  |
-| HMSTR | Hamster Kombat | 136119 | [PNG](./assets/HMSTR.png) |
-| NEWT | Newton Protocol | 161439 | [PNG](./assets/NEWT.png) |
-| SWARMS | Swarms | 146383 | [PNG](./assets/SWARMS.png) |
-| IMO | IMO | 49063 | [PNG](./assets/IMO.png) |
+| DOLO | Dolomite | 151159 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DOLO.webp) |
+| WUSD | Worldwide USD | 123225 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-123225.webp) |
+| HMSTR | Hamster Kombat | 136119 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HMSTR.webp) |
+| NEWT | Newton Protocol | 161439 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NEWT.webp) |
+| SWARMS | Swarms | 146383 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SWARMS.webp) |
+| IMO | IMO | 49063 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/IMO.webp) |
 | AIOT | OKZOO | 151163 |  |
-| JMPT | JumpToken | 61309 |  |
-| CRYPTO-FLOCK | FLock.io | 147873 |  |
-| BEL | Bella Protocol | 45591 | [PNG](./assets/BEL.png) |
-| LUMIA | Lumia | 141227 | [PNG](./assets/LUMIA.png) |
-| BMT | Bubblemaps | 151131 | [PNG](./assets/BMT.png) |
-| VELVET | Velvet | 161739 | [PNG](./assets/VELVET.png) |
-| ANKR | Ankr Network | 33643 | [PNG](./assets/ANKR.png) |
-| SQGROW | SquidGrow | 136149 |  |
-| YB | YieldBasis | 172273 | [PNG](./assets/YB.png) |
-| SDEX | SmarDex | 96563 | [PNG](./assets/SDEX.png) |
-| OLAS | Autonolas | 100193 | [PNG](./assets/OLAS.png) |
-| OXT | Orchid | 42593 | [PNG](./assets/OXT.png) |
-| XAI | Xai | 120835 |  |
-| LINGO | Lingo | 146497 | [PNG](./assets/LINGO.png) |
-| CRYPTO-TKO | Tokocrypto | 62689 | [PNG](./assets/TKO.png) |
-| TAI | TARS AI | 147555 |  |
-| ACE | Fusionist | 147673 | [PNG](./assets/ACE.png) |
-| SOLV | Solv Protocol | 147617 | [PNG](./assets/SOLV.png) |
-| RAMP | RAMP | 46199 |  |
-| DAG | Constellation | 32794 | [PNG](./assets/DAG.png) |
-| ACS | Access Protocol | 121665 | [PNG](./assets/ACS.png) |
-| CRYPTO-ASM | Assemble Protocol | 44560 | [PNG](./assets/ASM.png) |
-| BWO | Battle World | 70501 |  |
-| MAIGA | Maiga | 165267 |  |
-| UBT | Unibright | 32722 |  |
+| JMPT | JumpToken | 61309 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-61309.webp) |
+| CRYPTO-FLOCK | FLock.io | 147873 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-147873.webp) |
+| BEL | Bella Protocol | 45591 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BEL.webp) |
+| LUMIA | Lumia | 141227 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LUMIA.webp) |
+| BMT | Bubblemaps | 151131 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BMT.webp) |
+| VELVET | Velvet | 161739 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VELVET.webp) |
+| ANKR | Ankr Network | 33643 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ANKR.webp) |
+| SQGROW | SquidGrow | 136149 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-136149.webp) |
+| YB | YieldBasis | 172273 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/YB.webp) |
+| SDEX | SmarDex | 96563 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SDEX.webp) |
+| OLAS | Autonolas | 100193 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OLAS.webp) |
+| OXT | Orchid | 42593 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OXT.webp) |
+| XAI | Xai | 120835 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-120835.webp) |
+| LINGO | Lingo | 146497 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LINGO.webp) |
+| CRYPTO-TKO | Tokocrypto | 62689 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TKO.webp) |
+| TAI | TARS AI | 147555 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-147555.webp) |
+| ACE | Fusionist | 147673 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ACE.webp) |
+| SOLV | Solv Protocol | 147617 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SOLV.webp) |
+| RAMP | RAMP | 46199 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-46199.webp) |
+| DAG | Constellation | 32794 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DAG.webp) |
+| ACS | Access Protocol | 121665 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ACS.webp) |
+| CRYPTO-ASM | Assemble Protocol | 44560 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ASM.webp) |
+| BWO | Battle World | 70501 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-70501.webp) |
+| MAIGA | Maiga | 165267 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-165267.webp) |
+| UBT | Unibright | 32722 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/2/ccw-32722.webp) |
 | WISE | Wise | 47079 |  |
-| TLOS | Telos | 36667 | [PNG](./assets/TLOS.png) |
-| BOUNTY | ChainBounty | 148221 | [PNG](./assets/BOUNTY.png) |
-| WALLET | Ambire Wallet | 61613 | [PNG](./assets/WALLET.png) |
-| AHT | AhaToken | 60647 | [PNG](./assets/AHT.png) |
-| GNS | Gains Network | 56965 | [PNG](./assets/GNS.png) |
-| VCHF | VNX Swiss Franc | 90871 |  |
+| TLOS | Telos | 36667 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TLOS.webp) |
+| BOUNTY | ChainBounty | 148221 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BOUNTY.webp) |
+| WALLET | Ambire Wallet | 61613 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WALLET.webp) |
+| AHT | AhaToken | 60647 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AHT.webp) |
+| GNS | Gains Network | 56965 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GNS.webp) |
+| VCHF | VNX Swiss Franc | 90871 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-90871.webp) |
 | SERV | OpenServ | 161489 |  |
-| TNSR | Tensor | 134635 | [PNG](./assets/TNSR.png) |
-| MNDE | Marinade | 64951 | [PNG](./assets/MNDE.png) |
-| KOMA | Koma Inu | 141489 | [PNG](./assets/KOMA.png) |
-| AIO | OLAXBT | 161883 | [PNG](./assets/AIO.png) |
-| ELON | Dogelon Mars | 48735 | [PNG](./assets/ELON.png) |
-| AMO | AMO Coin | 33129 | [PNG](./assets/AMO.png) |
-| SOIL | Soil | 113201 | [PNG](./assets/SOIL.png) |
-| ME | Magic Eden | 151111 | [PNG](./assets/ME.png) |
-| FHE | Mind Network | 151157 | [PNG](./assets/FHE.png) |
-| CRYPTO-KEKIUS | Kekius Maximus (kekiusmaximus.vip) | 146445 | [PNG](./assets/KEKIUS.png) |
-| CTX | Cryptex Finance | 77825 | [PNG](./assets/CTX.png) |
-| BOBA | Boba Network | 58745 | [PNG](./assets/BOBA.png) |
-| ASR | AS Roma Fan Token | 44678 | [PNG](./assets/ASR.png) |
-| F | SynFutures | 146393 | [PNG](./assets/F.png) |
-| WE | WeBuy | 121635 |  |
-| GHX | GamerCoin | 48729 | [PNG](./assets/GHX.png) |
-| CRYPTO-ORAI | Oraichain Token | 46206 |  |
-| CRYPTO-OMG | OmiseGO | 232 | [PNG](./assets/OMG.png) |
+| TNSR | Tensor | 134635 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TNSR.webp) |
+| MNDE | Marinade | 64951 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MNDE.webp) |
+| KOMA | Koma Inu | 141489 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KOMA.webp) |
+| AIO | OLAXBT | 161883 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AIO.webp) |
+| ELON | Dogelon Mars | 48735 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ELON.webp) |
+| AMO | AMO Coin | 33129 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AMO.webp) |
+| SOIL | Soil | 113201 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SOIL.webp) |
+| ME | Magic Eden | 151111 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ME.webp) |
+| FHE | Mind Network | 151157 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FHE.webp) |
+| CRYPTO-KEKIUS | Kekius Maximus (kekiusmaximus.vip) | 146445 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KEKIUS.webp) |
+| CTX | Cryptex Finance | 77825 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CTX.webp) |
+| BOBA | Boba Network | 58745 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BOBA.webp) |
+| ASR | AS Roma Fan Token | 44678 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ASR.webp) |
+| F | SynFutures | 146393 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/F.webp) |
+| WE | WeBuy | 121635 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-121635.webp) |
+| GHX | GamerCoin | 48729 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GHX.webp) |
+| CRYPTO-ORAI | Oraichain Token | 46206 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/6/ccw-46206.webp) |
+| CRYPTO-OMG | OmiseGO | 232 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OMG.webp) |
 | CRYPTO-ADX | AdEx | 223 |  |
-| RHEA | RHEA Finance | 183247 | [PNG](./assets/RHEA.png) |
-| HOPR | HOPR | 48029 | [PNG](./assets/HOPR.png) |
-| MIN | Minswap | 147691 | [PNG](./assets/MINS.png) |
+| RHEA | RHEA Finance | 183247 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RHEA.webp) |
+| HOPR | HOPR | 48029 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HOPR.webp) |
+| MIN | Minswap | 147691 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MINS.webp) |
 | FUSD | Freedom Dollar | 161967 |  |
-| DIMO | DIMO | 96165 | [PNG](./assets/DIMO.png) |
-| BTCMT | Minto | 65081 | [PNG](./assets/BTCMT.png) |
-| WCT | WalletConnect Token | 161471 | [PNG](./assets/WCT.png) |
+| DIMO | DIMO | 96165 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DIMO.webp) |
+| BTCMT | Minto | 65081 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BTCMT.webp) |
+| WCT | WalletConnect Token | 161471 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WCT.webp) |
 | PAYAI | PayAI Network | 183201 |  |
-| UFD | Unicorn Fart Dust | 146387 | [PNG](./assets/UFD.png) |
-| BKN | Brickken | 121855 | [PNG](./assets/BKN.png) |
-| TLM | Alien Worlds | 48719 | [PNG](./assets/TLM.png) |
+| UFD | Unicorn Fart Dust | 146387 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/UFD.webp) |
+| BKN | Brickken | 121855 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BKN.webp) |
+| TLM | Alien Worlds | 48719 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TLM.webp) |
 | FOGO | Fogo | 182951 |  |
-| PIKA | Pikaboss | 147757 |  |
-| CRYPTO-SPARKLET | Upland (SPARKLET) | 136171 | [PNG](./assets/SPARKLET.png) |
-| OMIKAMI | AMATERASU OMIKAMI | 111507 |  |
-| PNG | Pangolin | 64873 | [PNG](./assets/PNG.png) |
-| ROAM | Roam | 151121 | [PNG](./assets/ROAM.png) |
-| DFG | Defigram | 147899 |  |
+| PIKA | Pikaboss | 147757 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-147757.webp) |
+| CRYPTO-SPARKLET | Upland (SPARKLET) | 136171 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SPARKLET.webp) |
+| OMIKAMI | AMATERASU OMIKAMI | 111507 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-111507.webp) |
+| PNG | Pangolin | 64873 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PNG.webp) |
+| ROAM | Roam | 151121 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ROAM.webp) |
+| DFG | Defigram | 147899 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-147899.webp) |
 | SN62 | Ridges AI | 183003 |  |
-| DPI | DeFiPulse Index | 45568 |  |
-| PAAL | PAAL AI | 111373 | [PNG](./assets/PAAL.png) |
-| RSC | ResearchCoin | 122369 | [PNG](./assets/RSC.png) |
-| NAKA | Nakamoto Games | 56243 | [PNG](./assets/NAKA.png) |
-| SPECTRE | Spectre AI | 113213 |  |
-| COQ | Coq Inu | 113811 | [PNG](./assets/COQ.png) |
-| SPA | Sperax | 64747 | [PNG](./assets/SPA.png) |
-| FLUXB | Fluxbot | 113915 |  |
+| DPI | DeFiPulse Index | 45568 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/8/ccw-45568.webp) |
+| PAAL | PAAL AI | 111373 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PAAL.webp) |
+| RSC | ResearchCoin | 122369 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RSC.webp) |
+| NAKA | Nakamoto Games | 56243 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NAKA.webp) |
+| SPECTRE | Spectre AI | 113213 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-113213.webp) |
+| COQ | Coq Inu | 113811 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/COQ.webp) |
+| SPA | Sperax | 64747 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SPA.webp) |
+| FLUXB | Fluxbot | 113915 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-113915.webp) |
 | FEI | Fei USD | 59967 |  |
-| CONX | Connex | 147807 |  |
-| AI | Sleepless AI | 121633 |  |
-| KRL | Kryll | 32985 | [PNG](./assets/KRL.png) |
-| RBNT | Redbelly Network | 146493 | [PNG](./assets/RBNT.png) |
-| AVAIL | Avail | 135829 | [PNG](./assets/AVAIL.png) |
-| MEV | MEVerse | 67967 | [PNG](./assets/MEV.png) |
-| AGI | Delysium | 121663 | [PNG](./assets/AGI.png) |
-| CRYPTO-PIT | Pitbull | 51177 | [PNG](./assets/PIT.png) |
-| SUSD | sUSD | 33582 |  |
-| EURQ | Quantoz EURQ | 142517 | [PNG](./assets/EURQ.png) |
-| SANTOS | Santos FC Fan Token | 59431 | [PNG](./assets/SANTOS.png) |
-| HTM | Hatom | 99447 | [PNG](./assets/HTM.png) |
+| CONX | Connex | 147807 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-147807.webp) |
+| AI | Sleepless AI | 121633 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-121633.webp) |
+| KRL | Kryll | 32985 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KRL.webp) |
+| RBNT | Redbelly Network | 146493 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RBNT.webp) |
+| AVAIL | Avail | 135829 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AVAIL.webp) |
+| MEV | MEVerse | 67967 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MEV.webp) |
+| AGI | Delysium | 121663 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AGI.webp) |
+| CRYPTO-PIT | Pitbull | 51177 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PIT.webp) |
+| SUSD | sUSD | 33582 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/2/ccw-33582.webp) |
+| EURQ | Quantoz EURQ | 142517 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EURQ.webp) |
+| SANTOS | Santos FC Fan Token | 59431 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SANTOS.webp) |
+| HTM | Hatom | 99447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HTM.webp) |
 | DIAM | DIAM | 150895 |  |
-| MBX | MARBLEX | 147689 | [PNG](./assets/MBX.png) |
-| EVAA | EVAA Protocol | 165673 | [PNG](./assets/EVAA.png) |
-| POLS | Polkastarter | 45884 | [PNG](./assets/POLS.png) |
-| XPE | Xpense | 111531 |  |
+| MBX | MARBLEX | 147689 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MBX.webp) |
+| EVAA | EVAA Protocol | 165673 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EVAA.webp) |
+| POLS | Polkastarter | 45884 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/POLS.webp) |
+| XPE | Xpense | 111531 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-111531.webp) |
 | STO | StakeStone | 161511 |  |
-| SAGA | Saga | 147601 | [PNG](./assets/SAGA.png) |
-| STORJ | Storj | 221 | [PNG](./assets/STORJ.png) |
-| VNXAU | VNX Gold | 80477 |  |
-| NETX | NetX | 166093 | [PNG](./assets/NETX.png) |
-| ZKC | Boundless | 165049 | [PNG](./assets/ZKC.png) |
-| DOGINME | doginme | 127127 | [PNG](./assets/DOGINME.png) |
-| WEN | Wen | 121685 | [PNG](./assets/WEN.png) |
-| KEYCAT | Keyboard Cat | 127053 | [PNG](./assets/KEYCAT.png) |
-| BADGER | Badger DAO | 46975 | [PNG](./assets/BADGER.png) |
-| CRYPTO-KLV | Klever | 45275 | [PNG](./assets/KLV.png) |
-| COOKIE | Cookie DAO | 147615 | [PNG](./assets/COOKIE.png) |
-| HAEDAL | Haedal Protocol | 151141 | [PNG](./assets/HAEDAL.png) |
-| BRISE | Bitgert | 121681 | [PNG](./assets/BRISE.png) |
-| CRYPTO-PORTO | FC Porto | 58767 | [PNG](./assets/PORTO.png) |
-| DSYNC | Destra Network | 127151 | [PNG](./assets/DSYNC.png) |
+| SAGA | Saga | 147601 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SAGA.webp) |
+| STORJ | Storj | 221 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/STORJ.webp) |
+| VNXAU | VNX Gold | 80477 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-80477.webp) |
+| NETX | NetX | 166093 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NETX.webp) |
+| ZKC | Boundless | 165049 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZKC.webp) |
+| DOGINME | doginme | 127127 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DOGINME.webp) |
+| WEN | Wen | 121685 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WEN.webp) |
+| KEYCAT | Keyboard Cat | 127053 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KEYCAT.webp) |
+| BADGER | Badger DAO | 46975 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BADGER.webp) |
+| CRYPTO-KLV | Klever | 45275 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KLV.webp) |
+| COOKIE | Cookie DAO | 147615 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/COOKIE.webp) |
+| HAEDAL | Haedal Protocol | 151141 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HAEDAL.webp) |
+| BRISE | Bitgert | 121681 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BRISE.webp) |
+| CRYPTO-PORTO | FC Porto | 58767 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PORTO.webp) |
+| DSYNC | Destra Network | 127151 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DSYNC.webp) |
 | BMC | BountyMarketCap | 125261 |  |
-| ALPH | Alephium | 61585 | [PNG](./assets/ALPH.png) |
-| CRYPTO-XPLA | XPLA | 80821 |  |
-| DAO | DAO Maker | 47385 | [PNG](./assets/DAO.png) |
-| RECALL | Recall | 172271 | [PNG](./assets/RECALL.png) |
-| APTM | Apertum | 151447 | [PNG](./assets/APTM.png) |
-| CRYPTO-RACA | Radio Caca | 54597 | [PNG](./assets/RACA.png) |
-| FARM | Harvest Finance | 64779 | [PNG](./assets/FARM.png) |
-| ISIKC | Isiklar Coin | 44061 |  |
-| XAVA | Avalaunch | 48869 | [PNG](./assets/XAVA.png) |
-| CRYPTO-LAZIO | Lazio Fan Token | 56481 | [PNG](./assets/LAZIO.png) |
-| NATI | IlluminatiCoin | 126681 |  |
-| RESOLV | Resolv | 158429 | [PNG](./assets/RESOLV.png) |
-| DYM | Dymension | 121597 | [PNG](./assets/DYM.png) |
-| HDN | Hydranet | 121761 | [PNG](./assets/HDN.png) |
-| CRYPTO-SCR | Scroll | 147587 | [PNG](./assets/SCRL.png) |
-| MONA | MonaCoin | 22 | [PNG](./assets/MONA.png) |
-| CESS | CESS Network | 161615 | [PNG](./assets/CESS.png) |
-| DESU | Dexsport | 58751 | [PNG](./assets/DESU.png) |
-| MVC | MileVerse | 121823 | [PNG](./assets/MVC.png) |
-| HERO | Metahero | 77779 | [PNG](./assets/HERO.png) |
-| INV | Inverse Finance | 147775 | [PNG](./assets/INV.png) |
-| LADYS | Milady Meme Coin | 97131 | [PNG](./assets/LADYS.png) |
-| PROMPT | Wayfinder | 151431 | [PNG](./assets/PROMPT.png) |
-| PSG | Paris Saint-Germain Fan Token | 44849 | [PNG](./assets/PSG.png) |
-| CRYPTO-LAT | PlatON Network | 50111 | [PNG](./assets/LAT.png) |
-| XEM | NEM | 70 | [PNG](./assets/XEM.png) |
-| KCT | Konnect | 70749 | [PNG](./assets/KCT.png) |
-| TDROP | ThetaDrop | 65879 | [PNG](./assets/TDROP.png) |
-| TET | Tectum | 114515 | [PNG](./assets/TET.png) |
-| IXS | IX Swap | 54923 |  |
-| MAVIA | Heroes of Mavia | 121629 | [PNG](./assets/MAVIA.png) |
-| OVR | Ovr | 47011 | [PNG](./assets/OVR.png) |
-| IHC | Inflation Hedging Coin | 56173 |  |
-| MYST | Mysterium | 196 | [PNG](./assets/MYST.png) |
-| CRYPTO-GBYTE | Byteball Bytes | 155 | [PNG](./assets/GBYTE.png) |
-| MLN | Enzyme | 147715 | [PNG](./assets/MLN.png) |
-| DJI6930 | DOWGE | 161919 | [PNG](./assets/DJI6930.png) |
-| SD | Stader | 64869 | [PNG](./assets/SD.png) |
-| DMTR | Dimitra | 56475 | [PNG](./assets/DMTR.png) |
-| GEAR | Gearbox Protocol | 122327 |  |
-| APU | Apu Apustaja | 147573 | [PNG](./assets/APU.png) |
-| SWAP | Trustswap | 64793 | [PNG](./assets/SWAP.png) |
-| PUPS | Pups (Bitcoin) | 147693 | [PNG](./assets/PUPS.png) |
-| KISHU | Kishu Inu | 50593 | [PNG](./assets/KISHU.png) |
-| BSAI | Bitcoin Silver AI | 151489 |  |
-| PIN | PinLink | 161481 | [PNG](./assets/PIN.png) |
-| PUFFER | Puffer | 141243 | [PNG](./assets/PUFFER.png) |
+| ALPH | Alephium | 61585 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALPH.webp) |
+| CRYPTO-XPLA | XPLA | 80821 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-80821.webp) |
+| DAO | DAO Maker | 47385 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DAO.webp) |
+| RECALL | Recall | 172271 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RECALL.webp) |
+| APTM | Apertum | 151447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/APTM.webp) |
+| CRYPTO-RACA | Radio Caca | 54597 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RACA.webp) |
+| FARM | Harvest Finance | 64779 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FARM.webp) |
+| ISIKC | Isiklar Coin | 44061 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-44061.webp) |
+| XAVA | Avalaunch | 48869 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XAVA.webp) |
+| CRYPTO-LAZIO | Lazio Fan Token | 56481 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LAZIO.webp) |
+| NATI | IlluminatiCoin | 126681 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-126681.webp) |
+| RESOLV | Resolv | 158429 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RESOLV.webp) |
+| DYM | Dymension | 121597 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DYM.webp) |
+| HDN | Hydranet | 121761 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HDN.webp) |
+| CRYPTO-SCR | Scroll | 147587 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SCRL.webp) |
+| MONA | MonaCoin | 22 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MONA.webp) |
+| CESS | CESS Network | 161615 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CESS.webp) |
+| DESU | Dexsport | 58751 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DESU.webp) |
+| MVC | MileVerse | 121823 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MVC.webp) |
+| HERO | Metahero | 77779 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HERO.webp) |
+| INV | Inverse Finance | 147775 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/INV.webp) |
+| LADYS | Milady Meme Coin | 97131 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LADYS.webp) |
+| PROMPT | Wayfinder | 151431 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PROMPT.webp) |
+| PSG | Paris Saint-Germain Fan Token | 44849 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PSG.webp) |
+| CRYPTO-LAT | PlatON Network | 50111 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LAT.webp) |
+| XEM | NEM | 70 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XEM.webp) |
+| KCT | Konnect | 70749 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KCT.webp) |
+| TDROP | ThetaDrop | 65879 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TDROP.webp) |
+| TET | Tectum | 114515 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TET.webp) |
+| IXS | IX Swap | 54923 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-54923.webp) |
+| MAVIA | Heroes of Mavia | 121629 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MAVIA.webp) |
+| OVR | Ovr | 47011 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OVR.webp) |
+| IHC | Inflation Hedging Coin | 56173 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-56173.webp) |
+| MYST | Mysterium | 196 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MYST.webp) |
+| CRYPTO-GBYTE | Byteball Bytes | 155 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GBYTE.webp) |
+| MLN | Enzyme | 147715 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MLN.webp) |
+| DJI6930 | DOWGE | 161919 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DJI6930.webp) |
+| SD | Stader | 64869 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SD.webp) |
+| DMTR | Dimitra | 56475 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DMTR.webp) |
+| GEAR | Gearbox Protocol | 122327 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-122327.webp) |
+| APU | Apu Apustaja | 147573 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/APU.webp) |
+| SWAP | Trustswap | 64793 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SWAP.webp) |
+| PUPS | Pups (Bitcoin) | 147693 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PUPS.webp) |
+| KISHU | Kishu Inu | 50593 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KISHU.webp) |
+| BSAI | Bitcoin Silver AI | 151489 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-151489.webp) |
+| PIN | PinLink | 161481 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PIN.webp) |
+| PUFFER | Puffer | 141243 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PUFFER.webp) |
 | PM | PumpMeme | 182985 |  |
-| NAVX | NAVI Protocol | 122103 | [PNG](./assets/NAVX.png) |
-| DEXT | DexTools | 62703 | [PNG](./assets/DEXT.png) |
-| MCOIN | MCOIN | 183159 | [PNG](./assets/MCOIN.png) |
-| WILD | Wilder World | 121659 | [PNG](./assets/WILD.png) |
-| DADDY | Daddy Tate | 131477 | [PNG](./assets/DADDY.png) |
-| CRYPTO-WOO | Wootrade Network | 46582 | [PNG](./assets/WOO.png) |
-| BLZ | Bluzelle | 1276 | [PNG](./assets/BLZ.png) |
-| OBSR | Observer | 33804 | [PNG](./assets/OBSR.png) |
-| SUPRA | SUPRA | 161479 | [PNG](./assets/SUPRA.png) |
-| BAR | FC Barcelona Fan Token | 121717 | [PNG](./assets/BAR.png) |
-| SYMM | SymVerse (symverse.org) | 183091 | [PNG](./assets/SYM.png) |
-| MBOX | Mobox | 48805 |  |
-| PROPC | Propchain | 94315 | [PNG](./assets/PROPC.png) |
-| ALPINE | Alpine F1 Team Fan Token | 63343 | [PNG](./assets/ALPINE.png) |
-| SHARP | Sharp | 136679 |  |
-| DRIFT | Drift | 147529 | [PNG](./assets/DRIFT.png) |
-| PIVX | Pivx | 103 | [PNG](./assets/PIVX.png) |
-| ANON | Hey Anon | 147539 | [PNG](./assets/ANON.png) |
-| ALEPH | Aleph.im | 44704 |  |
-| NIM | Nimiq | 32935 | [PNG](./assets/NIM.png) |
-| GXA | Galaxia | 71359 |  |
-| PUSS | PussFi | 136587 | [PNG](./assets/PUSS.png) |
-| MAPO | MAP Protocol | 126789 |  |
+| NAVX | NAVI Protocol | 122103 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NAVX.webp) |
+| DEXT | DexTools | 62703 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DEXT.webp) |
+| MCOIN | MCOIN | 183159 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MCOIN.webp) |
+| WILD | Wilder World | 121659 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WILD.webp) |
+| DADDY | Daddy Tate | 131477 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DADDY.webp) |
+| CRYPTO-WOO | Wootrade Network | 46582 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WOO.webp) |
+| BLZ | Bluzelle | 1276 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BLZ.webp) |
+| OBSR | Observer | 33804 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OBSR.webp) |
+| SUPRA | SUPRA | 161479 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SUPRA.webp) |
+| BAR | FC Barcelona Fan Token | 121717 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BAR.webp) |
+| SYMM | SymVerse (symverse.org) | 183091 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SYM.webp) |
+| MBOX | Mobox | 48805 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-48805.webp) |
+| PROPC | Propchain | 94315 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PROPC.webp) |
+| ALPINE | Alpine F1 Team Fan Token | 63343 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALPINE.webp) |
+| SHARP | Sharp | 136679 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-136679.webp) |
+| DRIFT | Drift | 147529 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DRIFT.webp) |
+| PIVX | Pivx | 103 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PIVX.webp) |
+| ANON | Hey Anon | 147539 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ANON.webp) |
+| ALEPH | Aleph.im | 44704 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/4/ccw-44704.webp) |
+| NIM | Nimiq | 32935 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NIM.webp) |
+| GXA | Galaxia | 71359 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-71359.webp) |
+| PUSS | PussFi | 136587 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PUSS.webp) |
+| MAPO | MAP Protocol | 126789 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-126789.webp) |
 | TX | tx | 183029 |  |
-| JUV | Juventus Fan Token | 44060 | [PNG](./assets/JUV.png) |
-| THE | THENA | 147675 | [PNG](./assets/THE.png) |
-| GHST | Aavegotchi | 45519 | [PNG](./assets/GHST.png) |
-| TAOBOT | tao.bot | 146483 |  |
-| OCTA | OctaSpace | 122267 | [PNG](./assets/OCTA.png) |
-| ABBC | ABBC Coin | 33821 | [PNG](./assets/ABBC.png) |
-| CRYPTO-PHNIX | Phoenix | 146533 | [PNG](./assets/PHNIX.png) |
+| JUV | Juventus Fan Token | 44060 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/JUV.webp) |
+| THE | THENA | 147675 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/THE.webp) |
+| GHST | Aavegotchi | 45519 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GHST.webp) |
+| TAOBOT | tao.bot | 146483 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-146483.webp) |
+| OCTA | OctaSpace | 122267 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OCTA.webp) |
+| ABBC | ABBC Coin | 33821 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ABBC.webp) |
+| CRYPTO-PHNIX | Phoenix | 146533 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PHNIX.webp) |
 | SIX | SIX | 33738 |  |
-| MPS | Mt Pelerin Shares | 64999 |  |
-| BOOE | Book of Ethereum | 131061 |  |
-| CRTS | Cratos | 64719 | [PNG](./assets/CRTS.png) |
-| GLMR | Moonbeam | 61275 | [PNG](./assets/GLMR.png) |
-| WXT | Wirex Token | 36430 | [PNG](./assets/WXT.png) |
-| CITY | Manchester City Fan Token | 121733 | [PNG](./assets/CITY.png) |
-| CRYPTO-FUSE | Fuse Network Token | 44502 | [PNG](./assets/FUSE.png) |
-| RENBTC | renBTC | 44497 |  |
-| HEMI | Hemi | 161885 | [PNG](./assets/HEMI.png) |
-| ALU | Altura | 50543 | [PNG](./assets/ALU.png) |
-| FOX | Shapeshift FOX Token | 121727 | [PNG](./assets/FOX.png) |
-| CORN | Corn | 161515 | [PNG](./assets/CORN.png) |
-| PKOIN | Pkoin | 48705 | [PNG](./assets/PKOIN.png) |
-| GALEON | Galeon | 69457 |  |
+| MPS | Mt Pelerin Shares | 64999 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-64999.webp) |
+| BOOE | Book of Ethereum | 131061 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-131061.webp) |
+| CRTS | Cratos | 64719 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CRTS.webp) |
+| GLMR | Moonbeam | 61275 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GLMR.webp) |
+| WXT | Wirex Token | 36430 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WXT.webp) |
+| CITY | Manchester City Fan Token | 121733 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CITY.webp) |
+| CRYPTO-FUSE | Fuse Network Token | 44502 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FUSE.webp) |
+| RENBTC | renBTC | 44497 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-44497.webp) |
+| HEMI | Hemi | 161885 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HEMI.webp) |
+| ALU | Altura | 50543 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ALU.webp) |
+| FOX | Shapeshift FOX Token | 121727 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FOX.webp) |
+| CORN | Corn | 161515 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CORN.webp) |
+| PKOIN | Pkoin | 48705 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PKOIN.webp) |
+| GALEON | Galeon | 69457 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-69457.webp) |
 | CL-44716 | Props Token | 44716 |  |
-| BXN | BlackFort Exchange Network | 127227 | [PNG](./assets/BXN.png) |
-| CELL | Cellframe | 50573 | [PNG](./assets/CELL.png) |
+| BXN | BlackFort Exchange Network | 127227 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BXN.webp) |
+| CELL | Cellframe | 50573 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CELL.webp) |
 | ASTO | Altered State Machine | 69795 |  |
 | GME | GmeStop | 147843 |  |
 | P | PoP Planet | 165693 |  |
 | MTP | Multiple Network | 161997 |  |
-| GMMT | Giant Mammoth | 85681 | [PNG](./assets/GMMT.png) |
-| ASK | Permission Coin | 61285 | [PNG](./assets/ASK.png) |
-| BURGER | Burger Swap | 45977 |  |
-| COLS | Cointel | 161899 | [PNG](./assets/COLS.png) |
+| GMMT | Giant Mammoth | 85681 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GMMT.webp) |
+| ASK | Permission Coin | 61285 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ASK.webp) |
+| BURGER | Burger Swap | 45977 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-45977.webp) |
+| COLS | Cointel | 161899 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/COLS.webp) |
 | LMTS | Limitless | 183103 |  |
-| SWISE | StakeWise | 85001 |  |
-| CHESS | Tranchess | 147761 |  |
-| MOVR | Moonriver | 53673 | [PNG](./assets/MOVR.png) |
-| PWEASE | Pwease | 151201 |  |
+| SWISE | StakeWise | 85001 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-85001.webp) |
+| CHESS | Tranchess | 147761 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-147761.webp) |
+| MOVR | Moonriver | 53673 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MOVR.webp) |
+| PWEASE | Pwease | 151201 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-151201.webp) |
 | DEXTF | DEXTF | 45952 |  |
-| LM | LeisureMeta | 121787 | [PNG](./assets/LM.png) |
-| HEI | Heima | 150893 | [PNG](./assets/HEI.png) |
+| LM | LeisureMeta | 121787 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LM.webp) |
+| HEI | Heima | 150893 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HEI.webp) |
 | ZRC | Zircuit | 147637 |  |
-| AERGO | Aergo | 33310 | [PNG](./assets/AERGO.png) |
-| KYVE | KYVE Network | 112789 | [PNG](./assets/KYVE.png) |
-| PRCL | Parcl | 126955 | [PNG](./assets/PRCL.png) |
-| MDT | Measurable Data Token | 10865 | [PNG](./assets/MDT.png) |
-| CRYPTO-LMWR | LimeWire Token | 94651 | [PNG](./assets/LMWR.png) |
-| CA | Coupon Assets | 121821 | [PNG](./assets/CA.png) |
-| ATLAS | Star Atlas | 54453 | [PNG](./assets/ATLAS.png) |
-| CRYPTO-KAI | KardiaChain | 64745 |  |
-| CRETA | Creta World | 88929 | [PNG](./assets/CRETA.png) |
-| VEX | Vexanium | 32900 | [PNG](./assets/VEX.png) |
-| BULLA | Bulla | 158451 | [PNG](./assets/BULLA.png) |
-| ESE | Eesee | 127015 | [PNG](./assets/ESE.png) |
-| MINIMA | Minima | 141749 | [PNG](./assets/MINIMA.png) |
-| RARI | Rarible | 44714 | [PNG](./assets/RARI.png) |
-| SUKU | SUKU | 45055 | [PNG](./assets/SUKU.png) |
-| SYS | Syscoin | 41 | [PNG](./assets/SYS.png) |
-| HFT | Hashflow | 121649 | [PNG](./assets/HFT.png) |
-| PMPY | Prometheum Prodigy | 111537 |  |
-| JESUS | Jesus Coin | 94619 |  |
-| CRE | Carry | 121683 |  |
-| YURU | YURU COIN | 161639 |  |
-| GST | Green Satoshi Token (SOL) | 147751 | [PNG](./assets/GSTSOL.png) |
-| KENDU | Kendu Inu | 131019 |  |
-| WAN | Wanchain | 32333 | [PNG](./assets/WAN.png) |
-| VARA | Vara Network | 122293 | [PNG](./assets/VARA.png) |
-| WFCA | World Friendship Cash | 165473 |  |
-| DOBO | Dogebonk | 56569 |  |
+| AERGO | Aergo | 33310 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AERGO.webp) |
+| KYVE | KYVE Network | 112789 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KYVE.webp) |
+| PRCL | Parcl | 126955 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PRCL.webp) |
+| MDT | Measurable Data Token | 10865 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MDT.webp) |
+| CRYPTO-LMWR | LimeWire Token | 94651 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LMWR.webp) |
+| CA | Coupon Assets | 121821 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CA.webp) |
+| ATLAS | Star Atlas | 54453 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ATLAS.webp) |
+| CRYPTO-KAI | KardiaChain | 64745 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-64745.webp) |
+| CRETA | Creta World | 88929 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CRETA.webp) |
+| VEX | Vexanium | 32900 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VEX.webp) |
+| BULLA | Bulla | 158451 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BULLA.webp) |
+| ESE | Eesee | 127015 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ESE.webp) |
+| MINIMA | Minima | 141749 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MINIMA.webp) |
+| RARI | Rarible | 44714 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RARI.webp) |
+| SUKU | SUKU | 45055 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SUKU.webp) |
+| SYS | Syscoin | 41 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SYS.webp) |
+| HFT | Hashflow | 121649 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HFT.webp) |
+| PMPY | Prometheum Prodigy | 111537 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-111537.webp) |
+| JESUS | Jesus Coin | 94619 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-94619.webp) |
+| CRE | Carry | 121683 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-121683.webp) |
+| YURU | YURU COIN | 161639 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-161639.webp) |
+| GST | Green Satoshi Token (SOL) | 147751 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GSTSOL.webp) |
+| KENDU | Kendu Inu | 131019 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-131019.webp) |
+| WAN | Wanchain | 32333 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WAN.webp) |
+| VARA | Vara Network | 122293 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VARA.webp) |
+| WFCA | World Friendship Cash | 165473 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-165473.webp) |
+| DOBO | Dogebonk | 56569 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-56569.webp) |
 | SDT | Stake DAO | 121989 |  |
 | KIT | DexKit | 62775 |  |
-| FAIR3 | Fair and Free | 151143 |  |
-| PLU | Pluton | 2980 | [PNG](./assets/PLU.png) |
-| BOSON | Boson Protocol | 48833 | [PNG](./assets/BOSON.png) |
-| DINGO | Dingocoin | 121929 | [PNG](./assets/DINGO.png) |
-| TRA | Trabzonspor Fan Token | 60007 | [PNG](./assets/TRA.png) |
+| FAIR3 | Fair and Free | 151143 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-151143.webp) |
+| PLU | Pluton | 2980 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PLU.webp) |
+| BOSON | Boson Protocol | 48833 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BOSON.webp) |
+| DINGO | Dingocoin | 121929 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DINGO.webp) |
+| TRA | Trabzonspor Fan Token | 60007 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TRA.webp) |
 | MAJOR | Major | 183161 |  |
-| HIGH | Highstreet | 121669 | [PNG](./assets/HIGH.png) |
-| TOWNS | Towns | 161855 | [PNG](./assets/TOWNS.png) |
-| CEEK | CEEK VR | 32807 | [PNG](./assets/CEEK.png) |
-| MAMO | Mamo | 158727 | [PNG](./assets/MAMO.png) |
-| MATH | MATH | 44565 | [PNG](./assets/MATH.png) |
-| CPH | Cypherium | 58983 | [PNG](./assets/CPH.png) |
-| BELLS | Bellscoin | 141241 | [PNG](./assets/BELLS.png) |
+| HIGH | Highstreet | 121669 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HIGH.webp) |
+| TOWNS | Towns | 161855 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TOWNS.webp) |
+| CEEK | CEEK VR | 32807 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CEEK.webp) |
+| MAMO | Mamo | 158727 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MAMO.webp) |
+| MATH | MATH | 44565 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MATH.webp) |
+| CPH | Cypherium | 58983 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CPH.webp) |
+| BELLS | Bellscoin | 141241 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BELLS.webp) |
 | ADM | ADAMANT Messenger | 33250 |  |
-| DENT | Dent | 3026 | [PNG](./assets/DENT.png) |
-| BLUE | Bluefin | 147731 | [PNG](./assets/BLUE.png) |
-| BRN | BRN Metaverse | 69901 | [PNG](./assets/BRN.png) |
-| CAGA | Crypto Asset Governance Alliance | 111375 | [PNG](./assets/CAGA.png) |
+| DENT | Dent | 3026 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DENT.webp) |
+| BLUE | Bluefin | 147731 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BLUE.webp) |
+| BRN | BRN Metaverse | 69901 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BRN.webp) |
+| CAGA | Crypto Asset Governance Alliance | 111375 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CAGA.webp) |
 | AOP | Ark of Panda | 165671 |  |
-| ZPAY | ZoidPay | 77801 | [PNG](./assets/ZPAY.png) |
-| IZI | Izumi Finance | 121769 | [PNG](./assets/IZI.png) |
-| Q | QuantumCoin | 151653 |  |
-| FOXSY | Foxsy AI | 131603 | [PNG](./assets/FOXSY.png) |
-| CSWAP | ChainSwap | 130287 |  |
-| INTER | Inter Milan Fan Token | 55119 | [PNG](./assets/INTER.png) |
-| KONET | KONET | 136559 | [PNG](./assets/KONET.png) |
-| OHO | Oho | 147783 |  |
-| DUCX | DucatusX | 168889 |  |
+| ZPAY | ZoidPay | 77801 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZPAY.webp) |
+| IZI | Izumi Finance | 121769 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/IZI.webp) |
+| Q | QuantumCoin | 151653 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-151653.webp) |
+| FOXSY | Foxsy AI | 131603 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FOXSY.webp) |
+| CSWAP | ChainSwap | 130287 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-130287.webp) |
+| INTER | Inter Milan Fan Token | 55119 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/INTER.webp) |
+| KONET | KONET | 136559 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KONET.webp) |
+| OHO | Oho | 147783 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-147783.webp) |
+| DUCX | DucatusX | 168889 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-168889.webp) |
 | STREAM | Streamflow | 151269 |  |
-| HTR | Hathor | 45771 | [PNG](./assets/HTR.png) |
-| GUN | GUNZ | 161501 | [PNG](./assets/GUN.png) |
-| PEIPEI | PeiPei | 131345 | [PNG](./assets/PEIPEI.png) |
-| NCR | Neos Credits | 55677 |  |
-| AE | Aeternity | 2731 | [PNG](./assets/AE.png) |
-| CRYPTO-USDUC | Unstable Coin (usduc.xyz) | 158455 | [PNG](./assets/USDUC.png) |
-| SBET | SBET | 124775 |  |
-| NUM | Numbers Protocol | 58943 | [PNG](./assets/NUM.png) |
-| GRIN | Grin | 33773 | [PNG](./assets/GRIN.png) |
-| CERE | Cere Network | 57827 | [PNG](./assets/CERE.png) |
+| HTR | Hathor | 45771 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HTR.webp) |
+| GUN | GUNZ | 161501 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GUN.webp) |
+| PEIPEI | PeiPei | 131345 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PEIPEI.webp) |
+| NCR | Neos Credits | 55677 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-55677.webp) |
+| AE | Aeternity | 2731 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AE.webp) |
+| CRYPTO-USDUC | Unstable Coin (usduc.xyz) | 158455 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/USDUC.webp) |
+| SBET | SBET | 124775 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-124775.webp) |
+| NUM | Numbers Protocol | 58943 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NUM.webp) |
+| GRIN | Grin | 33773 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GRIN.webp) |
+| CERE | Cere Network | 57827 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CERE.webp) |
 | WHITEWHALE | The White Whale | 183127 |  |
-| ROA | ROACORE | 111473 | [PNG](./assets/ROA.png) |
-| SRM | Serum | 45054 | [PNG](./assets/SRM.png) |
-| GOATED | GOAT Network | 165717 | [PNG](./assets/GOATED.png) |
-| WECAN | Wecan Group | 121843 |  |
-| SWELL | Swell Network | 141245 | [PNG](./assets/SWELL.png) |
-| CWEB | Coinweb | 60735 | [PNG](./assets/CWEB.png) |
-| TT | ThunderCore | 33913 | [PNG](./assets/TT.png) |
-| ADP | Adappter Token | 47517 | [PNG](./assets/ADP.png) |
-| BOOP | Boop | 183253 | [PNG](./assets/BOOP.png) |
-| WEXO | Wexo | 124219 |  |
-| ZYPTO | Zypto Token | 134645 |  |
+| ROA | ROACORE | 111473 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ROA.webp) |
+| SRM | Serum | 45054 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SRM.webp) |
+| GOATED | GOAT Network | 165717 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GOATED.webp) |
+| WECAN | Wecan Group | 121843 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-121843.webp) |
+| SWELL | Swell Network | 141245 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SWELL.webp) |
+| CWEB | Coinweb | 60735 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CWEB.webp) |
+| TT | ThunderCore | 33913 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TT.webp) |
+| ADP | Adappter Token | 47517 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ADP.webp) |
+| BOOP | Boop | 183253 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/BOOP.webp) |
+| WEXO | Wexo | 124219 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-124219.webp) |
+| ZYPTO | Zypto Token | 134645 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-134645.webp) |
 | PX | Not Pixel | 158439 |  |
-| CRYPTO-SIS | Symbiosis Finance | 64927 | [PNG](./assets/SIS.png) |
+| CRYPTO-SIS | Symbiosis Finance | 64927 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SIS.webp) |
 | HEART | Humans.ai | 60381 |  |
 | CRYPTO-TOP | TOP Network | 77989 |  |
-| BYTE | Byte | 122471 |  |
-| FAYA | FAYA | 144857 |  |
-| KIBSHI | KiboShib | 94641 |  |
-| AFC | Arsenal Fan Token | 121755 | [PNG](./assets/AFC.png) |
-| CHAIN | Chain Games | 45226 |  |
-| CCOH | ISKRA | 44940 |  |
-| CRYPTO-WNCG | Wrapped NCG | 54461 |  |
-| ZEPH | Zephyr Protocol | 111391 | [PNG](./assets/ZEPH.png) |
-| XEP | Electra Protocol | 48077 | [PNG](./assets/XEP.png) |
-| OL | Open Loot | 141447 | [PNG](./assets/OL.png) |
-| GMEE | GAMEE | 48917 | [PNG](./assets/GMEE.png) |
-| LUCA | LUCA | 68675 |  |
-| TOKEN | TokenFi | 147727 | [PNG](./assets/TOKEN.png) |
-| SWFL | Swapfolio | 45348 |  |
-| BOTTO | Botto | 56803 |  |
-| 00 | 00 Token | 88615 | [PNG](./assets/00.png) |
-| ESPORTS | Yooldo | 161909 | [PNG](./assets/ESPORTS.png) |
-| LNQ | LinqAI | 127323 | [PNG](./assets/LNQ.png) |
-| AVT | Aventus | 2874 | [PNG](./assets/AVT.png) |
-| HEGE | Hege | 131511 |  |
-| VATRENI | Croatian FF Fan Token | 85769 | [PNG](./assets/VATRENI.png) |
-| CLORE | Clore.ai | 98505 | [PNG](./assets/CLORE.png) |
-| MLC | My Lovely Planet | 147781 | [PNG](./assets/MLC.png) |
-| COS | Contentos | 34396 | [PNG](./assets/COS.png) |
-| CTP | Ctomorrow Platform | 69913 | [PNG](./assets/CTP.png) |
-| MYRO | Myro | 121673 | [PNG](./assets/MYRO.png) |
-| HAI | Hacken Token | 62691 |  |
-| TSUKA | Dejitaru Tsuka | 71107 |  |
-| SHRUB | Shrub | 135447 |  |
-| PERP | Perpetual Protocol | 59973 | [PNG](./assets/PERP.png) |
-| YFII | yfii finance | 45009 |  |
-| REI | REI Network | 147709 | [PNG](./assets/REI.png) |
-| XPM | Primecoin | 351 |  |
-| CXT | Covalent X Token | 147649 | [PNG](./assets/CXT.png) |
-| VSYS | V Systems | 33535 | [PNG](./assets/VSYS.png) |
-| WELF | WELF | 146411 | [PNG](./assets/WELF.png) |
-| TPTU | Trading and Payment Token | 162221 | [PNG](./assets/TPTU.png) |
-| NS | Sui Name Service | 147741 | [PNG](./assets/NS.png) |
-| TAVA | ALTAVA | 94443 | [PNG](./assets/TAVA.png) |
-| SAITO | Saito | 48813 | [PNG](./assets/SAITO.png) |
-| PORTALS | Portals | 165427 |  |
-| LIME | iMe Lab | 62743 | [PNG](./assets/LIME.png) |
-| FORTH | Ampleforth Governance Token | 64791 | [PNG](./assets/FORTH.png) |
+| BYTE | Byte | 122471 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-122471.webp) |
+| FAYA | FAYA | 144857 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-144857.webp) |
+| KIBSHI | KiboShib | 94641 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-94641.webp) |
+| AFC | Arsenal Fan Token | 121755 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AFC.webp) |
+| CHAIN | Chain Games | 45226 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/6/ccw-45226.webp) |
+| CCOH | ISKRA | 44940 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/0/ccw-44940.webp) |
+| CRYPTO-WNCG | Wrapped NCG | 54461 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-54461.webp) |
+| ZEPH | Zephyr Protocol | 111391 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZEPH.webp) |
+| XEP | Electra Protocol | 48077 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XEP.webp) |
+| OL | Open Loot | 141447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OL.webp) |
+| GMEE | GAMEE | 48917 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GMEE.webp) |
+| LUCA | LUCA | 68675 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-68675.webp) |
+| TOKEN | TokenFi | 147727 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TOKEN.webp) |
+| SWFL | Swapfolio | 45348 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/8/ccw-45348.webp) |
+| BOTTO | Botto | 56803 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-56803.webp) |
+| 00 | 00 Token | 88615 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/00.webp) |
+| ESPORTS | Yooldo | 161909 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ESPORTS.webp) |
+| LNQ | LinqAI | 127323 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LNQ.webp) |
+| AVT | Aventus | 2874 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AVT.webp) |
+| HEGE | Hege | 131511 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-131511.webp) |
+| VATRENI | Croatian FF Fan Token | 85769 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VATRENI.webp) |
+| CLORE | Clore.ai | 98505 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CLORE.webp) |
+| MLC | My Lovely Planet | 147781 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MLC.webp) |
+| COS | Contentos | 34396 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/COS.webp) |
+| CTP | Ctomorrow Platform | 69913 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CTP.webp) |
+| MYRO | Myro | 121673 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MYRO.webp) |
+| HAI | Hacken Token | 62691 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-62691.webp) |
+| TSUKA | Dejitaru Tsuka | 71107 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-71107.webp) |
+| SHRUB | Shrub | 135447 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-135447.webp) |
+| PERP | Perpetual Protocol | 59973 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PERP.webp) |
+| YFII | yfii finance | 45009 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-45009.webp) |
+| REI | REI Network | 147709 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/REI.webp) |
+| XPM | Primecoin | 351 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-351.webp) |
+| CXT | Covalent X Token | 147649 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CXT.webp) |
+| VSYS | V Systems | 33535 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VSYS.webp) |
+| WELF | WELF | 146411 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/WELF.webp) |
+| TPTU | Trading and Payment Token | 162221 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TPTU.webp) |
+| NS | Sui Name Service | 147741 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/NS.webp) |
+| TAVA | ALTAVA | 94443 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TAVA.webp) |
+| SAITO | Saito | 48813 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SAITO.webp) |
+| PORTALS | Portals | 165427 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-165427.webp) |
+| LIME | iMe Lab | 62743 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/LIME.webp) |
+| FORTH | Ampleforth Governance Token | 64791 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/FORTH.webp) |
 | CL-45558 | Xfinance | 45558 |  |
-| REGENT | REGENT COIN | 82401 |  |
-| CREO | Creo Engine | 70083 | [PNG](./assets/CREO.png) |
-| L3 | Layer3 | 136015 | [PNG](./assets/L3.png) |
-| HANDY | Handy | 46846 |  |
-| ZKJ | Polyhedra Network | 131339 | [PNG](./assets/ZKJ.png) |
-| TCOM | TCOM Global | 162017 | [PNG](./assets/TCOM.png) |
+| REGENT | REGENT COIN | 82401 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-82401.webp) |
+| CREO | Creo Engine | 70083 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/CREO.webp) |
+| L3 | Layer3 | 136015 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/L3.webp) |
+| HANDY | Handy | 46846 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/6/ccw-46846.webp) |
+| ZKJ | Polyhedra Network | 131339 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/ZKJ.webp) |
+| TCOM | TCOM Global | 162017 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TCOM.webp) |
 | ASTEROID | Asteroid (Asteroid OG) | 183107 |  |
-| BTC2 | Bitcoin 2 | 33888 |  |
+| BTC2 | Bitcoin 2 | 33888 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/8/ccw-33888.webp) |
 | OBT | Orbiter Finance | 183151 |  |
-| STARL | StarLink | 51215 |  |
-| SHPING | SHPING | 33790 | [PNG](./assets/SHPING.png) |
-| GTAI | GT Protocol | 121747 | [PNG](./assets/GTAI.png) |
-| A8 | Ancient8 | 135603 | [PNG](./assets/A8.png) |
-| RVF | RocketX exchange | 65087 | [PNG](./assets/RVF.png) |
-| AL | ArchLoot | 130953 | [PNG](./assets/AL.png) |
-| HGPT | HyperGPT | 99259 | [PNG](./assets/HGPT.png) |
-| XAVIER | Xavier: Renegade Angel | 158471 |  |
-| KATA | Katana Inu | 60639 | [PNG](./assets/KATA.png) |
-| TRWA | Tharwa | 161755 | [PNG](./assets/TRWA.png) |
-| ALIAS | Alias | 46174 |  |
-| WOZX | Efforce | 46969 |  |
-| HOPPY | Hoppy | 147793 | [PNG](./assets/HOPPY.png) |
+| STARL | StarLink | 51215 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-51215.webp) |
+| SHPING | SHPING | 33790 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SHPING.webp) |
+| GTAI | GT Protocol | 121747 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GTAI.webp) |
+| A8 | Ancient8 | 135603 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/A8.webp) |
+| RVF | RocketX exchange | 65087 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/RVF.webp) |
+| AL | ArchLoot | 130953 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AL.webp) |
+| HGPT | HyperGPT | 99259 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HGPT.webp) |
+| XAVIER | Xavier: Renegade Angel | 158471 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-158471.webp) |
+| KATA | Katana Inu | 60639 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KATA.webp) |
+| TRWA | Tharwa | 161755 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TRWA.webp) |
+| ALIAS | Alias | 46174 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/4/ccw-46174.webp) |
+| WOZX | Efforce | 46969 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-46969.webp) |
+| HOPPY | Hoppy | 147793 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/HOPPY.webp) |
 | CL-41189 | DigitalBits | 41189 |  |
 | MORE | Moonveil | 161617 |  |
-| SAMO | Samoyedcoin | 61277 | [PNG](./assets/SAMO.png) |
-| EXRD | e-Radix | 46579 |  |
-| OORT | OORT | 122309 | [PNG](./assets/OORT.png) |
+| SAMO | Samoyedcoin | 61277 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SAMO.webp) |
+| EXRD | e-Radix | 46579 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-46579.webp) |
+| OORT | OORT | 122309 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/OORT.webp) |
 | PENGUIN | Nietzschean Penguin | 183211 |  |
-| POOH | POOH | 96967 |  |
-| GFI | Goldfinch | 121709 | [PNG](./assets/GFI.png) |
-| XTER | Xterio | 147101 | [PNG](./assets/XTER.png) |
-| ETH2X-FLI | ETH 2x Flexible Leverage Index | 48753 |  |
-| MOEW | donotfomoew | 131517 | [PNG](./assets/MOEW.png) |
-| XWC | WhiteCoin | 21 |  |
-| UNCX | UniCrypt | 46263 |  |
-| SCRT | Secret | 147625 | [PNG](./assets/SCRT.png) |
-| EVER | Everscale | 161505 | [PNG](./assets/EVER.png) |
-| KARRAT | KARRAT | 130279 | [PNG](./assets/KARRAT.png) |
-| AZERO | Aleph Zero | 62007 | [PNG](./assets/AZERO.png) |
-| READY | READY! | 146719 | [PNG](./assets/READY.png) |
-| XL1 | XL1 | 165075 | [PNG](./assets/XL1.png) |
-| LORDS | LORDS | 61051 |  |
+| POOH | POOH | 96967 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-96967.webp) |
+| GFI | Goldfinch | 121709 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/GFI.webp) |
+| XTER | Xterio | 147101 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XTER.webp) |
+| ETH2X-FLI | ETH 2x Flexible Leverage Index | 48753 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-48753.webp) |
+| MOEW | donotfomoew | 131517 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MOEW.webp) |
+| XWC | WhiteCoin | 21 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-21.webp) |
+| UNCX | UniCrypt | 46263 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-46263.webp) |
+| SCRT | Secret | 147625 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SCRT.webp) |
+| EVER | Everscale | 161505 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/EVER.webp) |
+| KARRAT | KARRAT | 130279 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/KARRAT.webp) |
+| AZERO | Aleph Zero | 62007 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/AZERO.webp) |
+| READY | READY! | 146719 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/READY.webp) |
+| XL1 | XL1 | 165075 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XL1.webp) |
+| LORDS | LORDS | 61051 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-61051.webp) |
 | OAS | Oasys | 121631 |  |
-| MITO | Mitosis | 161859 | [PNG](./assets/MITO.png) |
+| MITO | Mitosis | 161859 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/MITO.webp) |
 | PALU | Palu | 183265 |  |
-| TAKER | Taker | 161987 |  |
-| HASHAI | HashAI | 127215 |  |
-| SUNDOG | SUNDOG | 136121 | [PNG](./assets/SUNDOG.png) |
-| TEN | Tokenomy | 32401 |  |
-| SWTCH | Switchboard Protocol | 165055 |  |
-| KOMPETE | Kompete | 68985 |  |
-| CRYPTO-XDAG | Dagger | 41193 | [PNG](./assets/XDAG.png) |
-| QOM | Shiba Predator | 67209 |  |
+| TAKER | Taker | 161987 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/7/ccw-161987.webp) |
+| HASHAI | HashAI | 127215 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-127215.webp) |
+| SUNDOG | SUNDOG | 136121 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/SUNDOG.webp) |
+| TEN | Tokenomy | 32401 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-32401.webp) |
+| SWTCH | Switchboard Protocol | 165055 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-165055.webp) |
+| KOMPETE | Kompete | 68985 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/5/ccw-68985.webp) |
+| CRYPTO-XDAG | Dagger | 41193 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/XDAG.webp) |
+| QOM | Shiba Predator | 67209 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-67209.webp) |
 | BCOIN | Bomber Coin | 56519 |  |
-| DBC | DeepBrain Chain | 32345 | [PNG](./assets/DBC.png) |
-| CRYPTO-AREA | Areon Network | 85281 |  |
-| MTO | Merchant Token | 55559 |  |
-| SKEY | Skey Network | 61289 |  |
-| FUEL | Etherparty | 2166 |  |
-| TRCL | Treecle | 44871 | [PNG](./assets/TRCL.png) |
-| ETHAX | ETHAX | 70211 |  |
-| SUT | SuperTrust | 141833 |  |
-| VERT | Vertus | 148047 | [PNG](./assets/VERT.png) |
-| CRYPTO-PIRATE | PirateCash | 36406 | [PNG](./assets/PIRATECASH.png) |
+| DBC | DeepBrain Chain | 32345 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/DBC.webp) |
+| CRYPTO-AREA | Areon Network | 85281 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-85281.webp) |
+| MTO | Merchant Token | 55559 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-55559.webp) |
+| SKEY | Skey Network | 61289 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/9/ccw-61289.webp) |
+| FUEL | Etherparty | 2166 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/6/ccw-2166.webp) |
+| TRCL | Treecle | 44871 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/TRCL.webp) |
+| ETHAX | ETHAX | 70211 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/1/ccw-70211.webp) |
+| SUT | SuperTrust | 141833 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/crypto/3/ccw-141833.webp) |
+| VERT | Vertus | 148047 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/VERT.webp) |
+| CRYPTO-PIRATE | PirateCash | 36406 | [WebP](https://cdn.jsdelivr.net/gh/co-w-io/asset-icons@main/webp/assets/PIRATECASH.webp) |
 
 **1** · [2](./list/list2.md) · [3](./list/list3.md) · [4](./list/list4.md) · [5](./list/list5.md) · [6](./list/list6.md) · [7](./list/list7.md) · [8](./list/list8.md) · [9](./list/list9.md) · [10](./list/list10.md) · [11](./list/list11.md) · [12](./list/list12.md) · [13](./list/list13.md) · [14](./list/list14.md) · [15](./list/list15.md)

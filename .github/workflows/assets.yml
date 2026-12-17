@@ -7,7 +7,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: crypto-converter-widget
+      - uses: actions/checkout@v4
+        with:
+          repository: co-w-io/asset-icons
+          ref: fd7091a99223bd06ce9f97118beb3dd645c47ff2
+          path: asset-icons
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - run: python3 scripts/check-release.py
+      - run: python3 crypto-converter-widget/scripts/check-release.py

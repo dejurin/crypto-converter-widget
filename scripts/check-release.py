@@ -5,7 +5,7 @@ import re
 from datetime import datetime
 
 from assets_stats import OUTPUT, ROOT, VERSION, build_stats, read_catalog
-from list import pages
+from list import CDN, WEBP, crypto_icons, pages
 
 
 def require(condition, message):
@@ -42,15 +42,19 @@ def check_catalog(data):
     overrides = data["iconOverrides"]
     require(len(icons) == len(data["icons"]) and icons.isdisjoint(overrides), "Duplicate icon key")
     require("BTC" in icons and (icons | set(overrides)) <= keys, "Unknown or missing icon key")
-    names = icons | set(overrides.values()) | set(money)
+    artwork = crypto_icons(data)
+    aliases = {name for name in artwork.values() if name.startswith("crypto/")}
+    require(len(aliases) == 11091 and len(artwork) == 12185, "Review changed icon coverage")
+    names = set(artwork.values()) | {"assets/" + key for key in money}
     # Check actual filename case even on case-insensitive filesystems.
-    directory = ROOT / "assets"
-    files = {file.name for file in directory.iterdir()}
+    files = {p.relative_to(WEBP).as_posix() for p in WEBP.rglob("*.webp")}
+    require(len(files) == len(names) == 12351, "Unexpected WebP inventory")
     for icon in sorted(names):
-        filename = f"{icon}.png"
+        filename = f"{icon}.webp"
         require(filename in files, f"Missing icon: {filename}")
-        with (directory / filename).open("rb") as file:
-            require(file.read(8) == b"\x89PNG\r\n\x1a\n", f"Invalid PNG: {filename}")
+        with (WEBP / filename).open("rb") as file:
+            header = file.read(12)
+            require(header[:4] == b"RIFF" and header[8:] == b"WEBP", f"Invalid WebP: {filename}")
     return len(names)
 
 
@@ -58,7 +62,7 @@ def main():
     dist = ROOT / "dist"
     script = (dist / f"{VERSION}.min.js").read_bytes()
     require(script == (dist / "latest.min.js").read_bytes(), "latest.min.js does not match")
-    for marker in (VERSION.encode(), b"loadEditorCatalog", b"api.coinlore.net"):
+    for marker in (VERSION.encode(), CDN.encode(), b"loadEditorCatalog", b"api.coinlore.net"):
         require(marker in script, f"Missing widget marker: {marker!r}")
     client = (dist / f"catalog-live.{VERSION}.js").read_bytes()
     for marker in (b"CCWMarketCatalog", b"decodeCatalog", b"embedAttributes"):
@@ -80,7 +84,7 @@ def main():
     for path, text in expected_pages.items():
         require(path.read_text(encoding="utf-8") == text, f"Stale list page: {path.name}")
     print(f"{VERSION}: verified script, alias, client, {stats['total']} assets, "
-          f"{icons} PNGs and {len(expected_pages)} pages")
+          f"{icons} WebP icons and {len(expected_pages)} pages")
 
 
 if __name__ == "__main__":

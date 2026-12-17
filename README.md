@@ -1,7 +1,7 @@
 <h1 align="center">Crypto Converter ⚡ Widget 📟</h1>
 
 [![License](https://img.shields.io/github/license/dejurin/crypto-converter-widget?label=License)](./LICENSE)
-[![Bundle size (gzip)](https://img.shields.io/badge/gzip%20bundle-99.34%20kB-0A66C2)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
+[![Bundle size (gzip)](https://img.shields.io/badge/gzip%20bundle-99.69%20kB-0A66C2)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
 [![JS CDN](https://img.shields.io/badge/jsDelivr-%40latest-blue?logo=jsdelivr&logoColor=white)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js)
 [![Assets](https://img.shields.io/badge/dynamic/json?label=assets%20total&query=%24.total&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdejurin%2Fcrypto-converter-widget%2Fmaster%2Fpublic%2Fassets-stats.json)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets-stats.json)
 [![Fiat](https://img.shields.io/badge/dynamic/json?label=fiat%20assets&query=%24.fiat&url=https%3A%2F%2Fraw.githubusercontent.com%2Fdejurin%2Fcrypto-converter-widget%2Fmaster%2Fpublic%2Fassets-stats.json)](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/public/assets-stats.json)
@@ -95,9 +95,9 @@ You can find many uses for this widget, not just on the website. See how I did a
 
 The recommended embed uses `@latest/dist/latest.min.js`. It follows new tagged releases as CDN and browser caches refresh. A page using a pinned script stays on that release until its embed URL changes.
 
-[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.4.0 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.4.0/dist/3.4.0.min.js)
+[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.4.1 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.4.1/dist/3.4.1.min.js)
 
-For self-hosting, keep [3.4.0.min.js](dist/3.4.0.min.js) and [assets-3.4.0.json](dist/assets-3.4.0.json) in the same directory. The optional [catalog client](dist/catalog-live.3.4.0.js) is for editors that run without a preview. A normal embed needs only the script tag.
+For self-hosting, keep [3.4.1.min.js](dist/3.4.1.min.js) and [assets-3.4.1.json](dist/assets-3.4.1.json) in the same directory. The optional [catalog client](dist/catalog-live.3.4.1.js) is for editors that run without a preview. A normal embed needs only the script tag.
 
 ---
 
@@ -173,15 +173,21 @@ When switching assets, replace or remove the corresponding ID. For editors with 
 
 CoinLore supplies the initial price. A shared [Kraken](https://www.kraken.com/) WebSocket updates supported USD markets. When the first HTTP request fails or stalls, a fresh Kraken quote can start the conversion. Each leg of a cross uses its own Kraken quote for up to 120 seconds, then falls back to valid HTTP data. Set `streaming="false"` for HTTP only.
 
-For a restrictive Content Security Policy, allow `https://api.coinlore.net`, `https://cdn.moneyconvert.net`, the catalog origin and, when streaming, `wss://ws.kraken.com` in `connect-src`. CDN embeds also use `https://cdn.jsdelivr.net` for the script, catalog and available PNG icons.
+For a restrictive Content Security Policy, allow `https://api.coinlore.net`, `https://cdn.moneyconvert.net`, the catalog origin and, when streaming, `wss://ws.kraken.com` in `connect-src`. Allow `https://cdn.jsdelivr.net` in `img-src` for public WebP icons. When loading the widget from jsDelivr, also allow it in `script-src` and `connect-src`.
 
-The [release catalog](dist/assets-3.4.0.json) is a selection list. Some assets have no current quote. The widget requests the catalog when a visitor opens the picker and caches it for 24 hours when storage is available. Known pairs and generated embeds can start without the JSON. An older embed with an unrecognized symbol and no ID may need an earlier lookup.
+The [release catalog](dist/assets-3.4.1.json) is a selection list. Some assets have no current quote. The widget requests the catalog when a visitor opens the picker and caches it for 24 hours when storage is available. Known pairs and generated embeds can start without the JSON. An older embed with an unrecognized symbol and no ID may need an earlier lookup.
 
 With `stat="true"`, the widget shows available hourly and daily changes and 24-hour USD volume from the CoinLore response. Missing values stay hidden. While a visitor edits an amount, only that converter holds its displayed price and statistics. Leaving the field applies the latest valid quote.
 
+### Asset icons
+
+The public widget requests individual [WebP icons](https://github.com/co-w-io/asset-icons) from jsDelivr. Named files use `webp/assets/BTC.webp`. Additional currencies use the last digit of the asset ID, for example `webp/crypto/1/ccw-87251.webp`. If the image is unavailable, the widget shows an initial and keeps the quote. It never substitutes another asset with the same ticker.
+
+The WordPress shortcode generator and block inspector use the WebP files bundled with the plugin. Their previews also use local artwork.
+
 ### Verifying a standalone release
 
-Keep the versioned script, JSON and editor client together in `dist/`. Copy the same script bytes to `dist/latest.min.js` and set the version in `package.json`. The legacy files in `public/` still serve earlier versions. Generate the counters and symbol pages offline from the versioned JSON, then run the same check as CI.
+Keep the versioned script, JSON and editor client together in `dist/`. Copy the same script bytes to `dist/latest.min.js` and set the version in `package.json`. The legacy files in `public/` still serve earlier versions. Check out [asset-icons](https://github.com/co-w-io/asset-icons/tree/fd7091a99223bd06ce9f97118beb3dd645c47ff2) at the linked revision in `../asset-icons`. Generate the counters and symbol pages offline from the versioned JSON, then run the same check as CI.
 
 ```sh
 set -eu
@@ -191,6 +197,11 @@ python3 scripts/check-release.py
 ```
 
 ### Changelog ✳️
+
+#### [3.4.1] - 2026-12-17
+
+- Restored CDN icons on public WordPress pages and added 11,091 ID-based WebP icons for the standalone widget and the plugin.
+- Kept the local search catalog and 1,261 individual WebP files in the WordPress plugin for the generator and block editor.
 
 #### [3.4.0] - 2026-12-16
 
