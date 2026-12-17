@@ -91,7 +91,7 @@ msgid "Live updates"
 msgstr "실시간 업데이트"
 
 #: includes/ccw-admin-settings.php:28
-#: widget_init.php:531
+#: widget_init.php:580
 msgid "Settings"
 msgstr "설정"
 
@@ -224,7 +224,7 @@ msgstr "미리 보기"
 
 #: includes/ccw-admin-settings.php:130
 #: widget_init.php:253
-#: widget_init.php:514
+#: widget_init.php:563
 msgid "Source:"
 msgstr "출처:"
 
@@ -282,7 +282,7 @@ msgid "Your feedback helps us improve the plugin, build new features and keep it
 msgstr "여러분의 리뷰는 플러그인을 개선하고 새로운 기능을 개발하며 누구나 계속 무료로 이용할 수 있도록 하는 데 큰 힘이 됩니다."
 
 #: includes/ccw-admin-settings.php:219
-#: widget_init.php:557
+#: widget_init.php:606
 msgid "Leave a review"
 msgstr "리뷰 작성하기"
 
@@ -375,56 +375,57 @@ msgid "Live price updates"
 msgstr "실시간 가격 업데이트"
 
 #: widget_init.php:244
-#: widget_init.php:306
+#: widget_init.php:328
+#: widget_init.php:489
 msgid "This saved asset could not be identified. Select a replacement."
 msgstr "저장된 자산을 확인할 수 없습니다. 다른 자산을 선택하세요."
 
 #: widget_init.php:245
-#: widget_init.php:324
+#: widget_init.php:346
 msgid "Check the amount, fee and appearance settings."
 msgstr "금액, 수수료 및 모양 설정을 확인하세요."
 
-#: widget_init.php:385
+#: widget_init.php:407
 msgid "Search by symbol, name or ID"
 msgstr "기호, 이름 또는 ID로 검색"
 
-#: widget_init.php:386
+#: widget_init.php:408
 msgid "Searching…"
 msgstr "검색 중…"
 
-#: widget_init.php:387
+#: widget_init.php:409
 msgid "Loading more results…"
 msgstr "추가 결과를 불러오는 중…"
 
-#: widget_init.php:388
+#: widget_init.php:410
 msgid "No matching assets."
 msgstr "일치하는 자산이 없습니다."
 
-#: widget_init.php:389
+#: widget_init.php:411
 msgid "Correct the highlighted fields to generate a shortcode."
 msgstr "표시된 필드를 수정하면 쇼트코드가 생성됩니다."
 
-#: widget_init.php:390
+#: widget_init.php:412
 msgid "Shortcode copied."
 msgstr "쇼트코드를 복사했습니다."
 
-#: widget_init.php:391
+#: widget_init.php:413
 msgid "The shortcode is selected. Copy it manually."
 msgstr "쇼트코드가 선택되었습니다. 직접 복사하세요."
 
-#: widget_init.php:409
+#: widget_init.php:431
 msgid "Rate"
 msgstr "평가하기"
 
-#: widget_init.php:463
+#: widget_init.php:512
 msgid "Invalid asset identifier."
 msgstr "자산 ID가 올바르지 않습니다."
 
-#: widget_init.php:554
+#: widget_init.php:603
 msgid "Need help? (We reply quickly)"
 msgstr "도움이 필요하신가요? (빠른 답변)"
 
-#: widget_init.php:570
+#: widget_init.php:619
 msgid "Crypto Converter Settings"
 msgstr "암호화폐 변환기 설정"
 

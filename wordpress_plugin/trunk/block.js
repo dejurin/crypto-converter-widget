@@ -246,20 +246,31 @@
     }),
     baseId: { type: "string" }, quoteId: { type: "string" },
   };
-  const v2 = schema({
-    fontFamily: "inherit", backgroundColor: "#1e40af", borderRadius: "0.5rem",
-    decimalPlaces: 2, symbol: true, live: true, shadow: true, amount: "1",
-    crypto: "bitcoin", fiat: "united-states-dollar",
-  });
+  const v20 = {
+    ...schema({
+      fontFamily: "", backgroundColor: "#1e40af", borderRadius: "0.5rem",
+      decimalPlaces: 2, symbol: true, live: true,
+    }),
+    // The controls could save a string amount or a boolean toggle in 2.0.
+    amount: { type: ["number", "string"], default: 1 },
+    shadow: { type: ["string", "boolean"], default: "" },
+  };
+  const v2 = {
+    ...v20,
+    ...schema({
+      fontFamily: "inherit", shadow: true, amount: "1",
+      crypto: "bitcoin", fiat: "united-states-dollar",
+    }),
+  };
 
   function migrateV2(a) {
     const next = {
-      amount: a.amount, shadow: a.shadow, symbol: a.symbol, streaming: a.live,
+      amount: String(a.amount), shadow: Boolean(a.shadow), symbol: a.symbol, streaming: a.live,
       backgroundColor: a.backgroundColor, gradient: "", background: "",
       rounded: parseFloat(a.borderRadius) > 0, decimal: a.decimalPlaces,
     };
     if (a.className) next.className = a.className;
-    if (a.fontFamily !== "inherit") next.legacyFont = a.fontFamily;
+    if (a.fontFamily && a.fontFamily !== "inherit") next.legacyFont = a.fontFamily;
     if (a.borderRadius !== "0.5rem") next.legacyRadius = a.borderRadius;
     for (const [side, slug] of [["base", a.crypto], ["quote", a.fiat]]) {
       const pair = blockData.legacy[slug];
@@ -274,10 +285,10 @@
     return next;
   }
 
-  function staticV2(a) {
+  function staticV2(a, flag = "true") {
     const attrs = {
       fiat: a.fiat, crypto: a.crypto, amount: a.amount,
-      symbol: a.symbol && "true", live: a.live && "true", shadow: a.shadow && "true",
+      symbol: a.symbol && flag, live: a.live && flag, shadow: a.shadow && flag,
       "font-family": a.fontFamily, "background-color": a.backgroundColor,
       "decimal-places": a.decimalPlaces, "border-radius": a.borderRadius,
     };
@@ -286,13 +297,16 @@
 
   // An author without unfiltered_html may have a wrapper and attribution only.
   // Accept exactly the old wrapper in this case, never an arbitrary HTML body.
-  function historical(version, modernCredit, filtered = false) {
-    const attrs = version === 2 ? v2 : v3;
+  function historical(attrs, serialize, modernCredit = false) {
+    const filtered = !serialize;
     const attributes = { ...attrs };
     if (modernCredit) {
       attributes.savedLabel = { type: "string", source: "text", selector: ".ccw-attribution__label" };
     }
     if (filtered && !modernCredit) {
+      // The tag is gone, so retain both 2.0 and later comment types.
+      attributes.amount = { type: ["string", "number"] };
+      attributes.shadow = { type: ["boolean", "string"] };
       for (const key of Object.keys(v2)) {
         if (!attributes[key]) attributes[key] = { type: v2[key].type };
       }
@@ -301,15 +315,21 @@
       attributes,
       save({ attributes: a }) {
         return el("div", useBlockProps.save(),
-          filtered ? null : el(tag, version === 2 ? staticV2(a) : staticV3(a)),
+          filtered ? null : el(tag, serialize(a)),
           modernCredit ? renderAttribution("", a.savedLabel) : renderLegacyAttribution()
         );
       },
       migrate({ savedLabel, ...a }) {
         // Gutenberg uses the migration result directly without adding new defaults.
-        if (version === 2 || (filtered && Object.keys(v2).some(k => !v3[k] && a[k] !== undefined))) {
-          const defaults = Object.fromEntries(Object.entries(v2).map(([k, v]) => [k, v.default]));
-          a = migrateV2({ ...defaults, ...a });
+        const firstFormat = attrs === v20 || typeof a.amount === "number" || typeof a.shadow === "string";
+        const legacyKeys = Object.keys(v2).some(k => !v3[k] && a[k] !== undefined);
+        if (attrs !== v3 || (filtered && (firstFormat || legacyKeys))) {
+          // KSES-filtered blocks can have undefined keys. Apply the original defaults.
+          if (firstFormat && a.shadow === undefined) a.shadow = false;
+          for (const [key, field] of Object.entries(v2)) {
+            if (a[key] === undefined) a[key] = field.default;
+          }
+          a = migrateV2(a);
         }
         return blocks.getBlockAttributes(blockName, "", a);
       },
@@ -453,8 +473,12 @@
     },
     save: () => null,
     deprecated: [
-      historical(3, true), historical(3, false), historical(2, false),
-      historical(3, true, true), historical(3, false, true),
+      historical(v3, staticV3, true), historical(v3, staticV3),
+      historical(v2, staticV2),
+      // 2.1.0–2.1.2 serialized boolean flags instead of strings.
+      historical(v2, a => staticV2(a, true)),
+      historical(v20, staticV2),
+      historical(v3, null, true), historical(v3, null),
     ],
   });
 })(window.wp.blocks, window.wp.blockEditor, window.wp.element, window.wp.components);

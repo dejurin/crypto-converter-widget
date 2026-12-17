@@ -91,7 +91,7 @@ msgid "Live updates"
 msgstr "即時更新"
 
 #: includes/ccw-admin-settings.php:28
-#: widget_init.php:531
+#: widget_init.php:580
 msgid "Settings"
 msgstr "設定"
 
@@ -224,7 +224,7 @@ msgstr "預覽"
 
 #: includes/ccw-admin-settings.php:130
 #: widget_init.php:253
-#: widget_init.php:514
+#: widget_init.php:563
 msgid "Source:"
 msgstr "資料來源："
 
@@ -282,7 +282,7 @@ msgid "Your feedback helps us improve the plugin, build new features and keep it
 msgstr "您的評論能協助我們改善外掛、開發新功能，並持續讓所有人免費使用。"
 
 #: includes/ccw-admin-settings.php:219
-#: widget_init.php:557
+#: widget_init.php:606
 msgid "Leave a review"
 msgstr "撰寫評論"
 
@@ -375,56 +375,57 @@ msgid "Live price updates"
 msgstr "即時更新價格"
 
 #: widget_init.php:244
-#: widget_init.php:306
+#: widget_init.php:328
+#: widget_init.php:489
 msgid "This saved asset could not be identified. Select a replacement."
 msgstr "無法辨識已儲存的資產。請選取其他資產。"
 
 #: widget_init.php:245
-#: widget_init.php:324
+#: widget_init.php:346
 msgid "Check the amount, fee and appearance settings."
 msgstr "請檢查金額、手續費及外觀設定。"
 
-#: widget_init.php:385
+#: widget_init.php:407
 msgid "Search by symbol, name or ID"
 msgstr "依代號、名稱或 ID 搜尋"
 
-#: widget_init.php:386
+#: widget_init.php:408
 msgid "Searching…"
 msgstr "搜尋中…"
 
-#: widget_init.php:387
+#: widget_init.php:409
 msgid "Loading more results…"
 msgstr "正在載入更多結果…"
 
-#: widget_init.php:388
+#: widget_init.php:410
 msgid "No matching assets."
 msgstr "找不到符合條件的資產。"
 
-#: widget_init.php:389
+#: widget_init.php:411
 msgid "Correct the highlighted fields to generate a shortcode."
 msgstr "請修正標示的欄位以產生短代碼。"
 
-#: widget_init.php:390
+#: widget_init.php:412
 msgid "Shortcode copied."
 msgstr "已複製短代碼。"
 
-#: widget_init.php:391
+#: widget_init.php:413
 msgid "The shortcode is selected. Copy it manually."
 msgstr "已選取短代碼。請手動複製。"
 
-#: widget_init.php:409
+#: widget_init.php:431
 msgid "Rate"
 msgstr "評分"
 
-#: widget_init.php:463
+#: widget_init.php:512
 msgid "Invalid asset identifier."
 msgstr "資產 ID 無效。"
 
-#: widget_init.php:554
+#: widget_init.php:603
 msgid "Need help? (We reply quickly)"
 msgstr "需要協助嗎？（我們會儘快回覆）"
 
-#: widget_init.php:570
+#: widget_init.php:619
 msgid "Crypto Converter Settings"
 msgstr "加密貨幣換算器設定"
 

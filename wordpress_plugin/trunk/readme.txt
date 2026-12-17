@@ -133,7 +133,8 @@ Updated widget assets, Gutenberg block compatibility, attribution styling, metad
 * Restore aggregated base prices and use fresh live prices for supported markets. Reject stale quotes.
 * Bundle the engine, icons and a searchable catalog of 14,980 assets. Distinguish assets that share a symbol.
 * Update the shortcode generator and block editor with icons, scrolling results and automatic IDs when needed.
-* Preserve existing block settings. Flag unresolved legacy names instead of silently substituting another asset.
+* Restore currency pairs and decimal settings in 1.x and 2.x shortcodes, including sidebar widgets.
+* Preserve amounts and settings when reopening early Gutenberg blocks. Flag unresolved legacy names.
 * Preserve typed amounts and cursor position during rate updates. Support up to eight decimal places without padding.
 * Refresh the bundled translations and document market data connections.
 

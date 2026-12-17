@@ -91,7 +91,7 @@ msgid "Live updates"
 msgstr "リアルタイム更新"
 
 #: includes/ccw-admin-settings.php:28
-#: widget_init.php:531
+#: widget_init.php:580
 msgid "Settings"
 msgstr "設定"
 
@@ -224,7 +224,7 @@ msgstr "プレビュー"
 
 #: includes/ccw-admin-settings.php:130
 #: widget_init.php:253
-#: widget_init.php:514
+#: widget_init.php:563
 msgid "Source:"
 msgstr "提供元："
 
@@ -282,7 +282,7 @@ msgid "Your feedback helps us improve the plugin, build new features and keep it
 msgstr "皆様のレビューが、プラグインの改善や新機能の開発、無料での提供を続けるための支えになります。"
 
 #: includes/ccw-admin-settings.php:219
-#: widget_init.php:557
+#: widget_init.php:606
 msgid "Leave a review"
 msgstr "レビューを書く"
 
@@ -375,56 +375,57 @@ msgid "Live price updates"
 msgstr "価格のリアルタイム更新"
 
 #: widget_init.php:244
-#: widget_init.php:306
+#: widget_init.php:328
+#: widget_init.php:489
 msgid "This saved asset could not be identified. Select a replacement."
 msgstr "保存された資産を特定できません。別の資産を選択してください。"
 
 #: widget_init.php:245
-#: widget_init.php:324
+#: widget_init.php:346
 msgid "Check the amount, fee and appearance settings."
 msgstr "金額、手数料、外観の設定を確認してください。"
 
-#: widget_init.php:385
+#: widget_init.php:407
 msgid "Search by symbol, name or ID"
 msgstr "シンボル、名前、ID で検索"
 
-#: widget_init.php:386
+#: widget_init.php:408
 msgid "Searching…"
 msgstr "検索中…"
 
-#: widget_init.php:387
+#: widget_init.php:409
 msgid "Loading more results…"
 msgstr "次の検索結果を読み込み中…"
 
-#: widget_init.php:388
+#: widget_init.php:410
 msgid "No matching assets."
 msgstr "一致する資産がありません。"
 
-#: widget_init.php:389
+#: widget_init.php:411
 msgid "Correct the highlighted fields to generate a shortcode."
 msgstr "強調表示された項目を修正すると、ショートコードが生成されます。"
 
-#: widget_init.php:390
+#: widget_init.php:412
 msgid "Shortcode copied."
 msgstr "ショートコードをコピーしました。"
 
-#: widget_init.php:391
+#: widget_init.php:413
 msgid "The shortcode is selected. Copy it manually."
 msgstr "ショートコードを選択しました。手動でコピーしてください。"
 
-#: widget_init.php:409
+#: widget_init.php:431
 msgid "Rate"
 msgstr "評価する"
 
-#: widget_init.php:463
+#: widget_init.php:512
 msgid "Invalid asset identifier."
 msgstr "資産 ID が無効です。"
 
-#: widget_init.php:554
+#: widget_init.php:603
 msgid "Need help? (We reply quickly)"
 msgstr "お困りですか？（迅速にお答えします）"
 
-#: widget_init.php:570
+#: widget_init.php:619
 msgid "Crypto Converter Settings"
 msgstr "暗号資産コンバーターの設定"
 

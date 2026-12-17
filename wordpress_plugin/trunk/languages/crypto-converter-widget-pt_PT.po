@@ -91,7 +91,7 @@ msgid "Live updates"
 msgstr "Atualizações em tempo real"
 
 #: includes/ccw-admin-settings.php:28
-#: widget_init.php:531
+#: widget_init.php:580
 msgid "Settings"
 msgstr "Definições"
 
@@ -224,7 +224,7 @@ msgstr "Pré-visualização"
 
 #: includes/ccw-admin-settings.php:130
 #: widget_init.php:253
-#: widget_init.php:514
+#: widget_init.php:563
 msgid "Source:"
 msgstr "Fonte:"
 
@@ -282,7 +282,7 @@ msgid "Your feedback helps us improve the plugin, build new features and keep it
 msgstr "A sua opinião ajuda-nos a melhorar o plugin, a criar novas funcionalidades e a mantê-lo gratuito para todos."
 
 #: includes/ccw-admin-settings.php:219
-#: widget_init.php:557
+#: widget_init.php:606
 msgid "Leave a review"
 msgstr "Deixar uma avaliação"
 
@@ -375,56 +375,57 @@ msgid "Live price updates"
 msgstr "Cotações em tempo real"
 
 #: widget_init.php:244
-#: widget_init.php:306
+#: widget_init.php:328
+#: widget_init.php:489
 msgid "This saved asset could not be identified. Select a replacement."
 msgstr "Não foi possível identificar o ativo guardado. Selecione outro."
 
 #: widget_init.php:245
-#: widget_init.php:324
+#: widget_init.php:346
 msgid "Check the amount, fee and appearance settings."
 msgstr "Verifique o montante, a comissão e as definições de aspeto."
 
-#: widget_init.php:385
+#: widget_init.php:407
 msgid "Search by symbol, name or ID"
 msgstr "Pesquisar por símbolo, nome ou ID"
 
-#: widget_init.php:386
+#: widget_init.php:408
 msgid "Searching…"
 msgstr "A pesquisar…"
 
-#: widget_init.php:387
+#: widget_init.php:409
 msgid "Loading more results…"
 msgstr "A carregar mais resultados…"
 
-#: widget_init.php:388
+#: widget_init.php:410
 msgid "No matching assets."
 msgstr "Nenhum ativo encontrado."
 
-#: widget_init.php:389
+#: widget_init.php:411
 msgid "Correct the highlighted fields to generate a shortcode."
 msgstr "Corrija os campos assinalados para gerar um shortcode."
 
-#: widget_init.php:390
+#: widget_init.php:412
 msgid "Shortcode copied."
 msgstr "Shortcode copiado."
 
-#: widget_init.php:391
+#: widget_init.php:413
 msgid "The shortcode is selected. Copy it manually."
 msgstr "O shortcode está selecionado. Copie-o manualmente."
 
-#: widget_init.php:409
+#: widget_init.php:431
 msgid "Rate"
 msgstr "Avaliar"
 
-#: widget_init.php:463
+#: widget_init.php:512
 msgid "Invalid asset identifier."
 msgstr "Identificador do ativo inválido."
 
-#: widget_init.php:554
+#: widget_init.php:603
 msgid "Need help? (We reply quickly)"
 msgstr "Precisa de ajuda? (Respondemos rapidamente)"
 
-#: widget_init.php:570
+#: widget_init.php:619
 msgid "Crypto Converter Settings"
 msgstr "Definições do conversor de criptomoedas"
 

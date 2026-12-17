@@ -91,7 +91,7 @@ msgid "Live updates"
 msgstr "อัปเดตแบบเรียลไทม์"
 
 #: includes/ccw-admin-settings.php:28
-#: widget_init.php:531
+#: widget_init.php:580
 msgid "Settings"
 msgstr "การตั้งค่า"
 
@@ -224,7 +224,7 @@ msgstr "ดูตัวอย่าง"
 
 #: includes/ccw-admin-settings.php:130
 #: widget_init.php:253
-#: widget_init.php:514
+#: widget_init.php:563
 msgid "Source:"
 msgstr "ที่มา:"
 
@@ -282,7 +282,7 @@ msgid "Your feedback helps us improve the plugin, build new features and keep it
 msgstr "รีวิวของคุณช่วยให้เราปรับปรุงปลั๊กอิน พัฒนาฟีเจอร์ใหม่ และให้ทุกคนใช้งานได้ฟรีต่อไป"
 
 #: includes/ccw-admin-settings.php:219
-#: widget_init.php:557
+#: widget_init.php:606
 msgid "Leave a review"
 msgstr "เขียนรีวิว"
 
@@ -375,56 +375,57 @@ msgid "Live price updates"
 msgstr "อัปเดตราคาแบบเรียลไทม์"
 
 #: widget_init.php:244
-#: widget_init.php:306
+#: widget_init.php:328
+#: widget_init.php:489
 msgid "This saved asset could not be identified. Select a replacement."
 msgstr "ไม่สามารถระบุสินทรัพย์ที่บันทึกไว้ได้ โปรดเลือกสินทรัพย์อื่นแทน"
 
 #: widget_init.php:245
-#: widget_init.php:324
+#: widget_init.php:346
 msgid "Check the amount, fee and appearance settings."
 msgstr "ตรวจสอบจำนวนเงิน ค่าธรรมเนียม และการตั้งค่ารูปลักษณ์"
 
-#: widget_init.php:385
+#: widget_init.php:407
 msgid "Search by symbol, name or ID"
 msgstr "ค้นหาด้วยสัญลักษณ์ ชื่อ หรือ ID"
 
-#: widget_init.php:386
+#: widget_init.php:408
 msgid "Searching…"
 msgstr "กำลังค้นหา…"
 
-#: widget_init.php:387
+#: widget_init.php:409
 msgid "Loading more results…"
 msgstr "กำลังโหลดผลลัพธ์เพิ่มเติม…"
 
-#: widget_init.php:388
+#: widget_init.php:410
 msgid "No matching assets."
 msgstr "ไม่พบสินทรัพย์ที่ตรงกัน"
 
-#: widget_init.php:389
+#: widget_init.php:411
 msgid "Correct the highlighted fields to generate a shortcode."
 msgstr "แก้ไขช่องที่ไฮไลต์เพื่อสร้างชอร์ตโค้ด"
 
-#: widget_init.php:390
+#: widget_init.php:412
 msgid "Shortcode copied."
 msgstr "คัดลอกชอร์ตโค้ดแล้ว"
 
-#: widget_init.php:391
+#: widget_init.php:413
 msgid "The shortcode is selected. Copy it manually."
 msgstr "เลือกชอร์ตโค้ดแล้ว โปรดคัดลอกด้วยตนเอง"
 
-#: widget_init.php:409
+#: widget_init.php:431
 msgid "Rate"
 msgstr "ให้คะแนน"
 
-#: widget_init.php:463
+#: widget_init.php:512
 msgid "Invalid asset identifier."
 msgstr "รหัสสินทรัพย์ไม่ถูกต้อง"
 
-#: widget_init.php:554
+#: widget_init.php:603
 msgid "Need help? (We reply quickly)"
 msgstr "ต้องการความช่วยเหลือไหม (เราตอบกลับรวดเร็ว)"
 
-#: widget_init.php:570
+#: widget_init.php:619
 msgid "Crypto Converter Settings"
 msgstr "การตั้งค่าเครื่องมือแปลงสกุลเงินดิจิทัล"
 

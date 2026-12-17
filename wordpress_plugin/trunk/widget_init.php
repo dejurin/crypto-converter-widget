@@ -204,7 +204,7 @@ class CCW_Crypto_Converter_Widget
             'handler' => $this->handler,
             'iconUrl' => plugins_url('assets/public/icons-' . CCW_WIDGET_VERSION . '/', __FILE__),
             'cold' => $this->CCW_load_json_file(__DIR__ . '/includes/block-icons.json'),
-            'legacy' => $this->CCW_load_json_file(__DIR__ . '/includes/legacy-assets.json'),
+            'legacy' => $this->CCW_legacy_assets(),
             'gradients' => $this->gradients,
             'locales'   => $this->locales,
             'i18n' => [
@@ -255,10 +255,19 @@ class CCW_Crypto_Converter_Widget
         ]);
     }
 
-    // WordPress supplies the current defaults even for a block saved by 2.x.
-    private function CCW_legacy_block($attrs, $raw)
+    private function CCW_legacy_assets()
     {
-        $legacy = $this->CCW_load_json_file(__DIR__ . '/includes/legacy-assets.json');
+        static $assets;
+        if (null === $assets) {
+            $assets = $this->CCW_load_json_file(__DIR__ . '/includes/legacy-assets.json');
+        }
+        return $assets;
+    }
+
+    // WordPress supplies the current defaults even for a block saved by 2.x.
+    private function CCW_legacy_block($attrs, $raw, $first_format)
+    {
+        $legacy = $this->CCW_legacy_assets();
         foreach (['base' => ['crypto', 'bitcoin'], 'quote' => ['fiat', 'united-states-dollar']] as $side => $source) {
             $slug = array_key_exists($source[0], $raw) ? $raw[$source[0]] : $source[1];
             $entry = is_string($slug) && isset($legacy[$slug]) ? $legacy[$slug] : [];
@@ -267,6 +276,13 @@ class CCW_Crypto_Converter_Widget
             if (isset($entry[1])) {
                 $attrs[$side . 'Id'] = $entry[1];
             }
+        }
+        // In 2.0 the amount was numeric and the shadow flag was a string.
+        if ($first_format) {
+            if (isset($raw['amount']) && (is_int($raw['amount']) || is_float($raw['amount']))) {
+                $attrs['amount'] = (string) $raw['amount'];
+            }
+            $attrs['shadow'] = !empty($raw['shadow']);
         }
         $attrs['decimal'] = isset($raw['decimalPlaces']) ? $raw['decimalPlaces'] : 2;
         $attrs['streaming'] = !isset($raw['live']) || true === $raw['live'];
@@ -292,10 +308,16 @@ class CCW_Crypto_Converter_Widget
     {
         $raw = $block->parsed_block['attrs'];
         $old_keys = ['crypto', 'fiat', 'live', 'borderRadius', 'decimalPlaces', 'fontFamily'];
-        $legacy = array_intersect($old_keys, array_keys($raw))
-            || preg_match('/<crypto-converter-widget\s[^>]*\b(?:crypto|fiat|decimal-places|border-radius)=/i', $content);
+        $old_markup = preg_match('/<crypto-converter-widget\s[^>]*\b(?:crypto|fiat|decimal-places|border-radius)=/i', $content);
+        // A filtered author post may retain only the old comment types.
+        $first_format = !array_intersect(['base', 'quote', 'crypto', 'fiat'], array_keys($raw)) && (
+            ($old_markup && false === strpos($content, 'fiat='))
+            || (isset($raw['amount']) && (is_int($raw['amount']) || is_float($raw['amount'])))
+            || (isset($raw['shadow']) && is_string($raw['shadow']))
+        );
+        $legacy = $first_format || $old_markup || array_intersect($old_keys, array_keys($raw));
         if ($legacy) {
-            $attrs = $this->CCW_legacy_block($attrs, $raw);
+            $attrs = $this->CCW_legacy_block($attrs, $raw, $first_format);
         }
         $widget = [];
         foreach (['base', 'quote'] as $side) {
@@ -454,6 +476,33 @@ class CCW_Crypto_Converter_Widget
      */
     public function CCW_shortcode($attr)
     {
+        // Resolve old CoinCap slugs only for sides without a modern code or ID.
+        if (is_array($attr)) {
+            foreach (['crypto' => 'base', 'fiat' => 'quote'] as $old => $side) {
+                $id = $side . '-id';
+                if (!isset($attr[$old]) || isset($attr[$side]) || isset($attr[$id])) {
+                    continue;
+                }
+                $slug = is_string($attr[$old]) ? trim($attr[$old]) : '';
+                $assets = $this->CCW_legacy_assets();
+                if (!isset($assets[$slug])) {
+                    return esc_html__('This saved asset could not be identified. Select a replacement.', 'crypto-converter-widget');
+                }
+                $attr[$side] = $assets[$slug][0];
+                if (isset($assets[$slug][1])) {
+                    $attr[$id] = $assets[$slug][1];
+                }
+            }
+            foreach (['decimal-places' => 'decimal', 'live' => 'streaming'] as $old => $key) {
+                if (isset($attr[$old]) && !isset($attr[$key])) {
+                    $attr[$key] = $attr[$old];
+                }
+            }
+            if (!isset($attr['rounded']) && isset($attr['border-radius']) && is_string($attr['border-radius'])) {
+                $attr['rounded'] = (float) $attr['border-radius'] > 0 ? 'true' : 'false';
+            }
+        }
+
         // A malformed explicit ID must never silently resolve to another asset.
         foreach (['base', 'quote'] as $side) {
             $key = $side . '-id';
