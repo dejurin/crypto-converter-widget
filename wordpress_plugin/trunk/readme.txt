@@ -95,14 +95,14 @@ When you view the converter on a page or preview it in the editor or settings, y
 Visit the [WordPress support forum](https://wordpress.org/support/plugin/crypto-converter-widget/).
 
 == Screenshots ==
-1. screenshot-1.gif - Animated converter preview in a compact layout.
-2. screenshot-2.jpg - Plugin settings screen in the WordPress admin area.
-3. screenshot-3.png - Custom widget style with branded colors and gradient background.
-4. screenshot-4.png - Dark theme widget preview.
-5. screenshot-5.png - Light theme widget preview.
-6. screenshot-6.png - Gutenberg editor integration.
-7. screenshot-7.png - Gutenberg block settings sidebar.
-8. screenshot-8.jpg - Example website integration.
+1. Convert Bitcoin to US dollars directly on a WordPress page.
+2. Check the 24-hour price change and trading volume for Ethereum.
+3. Search more than 14,000 assets by name or symbol.
+4. Find Crypto Converter Widget in the Gutenberg block inserter.
+5. Choose a currency pair, set the amount and adjust decimal places in the block editor.
+6. Preview a Dogecoin converter and copy its shortcode.
+7. Match your site with a light or dark theme.
+8. See the price of gold in US dollars on desktop and mobile.
 
 == Upgrade Notice ==
 
