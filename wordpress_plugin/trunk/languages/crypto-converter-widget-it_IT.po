@@ -18,7 +18,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: widget_init.php:8
-#: widget_init.php:212
+#: widget_init.php:213
 msgid "Crypto Converter ⚡ Widget"
 msgstr "Widget ⚡ Convertitore di criptovalute"
 
@@ -33,12 +33,12 @@ msgid "Add a live crypto converter to your site. 14,000+ assets. Gutenberg block
 msgstr "Convertitore crypto in tempo reale. Oltre 14.000 asset. Blocco Gutenberg o shortcode. Senza chiave API."
 
 #. Author of the plugin
-#: widget_init.php:12
+#: widget_init.php:14
 msgid "CurrencyRate.today"
 msgstr "CurrencyRate.today"
 
 #. Author URI of the plugin
-#: widget_init.php:13
+#: widget_init.php:15
 msgid "https://currencyrate.today/"
 msgstr "https://currencyrate.today/"
 
@@ -63,17 +63,17 @@ msgid "Rating"
 msgstr "Valutazione"
 
 #: includes/ccw-admin-settings.php:13
-#: widget_init.php:237
+#: widget_init.php:238
 msgid "Rounded"
 msgstr "Angoli arrotondati"
 
 #: includes/ccw-admin-settings.php:14
-#: widget_init.php:215
+#: widget_init.php:216
 msgid "Shadow"
 msgstr "Ombra"
 
 #: includes/ccw-admin-settings.php:15
-#: widget_init.php:220
+#: widget_init.php:221
 msgid "Border"
 msgstr "Bordo"
 
@@ -82,7 +82,7 @@ msgid "Symbol"
 msgstr "Simbolo"
 
 #: includes/ccw-admin-settings.php:17
-#: widget_init.php:238
+#: widget_init.php:239
 msgid "Stats"
 msgstr "Statistiche"
 
@@ -91,12 +91,12 @@ msgid "Live updates"
 msgstr "Aggiornamenti in tempo reale"
 
 #: includes/ccw-admin-settings.php:28
-#: widget_init.php:580
+#: widget_init.php:581
 msgid "Settings"
 msgstr "Impostazioni"
 
 #: includes/ccw-admin-settings.php:31
-#: widget_init.php:239
+#: widget_init.php:240
 msgid "Base"
 msgstr "Valuta di base"
 
@@ -105,7 +105,7 @@ msgid "Swap base and quote"
 msgstr "Inverti le valute"
 
 #: includes/ccw-admin-settings.php:38
-#: widget_init.php:240
+#: widget_init.php:241
 msgid "Quote"
 msgstr "Valuta di quotazione"
 
@@ -114,7 +114,7 @@ msgid "Search by symbol, name or ID. The shortcode includes an ID only when need
 msgstr "Cerca per simbolo, nome o ID. Lo shortcode include l’ID solo quando serve."
 
 #: includes/ccw-admin-settings.php:45
-#: widget_init.php:211
+#: widget_init.php:212
 msgid "Amount"
 msgstr "Importo"
 
@@ -123,7 +123,7 @@ msgid "Enter a valid amount."
 msgstr "Inserisci un importo valido."
 
 #: includes/ccw-admin-settings.php:50
-#: widget_init.php:246
+#: widget_init.php:247
 msgid "Tax/Fee"
 msgstr "Imposta/Commissione"
 
@@ -136,13 +136,13 @@ msgid "Decimal places"
 msgstr "Cifre decimali"
 
 #: includes/ccw-admin-settings.php:59
-#: widget_init.php:236
+#: widget_init.php:237
 msgid "Locale"
 msgstr "Formato dei numeri"
 
 #: includes/ccw-admin-settings.php:61
 #: includes/ccw-admin-settings.php:75
-#: widget_init.php:248
+#: widget_init.php:249
 msgid "Auto"
 msgstr "Automatico"
 
@@ -151,32 +151,32 @@ msgid "Appearance"
 msgstr "Aspetto"
 
 #: includes/ccw-admin-settings.php:73
-#: widget_init.php:247
+#: widget_init.php:248
 msgid "Theme"
 msgstr "Tema"
 
 #: includes/ccw-admin-settings.php:76
-#: widget_init.php:249
+#: widget_init.php:250
 msgid "Light"
 msgstr "Chiaro"
 
 #: includes/ccw-admin-settings.php:77
-#: widget_init.php:250
+#: widget_init.php:251
 msgid "Dark"
 msgstr "Scuro"
 
 #: includes/ccw-admin-settings.php:81
-#: widget_init.php:251
+#: widget_init.php:252
 msgid "Gradient"
 msgstr "Sfumatura"
 
 #: includes/ccw-admin-settings.php:83
-#: widget_init.php:231
+#: widget_init.php:232
 msgid "None"
 msgstr "Nessuna"
 
 #: includes/ccw-admin-settings.php:90
-#: widget_init.php:219
+#: widget_init.php:220
 msgid "Color"
 msgstr "Colore"
 
@@ -193,7 +193,7 @@ msgid "Use a hex color such as #2271b1."
 msgstr "Usa un colore esadecimale come #2271b1."
 
 #: includes/ccw-admin-settings.php:99
-#: widget_init.php:252
+#: widget_init.php:253
 msgid "Degrees"
 msgstr "Gradi"
 
@@ -206,7 +206,7 @@ msgid "Random gradient"
 msgstr "Sfumatura casuale"
 
 #: includes/ccw-admin-settings.php:109
-#: widget_init.php:221
+#: widget_init.php:222
 msgid "Options"
 msgstr "Opzioni"
 
@@ -223,13 +223,13 @@ msgid "Preview"
 msgstr "Anteprima"
 
 #: includes/ccw-admin-settings.php:130
-#: widget_init.php:253
-#: widget_init.php:563
+#: widget_init.php:254
+#: widget_init.php:564
 msgid "Source:"
 msgstr "Fonte:"
 
 #: includes/ccw-admin-settings.php:136
-#: widget_init.php:227
+#: widget_init.php:228
 msgid "Shortcode"
 msgstr "Shortcode"
 
@@ -282,150 +282,150 @@ msgid "Your feedback helps us improve the plugin, build new features and keep it
 msgstr "Le tue recensioni ci aiutano a migliorare il plugin, aggiungere nuove funzionalità e mantenerlo gratuito per tutti."
 
 #: includes/ccw-admin-settings.php:219
-#: widget_init.php:606
+#: widget_init.php:607
 msgid "Leave a review"
 msgstr "Lascia una recensione"
 
-#: widget_init.php:187
+#: widget_init.php:188
 msgid "Asset list unavailable. Reopen the selector to retry."
 msgstr "Elenco degli asset non disponibile. Riapri il selettore per riprovare."
 
-#: widget_init.php:188
+#: widget_init.php:189
 msgid "An older widget is already loaded. Save your work and reload the page."
 msgstr "È già caricata una versione precedente del widget. Salva le modifiche e ricarica la pagina."
 
-#: widget_init.php:213
+#: widget_init.php:214
 msgid "A simple block for displaying Crypto Converter ⚡ Widget."
 msgstr "Un blocco per mostrare il widget ⚡ Convertitore di criptovalute."
 
-#: widget_init.php:214
+#: widget_init.php:215
 msgid "Container"
 msgstr "Contenitore"
 
-#: widget_init.php:216
+#: widget_init.php:217
 msgid "Decimal Places"
 msgstr "Cifre decimali"
 
-#: widget_init.php:217
+#: widget_init.php:218
 msgid "Background Color"
 msgstr "Colore di sfondo"
 
-#: widget_init.php:218
+#: widget_init.php:219
 msgid "Style"
 msgstr "Stile"
 
-#: widget_init.php:222
+#: widget_init.php:223
 msgid "Display"
 msgstr "Visualizzazione"
 
-#: widget_init.php:223
+#: widget_init.php:224
 msgid "Fiat money"
 msgstr "Valute tradizionali"
 
-#: widget_init.php:224
+#: widget_init.php:225
 msgid "Fiat symbol"
 msgstr "Simbolo della valuta"
 
-#: widget_init.php:225
+#: widget_init.php:226
 msgid "Font Family"
 msgstr "Famiglia di caratteri"
 
-#: widget_init.php:226
+#: widget_init.php:227
 msgid "About"
 msgstr "Informazioni"
 
-#: widget_init.php:228
+#: widget_init.php:229
 msgid "❤️ Rate plugin ★★★★★"
 msgstr "❤️ Valuta il plugin ★★★★★"
 
-#: widget_init.php:229
+#: widget_init.php:230
 msgid "Widget"
 msgstr "Widget"
 
-#: widget_init.php:230
+#: widget_init.php:231
 msgid "DEMO 👀"
 msgstr "Demo 👀"
 
-#: widget_init.php:232
+#: widget_init.php:233
 msgid "Converter"
 msgstr "Convertitore"
 
-#: widget_init.php:233
+#: widget_init.php:234
 msgid "Crypto"
 msgstr "Criptovalute"
 
-#: widget_init.php:234
+#: widget_init.php:235
 msgid "Live"
 msgstr "In tempo reale"
 
-#: widget_init.php:235
+#: widget_init.php:236
 msgid "Clear Colors"
 msgstr "Ripristina colori"
 
-#: widget_init.php:241
+#: widget_init.php:242
 msgid "From"
 msgstr "Da"
 
-#: widget_init.php:242
+#: widget_init.php:243
 msgid "To"
 msgstr "A"
 
-#: widget_init.php:243
+#: widget_init.php:244
 msgid "Live price updates"
 msgstr "Prezzi in tempo reale"
 
-#: widget_init.php:244
-#: widget_init.php:328
-#: widget_init.php:489
+#: widget_init.php:245
+#: widget_init.php:329
+#: widget_init.php:490
 msgid "This saved asset could not be identified. Select a replacement."
 msgstr "Impossibile identificare l’asset salvato. Selezionane un altro."
 
-#: widget_init.php:245
-#: widget_init.php:346
+#: widget_init.php:246
+#: widget_init.php:347
 msgid "Check the amount, fee and appearance settings."
 msgstr "Controlla l’importo, la commissione e le impostazioni dell’aspetto."
 
-#: widget_init.php:407
+#: widget_init.php:408
 msgid "Search by symbol, name or ID"
 msgstr "Cerca per simbolo, nome o ID"
 
-#: widget_init.php:408
+#: widget_init.php:409
 msgid "Searching…"
 msgstr "Ricerca in corso…"
 
-#: widget_init.php:409
+#: widget_init.php:410
 msgid "Loading more results…"
 msgstr "Caricamento di altri risultati…"
 
-#: widget_init.php:410
+#: widget_init.php:411
 msgid "No matching assets."
 msgstr "Nessun asset corrispondente."
 
-#: widget_init.php:411
+#: widget_init.php:412
 msgid "Correct the highlighted fields to generate a shortcode."
 msgstr "Correggi i campi evidenziati per generare lo shortcode."
 
-#: widget_init.php:412
+#: widget_init.php:413
 msgid "Shortcode copied."
 msgstr "Shortcode copiato."
 
-#: widget_init.php:413
+#: widget_init.php:414
 msgid "The shortcode is selected. Copy it manually."
 msgstr "Lo shortcode è selezionato. Copialo manualmente."
 
-#: widget_init.php:431
+#: widget_init.php:432
 msgid "Rate"
 msgstr "Valuta"
 
-#: widget_init.php:512
+#: widget_init.php:513
 msgid "Invalid asset identifier."
 msgstr "Identificativo dell’asset non valido."
 
-#: widget_init.php:603
+#: widget_init.php:604
 msgid "Need help? (We reply quickly)"
 msgstr "Ti serve aiuto? (Rispondiamo in tempi brevi)"
 
-#: widget_init.php:619
+#: widget_init.php:620
 msgid "Crypto Converter Settings"
 msgstr "Impostazioni del convertitore di criptovalute"
 

@@ -9,6 +9,8 @@ Plugin Name: Crypto Converter ⚡ Widget
 Plugin URI: https://co-w.io/
 Description: Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required.
 Version: 3.4.0
+Requires at least: 6.3
+Requires PHP: 7.0
 Author: CurrencyRate.today
 Author URI: https://currencyrate.today/
 License: GPLv2 or later
@@ -53,7 +55,7 @@ class CCW_Crypto_Converter_Widget
 
     private function __construct()
     {
-        add_action('plugins_loaded', [$this, 'CCW_load_textdomain'], 5);
+        $this->CCW_load_textdomain();
         add_action('init', [$this, 'CCW_register_public_script'], 5);
         add_action('init', [$this, 'CCW_register_block'], 10);
         add_shortcode(CCW_PLUGIN_SLUG, [$this, 'CCW_shortcode']);
@@ -107,17 +109,16 @@ class CCW_Crypto_Converter_Widget
     }
 
     /**
-     * Load the translation data.
+     * Register bundled translations for on-demand loading before WordPress 6.8.
      *
      * @return void
      */
     public function CCW_load_textdomain()
     {
-        load_plugin_textdomain(
-            'crypto-converter-widget',
-            false,
-            dirname(plugin_basename(__FILE__)) . '/languages'
-        );
+        // WordPress 6.8+ registers the Domain Path header automatically.
+        if (isset($GLOBALS['wp_textdomain_registry']) && version_compare($GLOBALS['wp_version'], '6.8', '<')) {
+            $GLOBALS['wp_textdomain_registry']->set_custom_path(CCW_PLUGIN_SLUG, __DIR__ . '/languages');
+        }
     }
 
     /**

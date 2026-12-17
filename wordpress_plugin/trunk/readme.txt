@@ -3,8 +3,8 @@ Contributors: falselight
 Tags: bitcoin, converter, coin, cryptocurrency, widget
 Donate link: https://currencyrate.today/
 Tested up to: 7.2
-Requires at least: 3.1
-Requires PHP: 5.4
+Requires at least: 6.3
+Requires PHP: 7.0
 Stable tag: 3.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -107,7 +107,7 @@ Visit the [WordPress support forum](https://wordpress.org/support/plugin/crypto-
 == Upgrade Notice ==
 
 = 3.4.0 =
-Restores base crypto rates and expands asset search. Check older blocks for assets that need a new selection. Keep generated IDs when copying shortcodes.
+Requires WordPress 6.3 and PHP 7.0 or later. Check older widgets for assets that need a replacement. Keep asset IDs when copying shortcodes.
 
 = 3.3.6 =
 Adds live Kraken prices and automatic retries. Existing shortcodes and blocks continue to work.
@@ -130,6 +130,7 @@ Updated widget assets, Gutenberg block compatibility, attribution styling, metad
 == Changelog ==
 
 = 3.4.0 =
+* Raise the minimum requirements to WordPress 6.3 and PHP 7.0.
 * Restore aggregated base prices and use fresh live prices for supported markets. Reject stale quotes.
 * Bundle the engine, icons and a searchable catalog of 14,980 assets. Distinguish assets that share a symbol.
 * Update the shortcode generator and block editor with icons, scrolling results and automatic IDs when needed.
