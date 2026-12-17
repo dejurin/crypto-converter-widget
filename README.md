@@ -95,9 +95,9 @@ You can find many uses for this widget, not just on the website. See how I did a
 
 The recommended embed uses `@latest/dist/latest.min.js`. It follows new tagged releases as CDN and browser caches refresh. A page using a pinned script stays on that release until its embed URL changes.
 
-[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.4.1 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.4.1/dist/3.4.1.min.js)
+[Auto-updating script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@latest/dist/latest.min.js) · [Pinned 3.4.2 script](https://cdn.jsdelivr.net/gh/dejurin/crypto-converter-widget@3.4.2/dist/3.4.2.min.js)
 
-For self-hosting, keep [3.4.1.min.js](dist/3.4.1.min.js) and [assets-3.4.1.json](dist/assets-3.4.1.json) in the same directory. The optional [catalog client](dist/catalog-live.3.4.1.js) is for editors that run without a preview. A normal embed needs only the script tag.
+For self-hosting, keep [3.4.2.min.js](dist/3.4.2.min.js) and [assets-3.4.2.json](dist/assets-3.4.2.json) in the same directory. The optional [catalog client](dist/catalog-live.3.4.2.js) is for editors that run without a preview. A normal embed needs only the script tag.
 
 ---
 
@@ -175,7 +175,7 @@ CoinLore supplies the initial price. A shared [Kraken](https://www.kraken.com/) 
 
 For a restrictive Content Security Policy, allow `https://api.coinlore.net`, `https://cdn.moneyconvert.net`, the catalog origin and, when streaming, `wss://ws.kraken.com` in `connect-src`. Allow `https://cdn.jsdelivr.net` in `img-src` for public WebP icons. When loading the widget from jsDelivr, also allow it in `script-src` and `connect-src`.
 
-The [release catalog](dist/assets-3.4.1.json) is a selection list. Some assets have no current quote. The widget requests the catalog when a visitor opens the picker and caches it for 24 hours when storage is available. Known pairs and generated embeds can start without the JSON. An older embed with an unrecognized symbol and no ID may need an earlier lookup.
+The [release catalog](dist/assets-3.4.2.json) is a selection list. Some assets have no current quote. The widget requests the catalog when a visitor opens the picker and caches it for 24 hours when storage is available. Known pairs and generated embeds can start without the JSON. An older embed with an unrecognized symbol and no ID may need an earlier lookup.
 
 With `stat="true"`, the widget shows available hourly and daily changes and 24-hour USD volume from the CoinLore response. Missing values stay hidden. While a visitor edits an amount, only that converter holds its displayed price and statistics. Leaving the field applies the latest valid quote.
 
@@ -183,11 +183,11 @@ With `stat="true"`, the widget shows available hourly and daily changes and 24-h
 
 The public widget requests individual [WebP icons](https://github.com/co-w-io/asset-icons) from jsDelivr. Named files use `webp/assets/BTC.webp`. Additional currencies use the last digit of the asset ID, for example `webp/crypto/1/ccw-87251.webp`. If the image is unavailable, the widget shows an initial and keeps the quote. It never substitutes another asset with the same ticker.
 
-The WordPress shortcode generator and block inspector use the WebP files bundled with the plugin. Their previews also use local artwork.
+Every widget uses jsDelivr, including previews in the WordPress shortcode generator and Gutenberg. Only the asset selection controls in WordPress use the bundled WebP files.
 
 ### Verifying a standalone release
 
-Keep the versioned script, JSON and editor client together in `dist/`. Copy the same script bytes to `dist/latest.min.js` and set the version in `package.json`. The legacy files in `public/` still serve earlier versions. Check out [asset-icons](https://github.com/co-w-io/asset-icons/tree/fd7091a99223bd06ce9f97118beb3dd645c47ff2) at the linked revision in `../asset-icons`. Generate the counters and symbol pages offline from the versioned JSON, then run the same check as CI.
+Release the standalone widget and WordPress plugin together with identical version numbers, even when only one component changes. The plugin bundles the same engine file. Keep the versioned script, JSON and editor client together in `dist/`. Copy the same script bytes to `dist/latest.min.js` and set the version in `package.json`. The legacy files in `public/` still serve earlier versions. Check out [asset-icons](https://github.com/co-w-io/asset-icons/tree/fd7091a99223bd06ce9f97118beb3dd645c47ff2) at the linked revision in `../asset-icons`. Generate the counters and symbol pages offline from the versioned JSON, then run the same check as CI.
 
 ```sh
 set -eu
@@ -197,6 +197,10 @@ python3 scripts/check-release.py
 ```
 
 ### Changelog ✳️
+
+#### [3.4.2] - Unreleased
+
+- Use the same CDN icons in previews and on public pages. Keep WordPress asset selectors local.
 
 #### [3.4.1] - 2026-12-17
 

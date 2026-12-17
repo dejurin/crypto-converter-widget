@@ -8,19 +8,19 @@
     }
 
     var url = new URL(loader.src, document.baseURI);
-    var bundle = new URL('3.4.1.min.js', url);
+    var bundle = new URL('3.4.2.min.js', url);
     bundle.search = url.search;
 
     function loadWidget(doc) {
         if (!doc.defaultView || doc.defaultView.customElements.get('crypto-converter-widget') ||
-            doc.querySelector('script[data-ccw-widget-bundle]')) {
+            doc.getElementById('ccw-preview-script')) {
             return;
         }
 
         var script = doc.createElement('script');
         script.src = bundle.href;
         script.async = true;
-        script.dataset.ccwWidgetBundle = 'true';
+        script.id = 'ccw-preview-script';
         if (loader.nonce) {
             script.nonce = loader.nonce;
         }

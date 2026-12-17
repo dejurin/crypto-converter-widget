@@ -48,7 +48,9 @@ window.CCWEditorCatalog = (function () {
         const label = name ? code + " · " + name : code;
         const keys = [code, ticker, name, id, ...(aliases || "").split(/\s+/)]
           .filter(Boolean).map(s => String(s).toLowerCase());
-        assets.set(code, { code, label, keys, icon: row.ICON, embedId: row.embedId });
+        // ID-based artwork exists only on the CDN. Picker controls use bundled names.
+        const icon = row.ICON?.startsWith("ccw-") ? undefined : row.ICON;
+        assets.set(code, { code, label, keys, icon, embedId: row.embedId });
       }
       index = assets;
       return assets;

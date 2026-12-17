@@ -1,6 +1,6 @@
-# Cryptocurrencies in 3.4.1
+# Cryptocurrencies in 3.4.2
 
-Entries 2,001–3,000 of 14,814 in the [release catalog](../dist/assets-3.4.1.json).
+Entries 2,001–3,000 of 14,814 in the [release catalog](../dist/assets-3.4.2.json).
 
 Use the widget code in the embed. The [generator](https://co-w.io/#assets) adds a CoinLore ID when required. Some assets have no active market.
 

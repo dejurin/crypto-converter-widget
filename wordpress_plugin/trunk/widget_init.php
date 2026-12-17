@@ -1,14 +1,14 @@
 <?php
 
 /**
- * @version 3.4.1
+ * @version 3.4.2
  */
 
 /*
 Plugin Name: Crypto Converter ⚡ Widget
 Plugin URI: https://co-w.io/
 Description: Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required.
-Version: 3.4.1
+Version: 3.4.2
 Requires at least: 6.3
 Requires PHP: 7.0
 Author: CurrencyRate.today
@@ -24,8 +24,8 @@ if (!defined('ABSPATH')) {
 } // Exit if accessed directly
 
 define('CCW_NAME', 'Crypto Converter ⚡ Widget');
-define('CCW_VERSION', '3.4.1');
-define('CCW_WIDGET_VERSION', '3.4.1');
+define('CCW_VERSION', '3.4.2');
+define('CCW_WIDGET_VERSION', '3.4.2');
 define('CCW_PLUGIN_SLUG', 'crypto-converter-widget');
 
 class CCW_Crypto_Converter_Widget
