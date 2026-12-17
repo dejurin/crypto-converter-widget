@@ -1,11 +1,11 @@
 /**
- * @version 3.4.0
+ * @version 3.4.1
  * @since 2.0.0
  */
 (function (blocks, editor, element, components) {
   "use strict";
 
-  const { i18n, gradients, locales, cold, iconUrl } = blockData;
+  const { i18n, gradients, locales, cold } = blockData;
   const tag = "crypto-converter-widget";
   const blockName = "crypto-converter-widget/widget-block";
   function mountPreview(node) {
@@ -32,7 +32,7 @@
     const letter = Array.from(code.replace(/^CRYPTO-/, ""))[0] || "?";
     return el("span", { className: "ccw-block-icon", "aria-hidden": true },
       icon && failed !== icon
-        ? el("img", { src: iconUrl + encodeURIComponent(icon) + ".webp", alt: "",
+        ? el("img", { key: icon, src: CCWEditorCatalog.iconUrl(icon), alt: "",
             width: 20, height: 20, loading, onError: () => setFailed(icon) })
         : letter);
   }

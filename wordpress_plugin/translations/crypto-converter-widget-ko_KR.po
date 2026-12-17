@@ -1,0 +1,440 @@
+# Copyright (C) 2026 CurrencyRate.today
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: ko_KR\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-16 23:16+0000\n"
+"POT-Creation-Date: 2026-12-16T23:16:04+00:00\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.4.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
+"X-Domain: crypto-converter-widget\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: widget_init.php:8
+#: widget_init.php:213
+msgid "Crypto Converter ⚡ Widget"
+msgstr "암호화폐 변환기 ⚡ 위젯"
+
+#. Plugin URI of the plugin
+#: widget_init.php:9
+msgid "https://co-w.io/"
+msgstr "https://co-w.io/"
+
+#. Description of the plugin
+#: widget_init.php:10
+msgid "Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required."
+msgstr "Gutenberg 블록이나 쇼트코드로 사이트에 실시간 암호화폐 변환기를 추가하세요. 14,000개 이상의 자산을 지원하며 API 키가 필요 없습니다."
+
+#. Author of the plugin
+#: widget_init.php:14
+msgid "CurrencyRate.today"
+msgstr "CurrencyRate.today"
+
+#. Author URI of the plugin
+#: widget_init.php:15
+msgid "https://currencyrate.today/"
+msgstr "https://currencyrate.today/"
+
+#: includes/ccw-admin-notices.php:99
+msgid "Please rate our free"
+msgstr "무료 플러그인을 평가해 주세요"
+
+#: includes/ccw-admin-notices.php:101
+msgid "Your valuable feedback will help us improve."
+msgstr "보내 주신 의견은 플러그인 개선에 도움이 됩니다."
+
+#: includes/ccw-admin-notices.php:101
+msgid "It will only take a few minutes"
+msgstr "몇 분이면 됩니다"
+
+#: includes/ccw-admin-notices.php:101
+msgid "Rate it now"
+msgstr "지금 평가하기"
+
+#: includes/ccw-admin-notices.php:105
+msgid "Rating"
+msgstr "평점"
+
+#: includes/ccw-admin-settings.php:13
+#: widget_init.php:238
+msgid "Rounded"
+msgstr "둥근 모서리"
+
+#: includes/ccw-admin-settings.php:14
+#: widget_init.php:216
+msgid "Shadow"
+msgstr "그림자"
+
+#: includes/ccw-admin-settings.php:15
+#: widget_init.php:221
+msgid "Border"
+msgstr "테두리"
+
+#: includes/ccw-admin-settings.php:16
+msgid "Symbol"
+msgstr "기호"
+
+#: includes/ccw-admin-settings.php:17
+#: widget_init.php:239
+msgid "Stats"
+msgstr "통계"
+
+#: includes/ccw-admin-settings.php:18
+msgid "Live updates"
+msgstr "실시간 업데이트"
+
+#: includes/ccw-admin-settings.php:28
+#: widget_init.php:581
+msgid "Settings"
+msgstr "설정"
+
+#: includes/ccw-admin-settings.php:31
+#: widget_init.php:240
+msgid "Base"
+msgstr "기준 통화"
+
+#: includes/ccw-admin-settings.php:34
+msgid "Swap base and quote"
+msgstr "통화 맞바꾸기"
+
+#: includes/ccw-admin-settings.php:38
+#: widget_init.php:241
+msgid "Quote"
+msgstr "상대 통화"
+
+#: includes/ccw-admin-settings.php:42
+msgid "Search by symbol, name or ID. The shortcode includes an ID only when needed."
+msgstr "기호, 이름 또는 ID로 검색하세요. 필요한 경우에만 쇼트코드에 ID가 추가됩니다."
+
+#: includes/ccw-admin-settings.php:45
+#: widget_init.php:212
+msgid "Amount"
+msgstr "금액"
+
+#: includes/ccw-admin-settings.php:47
+msgid "Enter a valid amount."
+msgstr "올바른 금액을 입력하세요."
+
+#: includes/ccw-admin-settings.php:50
+#: widget_init.php:247
+msgid "Tax/Fee"
+msgstr "세금/수수료"
+
+#: includes/ccw-admin-settings.php:52
+msgid "Enter a percentage greater than −100%."
+msgstr "−100%보다 큰 비율을 입력하세요."
+
+#: includes/ccw-admin-settings.php:55
+msgid "Decimal places"
+msgstr "소수 자릿수"
+
+#: includes/ccw-admin-settings.php:59
+#: widget_init.php:237
+msgid "Locale"
+msgstr "숫자 형식"
+
+#: includes/ccw-admin-settings.php:61
+#: includes/ccw-admin-settings.php:75
+#: widget_init.php:249
+msgid "Auto"
+msgstr "자동"
+
+#: includes/ccw-admin-settings.php:70
+msgid "Appearance"
+msgstr "모양"
+
+#: includes/ccw-admin-settings.php:73
+#: widget_init.php:248
+msgid "Theme"
+msgstr "테마"
+
+#: includes/ccw-admin-settings.php:76
+#: widget_init.php:250
+msgid "Light"
+msgstr "라이트"
+
+#: includes/ccw-admin-settings.php:77
+#: widget_init.php:251
+msgid "Dark"
+msgstr "다크"
+
+#: includes/ccw-admin-settings.php:81
+#: widget_init.php:252
+msgid "Gradient"
+msgstr "그라데이션"
+
+#: includes/ccw-admin-settings.php:83
+#: widget_init.php:232
+msgid "None"
+msgstr "없음"
+
+#: includes/ccw-admin-settings.php:90
+#: widget_init.php:220
+msgid "Color"
+msgstr "색상"
+
+#: includes/ccw-admin-settings.php:92
+msgid "Choose a background color"
+msgstr "배경색 선택"
+
+#: includes/ccw-admin-settings.php:94
+msgid "Clear background"
+msgstr "배경 지우기"
+
+#: includes/ccw-admin-settings.php:96
+msgid "Use a hex color such as #2271b1."
+msgstr "#2271b1과 같은 16진수 색상 코드를 사용하세요."
+
+#: includes/ccw-admin-settings.php:99
+#: widget_init.php:253
+msgid "Degrees"
+msgstr "각도"
+
+#: includes/ccw-admin-settings.php:104
+msgid "Random color"
+msgstr "임의 색상"
+
+#: includes/ccw-admin-settings.php:105
+msgid "Random gradient"
+msgstr "임의 그라데이션"
+
+#: includes/ccw-admin-settings.php:109
+#: widget_init.php:222
+msgid "Options"
+msgstr "옵션"
+
+#: includes/ccw-admin-settings.php:119
+msgid "Stats show the 24-hour change and trading volume when available."
+msgstr "데이터가 있으면 통계에 지난 24시간의 가격 변동률과 거래량이 표시됩니다."
+
+#: includes/ccw-admin-settings.php:120
+msgid "Live updates use Kraken for supported assets. Regular price updates continue when this option is off."
+msgstr "지원되는 자산의 실시간 가격은 Kraken에서 제공합니다. 이 옵션을 꺼도 가격은 계속 주기적으로 업데이트됩니다."
+
+#: includes/ccw-admin-settings.php:126
+msgid "Preview"
+msgstr "미리 보기"
+
+#: includes/ccw-admin-settings.php:130
+#: widget_init.php:254
+#: widget_init.php:564
+msgid "Source:"
+msgstr "출처:"
+
+#: includes/ccw-admin-settings.php:136
+#: widget_init.php:228
+msgid "Shortcode"
+msgstr "쇼트코드"
+
+#: includes/ccw-admin-settings.php:143
+msgid "Copy shortcode"
+msgstr "쇼트코드 복사"
+
+#: includes/ccw-admin-settings.php:149
+msgid "Resources and documentation"
+msgstr "자료 및 문서"
+
+#: includes/ccw-admin-settings.php:154
+msgid "Official website"
+msgstr "공식 웹사이트"
+
+#: includes/ccw-admin-settings.php:161
+msgid "Crypto ID list"
+msgstr "암호화폐 ID 목록"
+
+#: includes/ccw-admin-settings.php:175
+msgid "You might also like"
+msgstr "추천 플러그인"
+
+#: includes/ccw-admin-settings.php:182
+msgid "Supported by"
+msgstr "지원"
+
+#: includes/ccw-admin-settings.php:198
+msgid "We reply quickly"
+msgstr "빠르게 답변해 드립니다"
+
+#: includes/ccw-admin-settings.php:199
+msgid "Need help?"
+msgstr "도움이 필요하신가요?"
+
+#: includes/ccw-admin-settings.php:200
+msgid "Have a question or need help setting up your widget? Ask us on the WordPress support forum."
+msgstr "궁금한 점이 있거나 위젯 설정에 도움이 필요하시면 WordPress 지원 포럼에 문의해 주세요."
+
+#: includes/ccw-admin-settings.php:202
+msgid "Contact support"
+msgstr "지원팀에 문의하기"
+
+#: includes/ccw-admin-settings.php:216
+msgid "Enjoying the widget?"
+msgstr "위젯이 마음에 드시나요?"
+
+#: includes/ccw-admin-settings.php:217
+msgid "Your feedback helps us improve the plugin, build new features and keep it free for everyone."
+msgstr "여러분의 리뷰는 플러그인을 개선하고 새로운 기능을 개발하며 누구나 계속 무료로 이용할 수 있도록 하는 데 큰 힘이 됩니다."
+
+#: includes/ccw-admin-settings.php:219
+#: widget_init.php:607
+msgid "Leave a review"
+msgstr "리뷰 작성하기"
+
+#: widget_init.php:188
+msgid "Asset list unavailable. Reopen the selector to retry."
+msgstr "자산 목록을 불러올 수 없습니다. 선택 메뉴를 다시 열어 보세요."
+
+#: widget_init.php:189
+msgid "An older widget is already loaded. Save your work and reload the page."
+msgstr "이전 버전의 위젯이 이미 로드되었습니다. 변경 사항을 저장하고 페이지를 새로 고치세요."
+
+#: widget_init.php:214
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "암호화폐 변환기 ⚡ 위젯을 표시하는 블록입니다."
+
+#: widget_init.php:215
+msgid "Container"
+msgstr "컨테이너"
+
+#: widget_init.php:217
+msgid "Decimal Places"
+msgstr "소수 자릿수"
+
+#: widget_init.php:218
+msgid "Background Color"
+msgstr "배경색"
+
+#: widget_init.php:219
+msgid "Style"
+msgstr "스타일"
+
+#: widget_init.php:223
+msgid "Display"
+msgstr "표시"
+
+#: widget_init.php:224
+msgid "Fiat money"
+msgstr "법정 화폐"
+
+#: widget_init.php:225
+msgid "Fiat symbol"
+msgstr "통화 기호"
+
+#: widget_init.php:226
+msgid "Font Family"
+msgstr "글꼴 모음"
+
+#: widget_init.php:227
+msgid "About"
+msgstr "위젯 정보"
+
+#: widget_init.php:229
+msgid "❤️ Rate plugin ★★★★★"
+msgstr "❤️ 플러그인 평가 ★★★★★"
+
+#: widget_init.php:230
+msgid "Widget"
+msgstr "위젯"
+
+#: widget_init.php:231
+msgid "DEMO 👀"
+msgstr "데모 👀"
+
+#: widget_init.php:233
+msgid "Converter"
+msgstr "변환기"
+
+#: widget_init.php:234
+msgid "Crypto"
+msgstr "암호화폐"
+
+#: widget_init.php:235
+msgid "Live"
+msgstr "실시간"
+
+#: widget_init.php:236
+msgid "Clear Colors"
+msgstr "색상 초기화"
+
+#: widget_init.php:242
+msgid "From"
+msgstr "변환 전"
+
+#: widget_init.php:243
+msgid "To"
+msgstr "변환 후"
+
+#: widget_init.php:244
+msgid "Live price updates"
+msgstr "실시간 가격 업데이트"
+
+#: widget_init.php:245
+#: widget_init.php:329
+#: widget_init.php:490
+msgid "This saved asset could not be identified. Select a replacement."
+msgstr "저장된 자산을 확인할 수 없습니다. 다른 자산을 선택하세요."
+
+#: widget_init.php:246
+#: widget_init.php:347
+msgid "Check the amount, fee and appearance settings."
+msgstr "금액, 수수료 및 모양 설정을 확인하세요."
+
+#: widget_init.php:408
+msgid "Search by symbol, name or ID"
+msgstr "기호, 이름 또는 ID로 검색"
+
+#: widget_init.php:409
+msgid "Searching…"
+msgstr "검색 중…"
+
+#: widget_init.php:410
+msgid "Loading more results…"
+msgstr "추가 결과를 불러오는 중…"
+
+#: widget_init.php:411
+msgid "No matching assets."
+msgstr "일치하는 자산이 없습니다."
+
+#: widget_init.php:412
+msgid "Correct the highlighted fields to generate a shortcode."
+msgstr "표시된 필드를 수정하면 쇼트코드가 생성됩니다."
+
+#: widget_init.php:413
+msgid "Shortcode copied."
+msgstr "쇼트코드를 복사했습니다."
+
+#: widget_init.php:414
+msgid "The shortcode is selected. Copy it manually."
+msgstr "쇼트코드가 선택되었습니다. 직접 복사하세요."
+
+#: widget_init.php:432
+msgid "Rate"
+msgstr "평가하기"
+
+#: widget_init.php:513
+msgid "Invalid asset identifier."
+msgstr "자산 ID가 올바르지 않습니다."
+
+#: widget_init.php:604
+msgid "Need help? (We reply quickly)"
+msgstr "도움이 필요하신가요? (빠른 답변)"
+
+#: widget_init.php:620
+msgid "Crypto Converter Settings"
+msgstr "암호화폐 변환기 설정"
+
+#: block.json
+msgctxt "block title"
+msgid "Crypto Converter ⚡ Widget"
+msgstr "암호화폐 변환기 ⚡ 위젯"
+
+#: block.json
+msgctxt "block description"
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "암호화폐 변환기 ⚡ 위젯을 표시하는 블록입니다."

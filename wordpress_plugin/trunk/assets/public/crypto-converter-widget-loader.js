@@ -8,7 +8,7 @@
     }
 
     var url = new URL(loader.src, document.baseURI);
-    var bundle = new URL('3.4.0.min.js', url);
+    var bundle = new URL('3.4.1.min.js', url);
     bundle.search = url.search;
 
     function loadWidget(doc) {

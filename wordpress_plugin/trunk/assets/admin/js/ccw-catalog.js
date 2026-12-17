@@ -7,10 +7,14 @@ window.CCWEditorCatalog = (function () {
   let request;
   let index;
 
+  function iconUrl(icon) {
+    return ccwCatalogConfig.iconBase + encodeURIComponent(icon) + ".webp";
+  }
+
   function errorMessage() {
     const widget = customElements.get(tagName);
     return widget && typeof widget.loadEditorCatalog !== "function"
-      ? ccwCatalogMessages.outdated : ccwCatalogMessages.unavailable;
+      ? ccwCatalogConfig.outdated : ccwCatalogConfig.unavailable;
   }
 
   async function read() {
@@ -81,5 +85,5 @@ window.CCWEditorCatalog = (function () {
     return { rows: matches.slice(end - pageSize, end), more: matches.length > end };
   }
 
-  return { search, lookup: code => index && index.get(code), errorMessage };
+  return { search, iconUrl, lookup: code => index && index.get(code), errorMessage };
 })();

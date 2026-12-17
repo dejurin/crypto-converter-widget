@@ -5,7 +5,7 @@ Donate link: https://currencyrate.today/
 Tested up to: 7.2
 Requires at least: 6.3
 Requires PHP: 7.0
-Stable tag: 3.4.0
+Stable tag: 3.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,7 +72,7 @@ No. The catalog lists assets you can select. A current quote depends on recent m
 
 = Does every page load the full catalog? =
 
-The plugin includes the widget script, catalog and available icons. Common pairs such as BTC/USD can start without loading the full catalog. Opening an asset picker loads it on demand. Some older codes without an ID may also need a local lookup.
+The plugin includes the widget script, asset catalog and editor icons. On public pages, the widget loads available icons from jsDelivr. Common pairs such as BTC/USD can start without loading the full catalog. Opening an asset picker loads it on demand. Some older codes without an ID may also need a local lookup.
 
 = Can I disable streaming? =
 
@@ -84,11 +84,12 @@ Choose a maximum from 0 to 8. The result does not add trailing zeros. The widget
 
 = What data does the widget send? =
 
-When you view the converter on a page or preview it in the editor or settings, your browser requests market data. The services receive your IP address and standard connection details. Requests for crypto prices include asset IDs or trading symbols. Asset searches and conversions run locally. The widget does not send your search terms, amounts, fees or post content to these services.
+When you view the converter on a page or preview it in the editor or settings, your browser requests market data. The services receive your IP address and standard connection details. Requests for crypto prices include asset IDs or trading symbols. On public pages, jsDelivr receives the requested icon filename, IP address and standard connection details. The settings and block editors use local icons. Asset searches and conversions run locally. The widget does not send your search terms, amounts, fees or post content to these services.
 
 * Crypto prices and statistics — [Terms](https://www.coinlore.com/terms-of-use) · [Privacy](https://www.coinlore.com/privacy-policy)
 * Live market updates — [Terms](https://www.kraken.com/legal) · [Privacy](https://www.kraken.com/legal/privacy)
 * Fiat and precious metal rates — [Terms](https://moneyconvert.net/company/terms/) · [Privacy](https://moneyconvert.net/company/privacy-policy/)
+* Public widget icons — [Terms](https://www.jsdelivr.com/terms/acceptable-use-policy) · [Privacy](https://www.jsdelivr.com/terms/privacy-policy)
 
 = Where can I get support? =
 
@@ -105,6 +106,9 @@ Visit the [WordPress support forum](https://wordpress.org/support/plugin/crypto-
 8. See the price of gold in US dollars on desktop and mobile.
 
 == Upgrade Notice ==
+
+= 3.4.1 =
+Restores CDN icons for public widgets. The shortcode generator and block editor keep using local icons. Requires WordPress 6.3 and PHP 7.0 or later.
 
 = 3.4.0 =
 Requires WordPress 6.3 and PHP 7.0 or later. Check older widgets for assets that need a replacement. Keep asset IDs when copying shortcodes.
@@ -128,6 +132,11 @@ Updated widget assets, Gutenberg block compatibility, attribution styling, metad
 🚀 Please update the widget as soon as possible to make it work properly;
 
 == Changelog ==
+
+= 3.4.1 =
+* Restore public widget icons from jsDelivr. Use asset IDs for additional icons, including assets with matching tickers.
+* Keep editor previews and pickers local. Load individual WebP icons on demand.
+* Keep the minimum requirements at WordPress 6.3 and PHP 7.0.
 
 = 3.4.0 =
 * Raise the minimum requirements to WordPress 6.3 and PHP 7.0.

@@ -1,0 +1,440 @@
+# Copyright (C) 2026 CurrencyRate.today
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: uk\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-16 23:16+0000\n"
+"POT-Creation-Date: 2026-12-16T23:16:04+00:00\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.4.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
+"X-Domain: crypto-converter-widget\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: uk\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#. Plugin Name of the plugin
+#: widget_init.php:8
+#: widget_init.php:213
+msgid "Crypto Converter ⚡ Widget"
+msgstr "Віджет ⚡ Конвертер криптовалют"
+
+#. Plugin URI of the plugin
+#: widget_init.php:9
+msgid "https://co-w.io/"
+msgstr "https://co-w.io/"
+
+#. Description of the plugin
+#: widget_init.php:10
+msgid "Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required."
+msgstr "Криптоконвертер із курсами в реальному часі. 14 000+ активів. Блок Gutenberg або шорткод. Без API-ключа."
+
+#. Author of the plugin
+#: widget_init.php:14
+msgid "CurrencyRate.today"
+msgstr "CurrencyRate.today"
+
+#. Author URI of the plugin
+#: widget_init.php:15
+msgid "https://currencyrate.today/"
+msgstr "https://currencyrate.today/"
+
+#: includes/ccw-admin-notices.php:99
+msgid "Please rate our free"
+msgstr "Оцініть наш безкоштовний плагін"
+
+#: includes/ccw-admin-notices.php:101
+msgid "Your valuable feedback will help us improve."
+msgstr "Ваш відгук допоможе нам покращити плагін."
+
+#: includes/ccw-admin-notices.php:101
+msgid "It will only take a few minutes"
+msgstr "Це займе лише кілька хвилин"
+
+#: includes/ccw-admin-notices.php:101
+msgid "Rate it now"
+msgstr "Залишити відгук"
+
+#: includes/ccw-admin-notices.php:105
+msgid "Rating"
+msgstr "Оцінка"
+
+#: includes/ccw-admin-settings.php:13
+#: widget_init.php:238
+msgid "Rounded"
+msgstr "Заокруглені кути"
+
+#: includes/ccw-admin-settings.php:14
+#: widget_init.php:216
+msgid "Shadow"
+msgstr "Тінь"
+
+#: includes/ccw-admin-settings.php:15
+#: widget_init.php:221
+msgid "Border"
+msgstr "Рамка"
+
+#: includes/ccw-admin-settings.php:16
+msgid "Symbol"
+msgstr "Символ"
+
+#: includes/ccw-admin-settings.php:17
+#: widget_init.php:239
+msgid "Stats"
+msgstr "Статистика"
+
+#: includes/ccw-admin-settings.php:18
+msgid "Live updates"
+msgstr "Оновлення в реальному часі"
+
+#: includes/ccw-admin-settings.php:28
+#: widget_init.php:581
+msgid "Settings"
+msgstr "Налаштування"
+
+#: includes/ccw-admin-settings.php:31
+#: widget_init.php:240
+msgid "Base"
+msgstr "Базова валюта"
+
+#: includes/ccw-admin-settings.php:34
+msgid "Swap base and quote"
+msgstr "Поміняти валюти місцями"
+
+#: includes/ccw-admin-settings.php:38
+#: widget_init.php:241
+msgid "Quote"
+msgstr "Валюта котирування"
+
+#: includes/ccw-admin-settings.php:42
+msgid "Search by symbol, name or ID. The shortcode includes an ID only when needed."
+msgstr "Шукайте за кодом, назвою або ID. Шорткод містить ID лише за потреби."
+
+#: includes/ccw-admin-settings.php:45
+#: widget_init.php:212
+msgid "Amount"
+msgstr "Сума"
+
+#: includes/ccw-admin-settings.php:47
+msgid "Enter a valid amount."
+msgstr "Введіть коректну суму."
+
+#: includes/ccw-admin-settings.php:50
+#: widget_init.php:247
+msgid "Tax/Fee"
+msgstr "Податок або комісія"
+
+#: includes/ccw-admin-settings.php:52
+msgid "Enter a percentage greater than −100%."
+msgstr "Введіть значення у відсотках, більше за −100%."
+
+#: includes/ccw-admin-settings.php:55
+msgid "Decimal places"
+msgstr "Знаків після коми"
+
+#: includes/ccw-admin-settings.php:59
+#: widget_init.php:237
+msgid "Locale"
+msgstr "Формат чисел"
+
+#: includes/ccw-admin-settings.php:61
+#: includes/ccw-admin-settings.php:75
+#: widget_init.php:249
+msgid "Auto"
+msgstr "Автоматично"
+
+#: includes/ccw-admin-settings.php:70
+msgid "Appearance"
+msgstr "Оформлення"
+
+#: includes/ccw-admin-settings.php:73
+#: widget_init.php:248
+msgid "Theme"
+msgstr "Тема"
+
+#: includes/ccw-admin-settings.php:76
+#: widget_init.php:250
+msgid "Light"
+msgstr "Світла"
+
+#: includes/ccw-admin-settings.php:77
+#: widget_init.php:251
+msgid "Dark"
+msgstr "Темна"
+
+#: includes/ccw-admin-settings.php:81
+#: widget_init.php:252
+msgid "Gradient"
+msgstr "Градієнт"
+
+#: includes/ccw-admin-settings.php:83
+#: widget_init.php:232
+msgid "None"
+msgstr "Немає"
+
+#: includes/ccw-admin-settings.php:90
+#: widget_init.php:220
+msgid "Color"
+msgstr "Колір"
+
+#: includes/ccw-admin-settings.php:92
+msgid "Choose a background color"
+msgstr "Вибрати колір тла"
+
+#: includes/ccw-admin-settings.php:94
+msgid "Clear background"
+msgstr "Очистити тло"
+
+#: includes/ccw-admin-settings.php:96
+msgid "Use a hex color such as #2271b1."
+msgstr "Укажіть колір у форматі HEX, наприклад #2271b1."
+
+#: includes/ccw-admin-settings.php:99
+#: widget_init.php:253
+msgid "Degrees"
+msgstr "Градуси"
+
+#: includes/ccw-admin-settings.php:104
+msgid "Random color"
+msgstr "Випадковий колір"
+
+#: includes/ccw-admin-settings.php:105
+msgid "Random gradient"
+msgstr "Випадковий градієнт"
+
+#: includes/ccw-admin-settings.php:109
+#: widget_init.php:222
+msgid "Options"
+msgstr "Параметри"
+
+#: includes/ccw-admin-settings.php:119
+msgid "Stats show the 24-hour change and trading volume when available."
+msgstr "За наявності даних статистика показує зміну курсу й обсяг торгів за 24 години."
+
+#: includes/ccw-admin-settings.php:120
+msgid "Live updates use Kraken for supported assets. Regular price updates continue when this option is off."
+msgstr "Для підтримуваних активів Kraken передає ціни в реальному часі. Якщо вимкнути цю опцію, звичайні оновлення курсу триватимуть."
+
+#: includes/ccw-admin-settings.php:126
+msgid "Preview"
+msgstr "Попередній перегляд"
+
+#: includes/ccw-admin-settings.php:130
+#: widget_init.php:254
+#: widget_init.php:564
+msgid "Source:"
+msgstr "Джерело:"
+
+#: includes/ccw-admin-settings.php:136
+#: widget_init.php:228
+msgid "Shortcode"
+msgstr "Шорткод"
+
+#: includes/ccw-admin-settings.php:143
+msgid "Copy shortcode"
+msgstr "Скопіювати шорткод"
+
+#: includes/ccw-admin-settings.php:149
+msgid "Resources and documentation"
+msgstr "Ресурси й документація"
+
+#: includes/ccw-admin-settings.php:154
+msgid "Official website"
+msgstr "Офіційний сайт"
+
+#: includes/ccw-admin-settings.php:161
+msgid "Crypto ID list"
+msgstr "Список ID криптовалют"
+
+#: includes/ccw-admin-settings.php:175
+msgid "You might also like"
+msgstr "Вам також може сподобатися"
+
+#: includes/ccw-admin-settings.php:182
+msgid "Supported by"
+msgstr "За підтримки"
+
+#: includes/ccw-admin-settings.php:198
+msgid "We reply quickly"
+msgstr "Швидко відповідаємо"
+
+#: includes/ccw-admin-settings.php:199
+msgid "Need help?"
+msgstr "Потрібна допомога?"
+
+#: includes/ccw-admin-settings.php:200
+msgid "Have a question or need help setting up your widget? Ask us on the WordPress support forum."
+msgstr "Маєте запитання чи потрібна допомога з налаштуванням віджета? Напишіть нам на форумі підтримки WordPress."
+
+#: includes/ccw-admin-settings.php:202
+msgid "Contact support"
+msgstr "Звернутися до підтримки"
+
+#: includes/ccw-admin-settings.php:216
+msgid "Enjoying the widget?"
+msgstr "Подобається віджет?"
+
+#: includes/ccw-admin-settings.php:217
+msgid "Your feedback helps us improve the plugin, build new features and keep it free for everyone."
+msgstr "Ваші відгуки допомагають нам удосконалювати плагін, додавати нові функції й залишати його безкоштовним для всіх."
+
+#: includes/ccw-admin-settings.php:219
+#: widget_init.php:607
+msgid "Leave a review"
+msgstr "Залишити відгук"
+
+#: widget_init.php:188
+msgid "Asset list unavailable. Reopen the selector to retry."
+msgstr "Список активів недоступний. Відкрийте його ще раз, щоб повторити спробу."
+
+#: widget_init.php:189
+msgid "An older widget is already loaded. Save your work and reload the page."
+msgstr "Уже завантажено старішу версію віджета. Збережіть зміни й оновіть сторінку."
+
+#: widget_init.php:214
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "Блок для відображення віджета конвертера криптовалют ⚡."
+
+#: widget_init.php:215
+msgid "Container"
+msgstr "Контейнер"
+
+#: widget_init.php:217
+msgid "Decimal Places"
+msgstr "Знаків після коми"
+
+#: widget_init.php:218
+msgid "Background Color"
+msgstr "Колір тла"
+
+#: widget_init.php:219
+msgid "Style"
+msgstr "Стиль"
+
+#: widget_init.php:223
+msgid "Display"
+msgstr "Відображення"
+
+#: widget_init.php:224
+msgid "Fiat money"
+msgstr "Національні валюти"
+
+#: widget_init.php:225
+msgid "Fiat symbol"
+msgstr "Символ валюти"
+
+#: widget_init.php:226
+msgid "Font Family"
+msgstr "Гарнітура шрифту"
+
+#: widget_init.php:227
+msgid "About"
+msgstr "Про віджет"
+
+#: widget_init.php:229
+msgid "❤️ Rate plugin ★★★★★"
+msgstr "❤️ Оцінити плагін ★★★★★"
+
+#: widget_init.php:230
+msgid "Widget"
+msgstr "Віджет"
+
+#: widget_init.php:231
+msgid "DEMO 👀"
+msgstr "Демо 👀"
+
+#: widget_init.php:233
+msgid "Converter"
+msgstr "Конвертер"
+
+#: widget_init.php:234
+msgid "Crypto"
+msgstr "Криптовалюти"
+
+#: widget_init.php:235
+msgid "Live"
+msgstr "У реальному часі"
+
+#: widget_init.php:236
+msgid "Clear Colors"
+msgstr "Скинути кольори"
+
+#: widget_init.php:242
+msgid "From"
+msgstr "З"
+
+#: widget_init.php:243
+msgid "To"
+msgstr "У"
+
+#: widget_init.php:244
+msgid "Live price updates"
+msgstr "Оновлення цін у реальному часі"
+
+#: widget_init.php:245
+#: widget_init.php:329
+#: widget_init.php:490
+msgid "This saved asset could not be identified. Select a replacement."
+msgstr "Не вдалося визначити збережений актив. Виберіть інший."
+
+#: widget_init.php:246
+#: widget_init.php:347
+msgid "Check the amount, fee and appearance settings."
+msgstr "Перевірте суму, комісію й налаштування оформлення."
+
+#: widget_init.php:408
+msgid "Search by symbol, name or ID"
+msgstr "Пошук за кодом, назвою або ID"
+
+#: widget_init.php:409
+msgid "Searching…"
+msgstr "Пошук…"
+
+#: widget_init.php:410
+msgid "Loading more results…"
+msgstr "Завантаження наступних результатів…"
+
+#: widget_init.php:411
+msgid "No matching assets."
+msgstr "Активів не знайдено."
+
+#: widget_init.php:412
+msgid "Correct the highlighted fields to generate a shortcode."
+msgstr "Виправте виділені поля, щоб створити шорткод."
+
+#: widget_init.php:413
+msgid "Shortcode copied."
+msgstr "Шорткод скопійовано."
+
+#: widget_init.php:414
+msgid "The shortcode is selected. Copy it manually."
+msgstr "Шорткод виділено. Скопіюйте його вручну."
+
+#: widget_init.php:432
+msgid "Rate"
+msgstr "Оцінити"
+
+#: widget_init.php:513
+msgid "Invalid asset identifier."
+msgstr "Некоректний ідентифікатор активу."
+
+#: widget_init.php:604
+msgid "Need help? (We reply quickly)"
+msgstr "Потрібна допомога? (Швидко відповідаємо)"
+
+#: widget_init.php:620
+msgid "Crypto Converter Settings"
+msgstr "Налаштування конвертера криптовалют"
+
+#: block.json
+msgctxt "block title"
+msgid "Crypto Converter ⚡ Widget"
+msgstr "Віджет ⚡ Конвертер криптовалют"
+
+#: block.json
+msgctxt "block description"
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "Блок для відображення віджета конвертера криптовалют ⚡."

@@ -1,6 +1,6 @@
 /**
  * Local WordPress shortcode generator.
- * @version 3.4.0
+ * @version 3.4.1
  */
 jQuery(function ($) {
   "use strict";
@@ -8,7 +8,7 @@ jQuery(function ($) {
   const root = document.getElementById("ccw-admin-settings");
   if (!root) return;
 
-  const { messages, iconUrl, widgetUrl, allowed_attr: allowed } = ccwData;
+  const { messages, widgetUrl, allowed_attr: allowed } = ccwData;
   const field = id => root.querySelector("#" + id);
   const form = field("widget-settings");
   const widget = root.querySelector("crypto-converter-widget");
@@ -47,9 +47,9 @@ jQuery(function ($) {
       "data-initial": code.replace(/^CRYPTO-/, "").slice(0, 1),
     });
     if (icon) {
-      const image = $("<img>", { alt: "", width: 24, height: 24 });
+      const image = $("<img>", { alt: "", width: 24, height: 24, loading: selected ? "eager" : "lazy" });
       image.one("error", () => image.remove());
-      image.attr("src", iconUrl + encodeURIComponent(icon) + ".webp");
+      image.attr("src", CCWEditorCatalog.iconUrl(icon));
       marker.append(image);
     }
     const text = selected ? code : option.text;

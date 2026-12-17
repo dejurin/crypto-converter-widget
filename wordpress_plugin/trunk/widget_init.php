@@ -1,14 +1,14 @@
 <?php
 
 /**
- * @version 3.4.0
+ * @version 3.4.1
  */
 
 /*
 Plugin Name: Crypto Converter ⚡ Widget
 Plugin URI: https://co-w.io/
 Description: Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required.
-Version: 3.4.0
+Version: 3.4.1
 Requires at least: 6.3
 Requires PHP: 7.0
 Author: CurrencyRate.today
@@ -24,8 +24,8 @@ if (!defined('ABSPATH')) {
 } // Exit if accessed directly
 
 define('CCW_NAME', 'Crypto Converter ⚡ Widget');
-define('CCW_VERSION', '3.4.0');
-define('CCW_WIDGET_VERSION', '3.4.0');
+define('CCW_VERSION', '3.4.1');
+define('CCW_WIDGET_VERSION', '3.4.1');
 define('CCW_PLUGIN_SLUG', 'crypto-converter-widget');
 
 class CCW_Crypto_Converter_Widget
@@ -184,7 +184,8 @@ class CCW_Crypto_Converter_Widget
             CCW_VERSION,
             true
         );
-        wp_localize_script($this->handler . '-catalog', 'ccwCatalogMessages', [
+        wp_localize_script($this->handler . '-catalog', 'ccwCatalogConfig', [
+            'iconBase'    => plugins_url('assets/icons/', __FILE__),
             'unavailable' => __('Asset list unavailable. Reopen the selector to retry.', 'crypto-converter-widget'),
             'outdated'    => __('An older widget is already loaded. Save your work and reload the page.', 'crypto-converter-widget'),
         ]);
@@ -203,7 +204,6 @@ class CCW_Crypto_Converter_Widget
         wp_localize_script($this->handler . '-block-editor', 'blockData', [
             'locale' => get_locale(),
             'handler' => $this->handler,
-            'iconUrl' => plugins_url('assets/public/icons-' . CCW_WIDGET_VERSION . '/', __FILE__),
             'cold' => $this->CCW_load_json_file(__DIR__ . '/includes/block-icons.json'),
             'legacy' => $this->CCW_legacy_assets(),
             'gradients' => $this->gradients,
@@ -384,7 +384,7 @@ class CCW_Crypto_Converter_Widget
         }
 
         $this->CCW_enqueue_widget_assets();
-        wp_register_style($this->handler.'-settings', plugins_url('assets/admin/css/style.css', __FILE__), null, CCW_VERSION . '-resources-2', 'all');
+        wp_register_style($this->handler.'-settings', plugins_url('assets/admin/css/style.css', __FILE__), null, CCW_VERSION, 'all');
         wp_register_style($this->handler.'-select2', plugins_url('assets/select2/css/select2.min.css', __FILE__), null, '4.0.13', 'all');
         wp_register_script($this->handler.'-select2', plugins_url('assets/select2/js/select2.min.js', __FILE__), ['jquery'], '4.0.13', true);
 
@@ -402,7 +402,6 @@ class CCW_Crypto_Converter_Widget
 
         wp_localize_script($this->handler.'-settings', 'ccwData', [
             'widgetUrl'     => plugins_url('assets/public/' . CCW_WIDGET_VERSION . '.min.js', __FILE__),
-            'iconUrl'       => plugins_url('assets/public/icons-' . CCW_WIDGET_VERSION . '/', __FILE__),
             'allowed_attr'  => $this->allowed_attr,
             'messages'      => [
                 'search'    => __('Search by symbol, name or ID', 'crypto-converter-widget'),

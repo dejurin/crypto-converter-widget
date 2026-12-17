@@ -2,7 +2,7 @@
 /**
  * Settings page for the local shortcode generator.
  *
- * @version 3.4.0
+ * @version 3.4.1
  */
 
 if (!defined('ABSPATH')) {

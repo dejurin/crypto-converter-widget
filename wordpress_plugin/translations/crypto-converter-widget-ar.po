@@ -1,0 +1,440 @@
+# Copyright (C) 2026 CurrencyRate.today
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: ar\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-16 23:16+0000\n"
+"POT-Creation-Date: 2026-12-16T23:16:04+00:00\n"
+"Project-Id-Version: Crypto Converter ⚡ Widget 3.4.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/crypto-converter-widget\n"
+"X-Domain: crypto-converter-widget\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+#. Plugin Name of the plugin
+#: widget_init.php:8
+#: widget_init.php:213
+msgid "Crypto Converter ⚡ Widget"
+msgstr "محول العملات الرقمية ⚡ ودجت"
+
+#. Plugin URI of the plugin
+#: widget_init.php:9
+msgid "https://co-w.io/"
+msgstr "https://co-w.io/"
+
+#. Description of the plugin
+#: widget_init.php:10
+msgid "Add a live crypto converter to your site. 14,000+ assets. Gutenberg block or shortcode. No API key required."
+msgstr "محوّل عملات رقمية بأسعار لحظية. أكثر من 14,000 أصل. مكوّن Gutenberg أو رمز قصير. لا حاجة إلى مفتاح API."
+
+#. Author of the plugin
+#: widget_init.php:14
+msgid "CurrencyRate.today"
+msgstr "CurrencyRate.today"
+
+#. Author URI of the plugin
+#: widget_init.php:15
+msgid "https://currencyrate.today/"
+msgstr "https://currencyrate.today/"
+
+#: includes/ccw-admin-notices.php:99
+msgid "Please rate our free"
+msgstr "قيّم إضافتنا المجانية"
+
+#: includes/ccw-admin-notices.php:101
+msgid "Your valuable feedback will help us improve."
+msgstr "تساعدنا ملاحظاتك على تحسين الإضافة."
+
+#: includes/ccw-admin-notices.php:101
+msgid "It will only take a few minutes"
+msgstr "لن يستغرق ذلك سوى بضع دقائق"
+
+#: includes/ccw-admin-notices.php:101
+msgid "Rate it now"
+msgstr "قيّم الآن"
+
+#: includes/ccw-admin-notices.php:105
+msgid "Rating"
+msgstr "التقييم"
+
+#: includes/ccw-admin-settings.php:13
+#: widget_init.php:238
+msgid "Rounded"
+msgstr "زوايا مستديرة"
+
+#: includes/ccw-admin-settings.php:14
+#: widget_init.php:216
+msgid "Shadow"
+msgstr "ظل"
+
+#: includes/ccw-admin-settings.php:15
+#: widget_init.php:221
+msgid "Border"
+msgstr "إطار"
+
+#: includes/ccw-admin-settings.php:16
+msgid "Symbol"
+msgstr "الرمز"
+
+#: includes/ccw-admin-settings.php:17
+#: widget_init.php:239
+msgid "Stats"
+msgstr "الإحصاءات"
+
+#: includes/ccw-admin-settings.php:18
+msgid "Live updates"
+msgstr "تحديثات لحظية"
+
+#: includes/ccw-admin-settings.php:28
+#: widget_init.php:581
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: includes/ccw-admin-settings.php:31
+#: widget_init.php:240
+msgid "Base"
+msgstr "العملة الأساسية"
+
+#: includes/ccw-admin-settings.php:34
+msgid "Swap base and quote"
+msgstr "تبديل العملتين"
+
+#: includes/ccw-admin-settings.php:38
+#: widget_init.php:241
+msgid "Quote"
+msgstr "عملة التسعير"
+
+#: includes/ccw-admin-settings.php:42
+msgid "Search by symbol, name or ID. The shortcode includes an ID only when needed."
+msgstr "ابحث بالرمز أو الاسم أو المعرّف. يُضاف المعرّف إلى الرمز القصير عند الحاجة فقط."
+
+#: includes/ccw-admin-settings.php:45
+#: widget_init.php:212
+msgid "Amount"
+msgstr "المبلغ"
+
+#: includes/ccw-admin-settings.php:47
+msgid "Enter a valid amount."
+msgstr "أدخل مبلغًا صالحًا."
+
+#: includes/ccw-admin-settings.php:50
+#: widget_init.php:247
+msgid "Tax/Fee"
+msgstr "الضريبة أو الرسوم"
+
+#: includes/ccw-admin-settings.php:52
+msgid "Enter a percentage greater than −100%."
+msgstr "أدخل نسبة مئوية أكبر من ‎−100%‎."
+
+#: includes/ccw-admin-settings.php:55
+msgid "Decimal places"
+msgstr "المنازل العشرية"
+
+#: includes/ccw-admin-settings.php:59
+#: widget_init.php:237
+msgid "Locale"
+msgstr "تنسيق الأرقام"
+
+#: includes/ccw-admin-settings.php:61
+#: includes/ccw-admin-settings.php:75
+#: widget_init.php:249
+msgid "Auto"
+msgstr "تلقائي"
+
+#: includes/ccw-admin-settings.php:70
+msgid "Appearance"
+msgstr "المظهر"
+
+#: includes/ccw-admin-settings.php:73
+#: widget_init.php:248
+msgid "Theme"
+msgstr "السمة"
+
+#: includes/ccw-admin-settings.php:76
+#: widget_init.php:250
+msgid "Light"
+msgstr "فاتحة"
+
+#: includes/ccw-admin-settings.php:77
+#: widget_init.php:251
+msgid "Dark"
+msgstr "داكنة"
+
+#: includes/ccw-admin-settings.php:81
+#: widget_init.php:252
+msgid "Gradient"
+msgstr "تدرّج لوني"
+
+#: includes/ccw-admin-settings.php:83
+#: widget_init.php:232
+msgid "None"
+msgstr "بلا"
+
+#: includes/ccw-admin-settings.php:90
+#: widget_init.php:220
+msgid "Color"
+msgstr "اللون"
+
+#: includes/ccw-admin-settings.php:92
+msgid "Choose a background color"
+msgstr "اختر لون الخلفية"
+
+#: includes/ccw-admin-settings.php:94
+msgid "Clear background"
+msgstr "إزالة الخلفية"
+
+#: includes/ccw-admin-settings.php:96
+msgid "Use a hex color such as #2271b1."
+msgstr "استخدم رمز لون سداسي عشري مثل ‎#2271b1‎."
+
+#: includes/ccw-admin-settings.php:99
+#: widget_init.php:253
+msgid "Degrees"
+msgstr "الدرجات"
+
+#: includes/ccw-admin-settings.php:104
+msgid "Random color"
+msgstr "لون عشوائي"
+
+#: includes/ccw-admin-settings.php:105
+msgid "Random gradient"
+msgstr "تدرّج لوني عشوائي"
+
+#: includes/ccw-admin-settings.php:109
+#: widget_init.php:222
+msgid "Options"
+msgstr "الخيارات"
+
+#: includes/ccw-admin-settings.php:119
+msgid "Stats show the 24-hour change and trading volume when available."
+msgstr "تعرض الإحصاءات تغيّر السعر وحجم التداول خلال آخر 24 ساعة عند توفّر البيانات."
+
+#: includes/ccw-admin-settings.php:120
+msgid "Live updates use Kraken for supported assets. Regular price updates continue when this option is off."
+msgstr "يوفّر Kraken أسعارًا لحظية للأصول المدعومة. تستمر تحديثات الأسعار الدورية عند إيقاف هذا الخيار."
+
+#: includes/ccw-admin-settings.php:126
+msgid "Preview"
+msgstr "معاينة"
+
+#: includes/ccw-admin-settings.php:130
+#: widget_init.php:254
+#: widget_init.php:564
+msgid "Source:"
+msgstr "المصدر:"
+
+#: includes/ccw-admin-settings.php:136
+#: widget_init.php:228
+msgid "Shortcode"
+msgstr "الرمز القصير"
+
+#: includes/ccw-admin-settings.php:143
+msgid "Copy shortcode"
+msgstr "نسخ الرمز القصير"
+
+#: includes/ccw-admin-settings.php:149
+msgid "Resources and documentation"
+msgstr "الموارد والوثائق"
+
+#: includes/ccw-admin-settings.php:154
+msgid "Official website"
+msgstr "الموقع الرسمي"
+
+#: includes/ccw-admin-settings.php:161
+msgid "Crypto ID list"
+msgstr "قائمة معرّفات العملات الرقمية"
+
+#: includes/ccw-admin-settings.php:175
+msgid "You might also like"
+msgstr "قد يعجبك أيضًا"
+
+#: includes/ccw-admin-settings.php:182
+msgid "Supported by"
+msgstr "بدعم من"
+
+#: includes/ccw-admin-settings.php:198
+msgid "We reply quickly"
+msgstr "نردّ بسرعة"
+
+#: includes/ccw-admin-settings.php:199
+msgid "Need help?"
+msgstr "هل تحتاج إلى مساعدة؟"
+
+#: includes/ccw-admin-settings.php:200
+msgid "Have a question or need help setting up your widget? Ask us on the WordPress support forum."
+msgstr "لديك سؤال أو تحتاج إلى مساعدة في إعداد الودجت؟ راسلنا في منتدى دعم WordPress."
+
+#: includes/ccw-admin-settings.php:202
+msgid "Contact support"
+msgstr "تواصل مع الدعم"
+
+#: includes/ccw-admin-settings.php:216
+msgid "Enjoying the widget?"
+msgstr "هل أعجبك الودجت؟"
+
+#: includes/ccw-admin-settings.php:217
+msgid "Your feedback helps us improve the plugin, build new features and keep it free for everyone."
+msgstr "تساعدنا آراؤك على تحسين الإضافة وتطوير ميزات جديدة ومواصلة تقديمها مجانًا للجميع."
+
+#: includes/ccw-admin-settings.php:219
+#: widget_init.php:607
+msgid "Leave a review"
+msgstr "اكتب مراجعة"
+
+#: widget_init.php:188
+msgid "Asset list unavailable. Reopen the selector to retry."
+msgstr "قائمة الأصول غير متاحة. أعد فتح القائمة للمحاولة مجددًا."
+
+#: widget_init.php:189
+msgid "An older widget is already loaded. Save your work and reload the page."
+msgstr "تم تحميل إصدار أقدم من الودجت. احفظ التغييرات وأعد تحميل الصفحة."
+
+#: widget_init.php:214
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "مكوّن لعرض ودجت محول العملات الرقمية ⚡."
+
+#: widget_init.php:215
+msgid "Container"
+msgstr "الحاوية"
+
+#: widget_init.php:217
+msgid "Decimal Places"
+msgstr "المنازل العشرية"
+
+#: widget_init.php:218
+msgid "Background Color"
+msgstr "لون الخلفية"
+
+#: widget_init.php:219
+msgid "Style"
+msgstr "النمط"
+
+#: widget_init.php:223
+msgid "Display"
+msgstr "العرض"
+
+#: widget_init.php:224
+msgid "Fiat money"
+msgstr "العملات التقليدية"
+
+#: widget_init.php:225
+msgid "Fiat symbol"
+msgstr "رمز العملة"
+
+#: widget_init.php:226
+msgid "Font Family"
+msgstr "عائلة الخطوط"
+
+#: widget_init.php:227
+msgid "About"
+msgstr "حول الودجت"
+
+#: widget_init.php:229
+msgid "❤️ Rate plugin ★★★★★"
+msgstr "❤️ تقييم الإضافة ★★★★★"
+
+#: widget_init.php:230
+msgid "Widget"
+msgstr "ودجت"
+
+#: widget_init.php:231
+msgid "DEMO 👀"
+msgstr "عرض توضيحي 👀"
+
+#: widget_init.php:233
+msgid "Converter"
+msgstr "محول"
+
+#: widget_init.php:234
+msgid "Crypto"
+msgstr "عملات رقمية"
+
+#: widget_init.php:235
+msgid "Live"
+msgstr "مباشر"
+
+#: widget_init.php:236
+msgid "Clear Colors"
+msgstr "إعادة ضبط الألوان"
+
+#: widget_init.php:242
+msgid "From"
+msgstr "من"
+
+#: widget_init.php:243
+msgid "To"
+msgstr "إلى"
+
+#: widget_init.php:244
+msgid "Live price updates"
+msgstr "تحديثات الأسعار اللحظية"
+
+#: widget_init.php:245
+#: widget_init.php:329
+#: widget_init.php:490
+msgid "This saved asset could not be identified. Select a replacement."
+msgstr "تعذّر تحديد الأصل المحفوظ. اختر أصلًا بديلًا."
+
+#: widget_init.php:246
+#: widget_init.php:347
+msgid "Check the amount, fee and appearance settings."
+msgstr "تحقق من المبلغ والرسوم وإعدادات المظهر."
+
+#: widget_init.php:408
+msgid "Search by symbol, name or ID"
+msgstr "البحث بالرمز أو الاسم أو المعرّف"
+
+#: widget_init.php:409
+msgid "Searching…"
+msgstr "جارٍ البحث…"
+
+#: widget_init.php:410
+msgid "Loading more results…"
+msgstr "جارٍ تحميل المزيد من النتائج…"
+
+#: widget_init.php:411
+msgid "No matching assets."
+msgstr "لا توجد أصول مطابقة."
+
+#: widget_init.php:412
+msgid "Correct the highlighted fields to generate a shortcode."
+msgstr "صحّح الحقول المحددة لإنشاء رمز قصير."
+
+#: widget_init.php:413
+msgid "Shortcode copied."
+msgstr "تم نسخ الرمز القصير."
+
+#: widget_init.php:414
+msgid "The shortcode is selected. Copy it manually."
+msgstr "تم تحديد الرمز القصير. انسخه يدويًا."
+
+#: widget_init.php:432
+msgid "Rate"
+msgstr "تقييم"
+
+#: widget_init.php:513
+msgid "Invalid asset identifier."
+msgstr "معرّف الأصل غير صالح."
+
+#: widget_init.php:604
+msgid "Need help? (We reply quickly)"
+msgstr "هل تحتاج إلى مساعدة؟ (نردّ بسرعة)"
+
+#: widget_init.php:620
+msgid "Crypto Converter Settings"
+msgstr "إعدادات محول العملات الرقمية"
+
+#: block.json
+msgctxt "block title"
+msgid "Crypto Converter ⚡ Widget"
+msgstr "محول العملات الرقمية ⚡ ودجت"
+
+#: block.json
+msgctxt "block description"
+msgid "A simple block for displaying Crypto Converter ⚡ Widget."
+msgstr "مكوّن لعرض ودجت محول العملات الرقمية ⚡."
